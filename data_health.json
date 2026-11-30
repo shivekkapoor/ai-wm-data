@@ -1,6 +1,6 @@
 {
  "as_of": "2026-11-30",
- "generated_at": "2026-11-30T02:16:41Z",
+ "generated_at": "2026-11-30T13:50:09Z",
  "overall": "RED",
  "alerts": [
   "Engine output: 252 decisions on 2026-11-30",
@@ -221,26 +221,26 @@
   },
   {
    "pillar": "Sentiment / news",
-   "status": "YELLOW",
-   "headline": "newest headline 2026-11-27; 100% typed",
+   "status": "GREEN",
+   "headline": "newest headline 2026-11-30; 100% typed",
    "metrics": [
     {
      "label": "newest headline",
-     "value": "2026-11-27 (3d)",
-     "status": "YELLOW",
+     "value": "2026-11-30 (0d)",
+     "status": "GREEN",
      "detail": "publish refuses anything older than 3 days",
      "dimension": "fresh"
     },
     {
      "label": "names with news",
-     "value": "467",
+     "value": "459",
      "status": "GREEN",
      "detail": "of the 500 universe",
      "dimension": "fresh"
     },
     {
      "label": "headlines typed",
-     "value": "4260/4265 (100%)",
+     "value": "4184/4184 (100%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
