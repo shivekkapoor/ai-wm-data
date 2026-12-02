@@ -8018,13 +8018,13 @@
  "previous": {
   "as_of": "2026-12-02",
   "counts": {
-   "current": 360,
+   "current": 361,
    "behind": 105,
-   "unread": 1,
+   "unread": 0,
    "annual_behind": 32,
    "no_filing": 2
   },
-  "pct_current": 72.0
+  "pct_current": 72.2
  },
- "repaired_since_previous": 1
+ "repaired_since_previous": 0
 }
