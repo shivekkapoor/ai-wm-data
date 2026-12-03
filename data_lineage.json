@@ -8016,15 +8016,15 @@
   }
  ],
  "previous": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "counts": {
    "current": 362,
-   "behind": 104,
+   "behind": 103,
    "unread": 0,
    "annual_behind": 32,
-   "no_filing": 2
+   "no_filing": 3
   },
   "pct_current": 72.4
  },
- "repaired_since_previous": 1
+ "repaired_since_previous": 0
 }

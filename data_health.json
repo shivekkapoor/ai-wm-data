@@ -1,20 +1,20 @@
 {
  "as_of": "2026-12-04",
- "generated_at": "2026-12-03T21:11:01Z",
+ "generated_at": "2026-12-03T23:11:38Z",
  "overall": "RED",
  "alerts": [
-  "Engine output: 90 decisions on 2026-12-03",
+  "Engine output: 181 decisions on 2026-12-04",
   "Fundamentals: 0/22 names analysed with a fresh fundamental view; 72.4% of filings read",
   "Macro: macro snapshot 2026-12-04"
  ],
  "engine": {
-  "date": "2026-12-03",
-  "real": 90,
+  "date": "2026-12-04",
+  "real": 181,
   "errors": 0,
-  "gated": 911,
-  "other": 4,
+  "gated": 319,
+  "other": 2,
   "top_error": "",
-  "last_real_date": "2026-12-03"
+  "last_real_date": "2026-12-04"
  },
  "last_run": {
   "date": "2026-12-03",
@@ -47,25 +47,25 @@
   {
    "pillar": "Engine output",
    "status": "RED",
-   "headline": "90 decisions on 2026-12-03",
+   "headline": "181 decisions on 2026-12-04",
    "metrics": [
     {
      "label": "decisions (latest run)",
-     "value": "90 real / 0 errors / 911 gated",
+     "value": "181 real / 0 errors / 319 gated",
      "status": "GREEN",
-     "detail": "run of 2026-12-03",
+     "detail": "run of 2026-12-04",
      "dimension": "used"
     },
     {
      "label": "last real decision",
-     "value": "2026-12-03",
+     "value": "2026-12-04",
      "status": "GREEN",
-     "detail": "1d ago",
+     "detail": "0d ago",
      "dimension": "fresh"
     },
     {
      "label": "trader traces (same date)",
-     "value": "22 traces / 90 decisions",
+     "value": "0 traces / 181 decisions",
      "status": "RED",
      "detail": "decisions without a matching trader call \u2014 trace log missing?",
      "dimension": "verified"
@@ -93,9 +93,9 @@
     },
     {
      "label": "repair loop",
-     "value": "+1 names since the last run",
-     "status": "GREEN",
-     "detail": "103 still to repair; ~103 run(s) to clear at this rate. The extractor works the ledger's own list, biggest first \u2014 measuring a stale filing does not read it",
+     "value": "+0 names since the last run",
+     "status": "RED",
+     "detail": "103 still to repair. The extractor works the ledger's own list, biggest first \u2014 measuring a stale filing does not read it",
      "dimension": "used"
     },
     {
@@ -121,7 +121,7 @@
     },
     {
      "label": "rows flagged",
-     "value": "25 (5.0%)",
+     "value": "24 (4.8%)",
      "status": "GREEN",
      "detail": "failed a validation gate or an independent cross-check",
      "dimension": "correct"
@@ -151,7 +151,7 @@
      "label": "cached view age",
      "value": "median 45d, p90 169d",
      "status": "RED",
-     "detail": "973 views older than 90 days (4166 cached)",
+     "detail": "973 views older than 90 days (4171 cached)",
      "dimension": "used"
     },
     {
@@ -170,9 +170,9 @@
    "metrics": [
     {
      "label": "newest bar",
-     "value": "2026-12-02",
+     "value": "2026-12-03",
      "status": "GREEN",
-     "detail": "502 series; median series ends 2026-12-02",
+     "detail": "502 series; median series ends 2026-12-03",
      "dimension": "fresh"
     },
     {
@@ -212,9 +212,9 @@
     },
     {
      "label": "vs the exchange's own bhavcopy",
-     "value": "100.0% agreed",
+     "value": "99.9% agreed",
      "status": "GREEN",
-     "detail": "1988 bar-checks over 5 days, 0 corrected",
+     "detail": "2137 bar-checks over 5 days, 0 corrected",
      "dimension": "verified"
     }
    ]
@@ -233,14 +233,14 @@
     },
     {
      "label": "names with news",
-     "value": "390",
+     "value": "389",
      "status": "GREEN",
      "detail": "of the 500 universe",
      "dimension": "fresh"
     },
     {
      "label": "headlines typed",
-     "value": "3501/3503 (100%)",
+     "value": "3499/3499 (100%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
