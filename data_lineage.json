@@ -4,13 +4,13 @@
  "expected_annual": "FY26",
  "universe": 500,
  "counts": {
-  "current": 361,
-  "behind": 105,
+  "current": 362,
+  "behind": 104,
   "unread": 0,
   "annual_behind": 32,
   "no_filing": 2
  },
- "pct_current": 72.2,
+ "pct_current": 72.4,
  "pct_unread": 0.0,
  "unread_docs_total": 0,
  "rows": [
@@ -2497,8 +2497,8 @@
   {
    "symbol": "AIIL",
    "expected_period": "Q2 FY27",
-   "latest_results_filing": "2026-11-03",
-   "latest_results_title": "Please find attach unaudited Standalone and Consolidated Financial Results for Quarter and half year ended September 30,",
+   "latest_results_filing": "2026-12-03",
+   "latest_results_title": "As the File uploaded on 02nd December, 2026 under Outcome of Board meeting tab was without DSC of Company Secretary the ",
    "latest_filing_read": null,
    "unread_results_docs": 0,
    "latest_extracted_period": "Q2 FY27",
@@ -4993,16 +4993,16 @@
   {
    "symbol": "JKCEMENT",
    "expected_period": "Q2 FY27",
-   "latest_results_filing": "2026-10-24",
-   "latest_results_title": "In Continuation to our letter JKCL/SE/2026-27/56 dated October 24, 2026 regarding Outcome of Board Meeting and Unaudited",
+   "latest_results_filing": "2026-11-30",
+   "latest_results_title": "JK Cement Limited has informed the Exchange that it has re-uploaded the Unaudited Financial Results for the Second Quart",
    "latest_filing_read": null,
    "unread_results_docs": 0,
-   "latest_extracted_period": "Q1 FY27",
-   "latest_extracted_filing_date": "2026-07-18",
+   "latest_extracted_period": "H1 FY27",
+   "latest_extracted_filing_date": "2026-11-30",
    "latest_extract_written": "2026-12-03",
    "expected_annual": "FY26",
    "latest_annual_period": "FY26",
-   "status": "behind",
+   "status": "current",
    "latest_filing_sha16": null,
    "latest_filing_receipt": null
   },
@@ -5634,7 +5634,7 @@
    "symbol": "NEULANDLAB",
    "expected_period": "Q2 FY27",
    "latest_results_filing": "2026-11-03",
-   "latest_results_title": "Unaudited Financial Results of the Company for the quarter and half year ended September 30, 2026",
+   "latest_results_title": "Press Release on the Financial Results of the Company for the quarter and half year ended September 30, 2026",
    "latest_filing_read": null,
    "unread_results_docs": 0,
    "latest_extracted_period": "H1 FY27",
@@ -5842,7 +5842,7 @@
    "symbol": "AMBER",
    "expected_period": "Q2 FY27",
    "latest_results_filing": "2026-11-12",
-   "latest_results_title": "Pursuant to relevant provisions of SEBI (LODR) Regulations, 2015 as amended, please find  enclosed a press release dated",
+   "latest_results_title": "Please find enclosed Unaudited Financial Results (Standalone and Consolidated) of the Company for the quarter and half y",
    "latest_filing_read": null,
    "unread_results_docs": 0,
    "latest_extracted_period": "H1 FY27",
@@ -7345,8 +7345,8 @@
   {
    "symbol": "TATATECH",
    "expected_period": "Q2 FY27",
-   "latest_results_filing": "2026-10-14",
-   "latest_results_title": "Press Release for the unaudited standalone and consolidated financial results for the quarter ended September 30, 2026",
+   "latest_results_filing": "2026-12-02",
+   "latest_results_title": "Tata Technologies Limited has informed the Exchange regarding 'Clarification on Machine Readable Form / Legible copy of ",
    "latest_filing_read": null,
    "unread_results_docs": 0,
    "latest_extracted_period": "H1 FY27",
@@ -8018,13 +8018,13 @@
  "previous": {
   "as_of": "2026-12-03",
   "counts": {
-   "current": 361,
-   "behind": 105,
+   "current": 362,
+   "behind": 104,
    "unread": 0,
    "annual_behind": 32,
    "no_filing": 2
   },
-  "pct_current": 72.2
+  "pct_current": 72.4
  },
  "repaired_since_previous": 0
 }

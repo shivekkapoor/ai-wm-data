@@ -1,10 +1,10 @@
 {
  "as_of": "2026-12-03",
- "generated_at": "2026-12-03T01:07:43Z",
+ "generated_at": "2026-12-03T13:56:12Z",
  "overall": "RED",
  "alerts": [
   "Engine output: 90 decisions on 2026-12-03",
-  "Fundamentals: 0/22 names analysed with a fresh fundamental view; 72.2% of filings read",
+  "Fundamentals: 0/22 names analysed with a fresh fundamental view; 72.4% of filings read",
   "Macro: macro snapshot 2026-12-03"
  ],
  "engine": {
@@ -37,8 +37,8 @@
    "unread": 0
   },
   "reads_today": {
-   "accepted": 0,
-   "attempted": 0
+   "accepted": 2,
+   "attempted": 2
   },
   "stale_sessions": 3,
   "stale": []
@@ -75,13 +75,13 @@
   {
    "pillar": "Fundamentals",
    "status": "RED",
-   "headline": "0/22 names analysed with a fresh fundamental view; 72.2% of filings read",
+   "headline": "0/22 names analysed with a fresh fundamental view; 72.4% of filings read",
    "metrics": [
     {
      "label": "filings read",
      "value": "72% current",
      "status": "YELLOW",
-     "detail": "expected Q2 FY27: 361 current, 105 behind, 0 with an unread filing (0 PDFs)",
+     "detail": "expected Q2 FY27: 362 current, 104 behind, 0 with an unread filing (0 PDFs)",
      "dimension": "fresh"
     },
     {
@@ -95,7 +95,7 @@
      "label": "repair loop",
      "value": "+0 names since the last run",
      "status": "RED",
-     "detail": "105 still to repair. The extractor works the ledger's own list, biggest first \u2014 measuring a stale filing does not read it",
+     "detail": "104 still to repair. The extractor works the ledger's own list, biggest first \u2014 measuring a stale filing does not read it",
      "dimension": "used"
     },
     {
@@ -107,7 +107,7 @@
     },
     {
      "label": "reads today",
-     "value": "0 accepted / 0 attempted",
+     "value": "2 accepted / 2 attempted",
      "status": "GREEN",
      "detail": "extraction attempts receipted today (UTC) by the 17:00 prep and the weekend backlog job",
      "dimension": "used"
@@ -222,25 +222,25 @@
   {
    "pillar": "Sentiment / news",
    "status": "GREEN",
-   "headline": "newest headline 2026-12-02; 100% typed",
+   "headline": "newest headline 2026-12-03; 100% typed",
    "metrics": [
     {
      "label": "newest headline",
-     "value": "2026-12-02 (1d)",
+     "value": "2026-12-03 (0d)",
      "status": "GREEN",
      "detail": "publish refuses anything older than 3 days",
      "dimension": "fresh"
     },
     {
      "label": "names with news",
-     "value": "419",
+     "value": "399",
      "status": "GREEN",
      "detail": "of the 500 universe",
      "dimension": "fresh"
     },
     {
      "label": "headlines typed",
-     "value": "3880/3883 (100%)",
+     "value": "3593/3595 (100%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
