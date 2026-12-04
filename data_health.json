@@ -1,11 +1,9 @@
 {
  "as_of": "2026-12-04",
- "generated_at": "2026-12-04T03:31:48Z",
+ "generated_at": "2026-12-04T12:52:19Z",
  "overall": "RED",
  "alerts": [
-  "Engine output: 360 decisions on 2026-12-04",
-  "Fundamentals: 0/161 names analysed with a fresh fundamental view; 72.4% of filings read",
-  "Macro: macro snapshot 2026-12-04"
+  "Fundamentals: 9/362 names analysed with a fresh fundamental view; 75.0% of filings read"
  ],
  "engine": {
   "date": "2026-12-04",
@@ -18,13 +16,16 @@
  },
  "last_run": {
   "date": "2026-12-04",
-  "names_analysed": 161,
+  "names_analysed": 362,
   "agent_calls": {
-   "timing_analyst": 161,
-   "trader": 161,
-   "trader_v2": 161,
-   "sentiment_analyst": 160,
-   "technical_analyst": 160
+   "macro_strategist": 1,
+   "sentiment_analyst": 362,
+   "technical_analyst": 362,
+   "timing_analyst": 362,
+   "trader": 362,
+   "trader_v2": 362,
+   "fundamental_analyst": 9,
+   "macro_indicator_extractor": 5
   }
  },
  "read_receipts": {
@@ -46,7 +47,7 @@
  "pillars": [
   {
    "pillar": "Engine output",
-   "status": "RED",
+   "status": "GREEN",
    "headline": "360 decisions on 2026-12-04",
    "metrics": [
     {
@@ -65,9 +66,9 @@
     },
     {
      "label": "trader traces (same date)",
-     "value": "161 traces / 360 decisions",
-     "status": "RED",
-     "detail": "decisions without a matching trader call \u2014 trace log missing?",
+     "value": "362 traces / 360 decisions",
+     "status": "GREEN",
+     "detail": "each decision has a trader trace from the same run",
      "dimension": "verified"
     }
    ]
@@ -75,13 +76,13 @@
   {
    "pillar": "Fundamentals",
    "status": "RED",
-   "headline": "0/161 names analysed with a fresh fundamental view; 72.4% of filings read",
+   "headline": "9/362 names analysed with a fresh fundamental view; 75.0% of filings read",
    "metrics": [
     {
      "label": "filings read",
-     "value": "72% current",
+     "value": "75% current",
      "status": "YELLOW",
-     "detail": "expected Q2 FY27: 362 current, 103 behind, 0 with an unread filing (0 PDFs)",
+     "detail": "expected Q2 FY27: 375 current, 89 behind, 0 with an unread filing (0 PDFs)",
      "dimension": "fresh"
     },
     {
@@ -95,7 +96,7 @@
      "label": "repair loop",
      "value": "+0 names since the last run",
      "status": "RED",
-     "detail": "103 still to repair. The extractor works the ledger's own list, biggest first \u2014 measuring a stale filing does not read it",
+     "detail": "89 still to repair. The extractor works the ledger's own list, biggest first \u2014 measuring a stale filing does not read it",
      "dimension": "used"
     },
     {
@@ -121,7 +122,7 @@
     },
     {
      "label": "rows flagged",
-     "value": "24 (4.8%)",
+     "value": "25 (5.0%)",
      "status": "GREEN",
      "detail": "failed a validation gate or an independent cross-check",
      "dimension": "correct"
@@ -142,7 +143,7 @@
     },
     {
      "label": "agent ran",
-     "value": "0/161 names",
+     "value": "9/362 names",
      "status": "RED",
      "detail": "last run 2026-12-04: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
      "dimension": "used"
@@ -166,7 +167,7 @@
   {
    "pillar": "Technicals",
    "status": "GREEN",
-   "headline": "160/161 names analysed on technicals",
+   "headline": "362/362 names analysed on technicals",
    "metrics": [
     {
      "label": "newest bar",
@@ -205,7 +206,7 @@
     },
     {
      "label": "agent ran",
-     "value": "160/161 names",
+     "value": "362/362 names",
      "status": "GREEN",
      "detail": "last run 2026-12-04",
      "dimension": "used"
@@ -222,32 +223,32 @@
   {
    "pillar": "Sentiment / news",
    "status": "GREEN",
-   "headline": "newest headline 2026-12-03; 100% typed",
+   "headline": "newest headline 2026-12-04; 100% typed",
    "metrics": [
     {
      "label": "newest headline",
-     "value": "2026-12-03 (1d)",
+     "value": "2026-12-04 (0d)",
      "status": "GREEN",
      "detail": "publish refuses anything older than 3 days",
      "dimension": "fresh"
     },
     {
      "label": "names with news",
-     "value": "386",
+     "value": "379",
      "status": "GREEN",
      "detail": "of the 500 universe",
      "dimension": "fresh"
     },
     {
      "label": "headlines typed",
-     "value": "3472/3472 (100%)",
+     "value": "3393/3400 (100%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
     },
     {
      "label": "agent ran",
-     "value": "160/161 names",
+     "value": "362/362 names",
      "status": "GREEN",
      "detail": "last run 2026-12-04",
      "dimension": "used"
@@ -263,7 +264,7 @@
   },
   {
    "pillar": "Macro",
-   "status": "RED",
+   "status": "YELLOW",
    "headline": "macro snapshot 2026-12-04",
    "metrics": [
     {
@@ -303,10 +304,17 @@
     },
     {
      "label": "index print vs a fresh pull",
-     "value": "mismatch",
-     "status": "RED",
-     "detail": "our print matches neither the latest nor the previous close",
+     "value": "matches",
+     "status": "GREEN",
+     "detail": "ours 16.1 vs live 16.1 (2026-12-02)",
      "dimension": "verified"
+    },
+    {
+     "label": "index print age",
+     "value": "1 session(s) behind",
+     "status": "YELLOW",
+     "detail": "agents read the 2026-12-02 close; 1 newer close(s) were final when the block was built on 2026-12-04",
+     "dimension": "fresh"
     },
     {
      "label": "flow series continuity",
