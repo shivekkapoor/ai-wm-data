@@ -1,32 +1,32 @@
 {
  "as_of": "2026-12-07",
- "generated_at": "2026-12-06T22:09:57Z",
+ "generated_at": "2026-12-07T01:43:34Z",
  "overall": "RED",
  "alerts": [
-  "Engine output: 120 decisions on 2026-12-07",
-  "Fundamentals: 21/117 names analysed with a fresh fundamental view; 86.0% of filings read"
+  "Engine output: 195 decisions on 2026-12-07",
+  "Fundamentals: 23/192 names analysed with a fresh fundamental view; 86.0% of filings read"
  ],
  "engine": {
   "date": "2026-12-07",
-  "real": 120,
+  "real": 195,
   "errors": 0,
-  "gated": 383,
-  "other": 2,
+  "gated": 808,
+  "other": 4,
   "top_error": "",
   "last_real_date": "2026-12-07"
  },
  "last_run": {
   "date": "2026-12-07",
-  "names_analysed": 117,
+  "names_analysed": 192,
   "agent_calls": {
-   "macro_indicator_extractor": 1,
-   "macro_strategist": 1,
-   "sentiment_analyst": 117,
-   "technical_analyst": 117,
-   "timing_analyst": 117,
-   "trader": 117,
-   "trader_v2": 117,
-   "fundamental_analyst": 21
+   "sentiment_analyst": 192,
+   "technical_analyst": 192,
+   "timing_analyst": 192,
+   "trader": 192,
+   "trader_v2": 192,
+   "fundamental_analyst": 23,
+   "macro_indicator_extractor": 2,
+   "macro_strategist": 1
   }
  },
  "read_receipts": {
@@ -49,11 +49,11 @@
   {
    "pillar": "Engine output",
    "status": "RED",
-   "headline": "120 decisions on 2026-12-07",
+   "headline": "195 decisions on 2026-12-07",
    "metrics": [
     {
      "label": "decisions (latest run)",
-     "value": "120 real / 0 errors / 383 gated",
+     "value": "195 real / 0 errors / 808 gated",
      "status": "GREEN",
      "detail": "run of 2026-12-07",
      "dimension": "used"
@@ -67,7 +67,7 @@
     },
     {
      "label": "trader traces (same date)",
-     "value": "117 traces / 120 decisions",
+     "value": "192 traces / 195 decisions",
      "status": "RED",
      "detail": "decisions without a matching trader call \u2014 trace log missing?",
      "dimension": "verified"
@@ -77,7 +77,7 @@
   {
    "pillar": "Fundamentals",
    "status": "RED",
-   "headline": "21/117 names analysed with a fresh fundamental view; 86.0% of filings read",
+   "headline": "23/192 names analysed with a fresh fundamental view; 86.0% of filings read",
    "metrics": [
     {
      "label": "filings read",
@@ -144,7 +144,7 @@
     },
     {
      "label": "agent ran",
-     "value": "21/117 names",
+     "value": "23/192 names",
      "status": "YELLOW",
      "detail": "last run 2026-12-07: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
      "dimension": "used"
@@ -168,7 +168,7 @@
   {
    "pillar": "Technicals",
    "status": "GREEN",
-   "headline": "117/117 names analysed on technicals",
+   "headline": "192/192 names analysed on technicals",
    "metrics": [
     {
      "label": "newest bar",
@@ -207,7 +207,7 @@
     },
     {
      "label": "agent ran",
-     "value": "117/117 names",
+     "value": "192/192 names",
      "status": "GREEN",
      "detail": "last run 2026-12-07",
      "dimension": "used"
@@ -235,21 +235,21 @@
     },
     {
      "label": "names with news",
-     "value": "360",
+     "value": "358",
      "status": "GREEN",
      "detail": "of the 500 universe",
      "dimension": "fresh"
     },
     {
      "label": "headlines typed",
-     "value": "3175/3178 (100%)",
+     "value": "3160/3163 (100%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
     },
     {
      "label": "agent ran",
-     "value": "117/117 names",
+     "value": "192/192 names",
      "status": "GREEN",
      "detail": "last run 2026-12-07",
      "dimension": "used"
