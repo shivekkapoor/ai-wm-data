@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-07",
- "generated_at": "2026-12-07T14:29:37Z",
+ "as_of": "2026-12-08",
+ "generated_at": "2026-12-08T00:19:36Z",
  "overall": "RED",
  "alerts": [
   "Engine output: 195 decisions on 2026-12-07",
@@ -39,8 +39,8 @@
    "unread": 0
   },
   "reads_today": {
-   "accepted": 15,
-   "attempted": 36
+   "accepted": 0,
+   "attempted": 0
   },
   "stale_sessions": 3,
   "stale": []
@@ -62,7 +62,7 @@
      "label": "last real decision",
      "value": "2026-12-07",
      "status": "GREEN",
-     "detail": "0d ago",
+     "detail": "1d ago",
      "dimension": "fresh"
     },
     {
@@ -109,7 +109,7 @@
     },
     {
      "label": "reads today",
-     "value": "15 accepted / 36 attempted",
+     "value": "0 accepted / 0 attempted",
      "status": "GREEN",
      "detail": "extraction attempts receipted today (UTC) by the 17:00 prep and the weekend backlog job",
      "dimension": "used"
@@ -151,9 +151,9 @@
     },
     {
      "label": "cached view age",
-     "value": "median 47d, p90 172d",
+     "value": "median 48d, p90 173d",
      "status": "RED",
-     "detail": "1085 views older than 90 days (4202 cached)",
+     "detail": "1122 views older than 90 days (4206 cached)",
      "dimension": "used"
     },
     {
@@ -167,13 +167,13 @@
   },
   {
    "pillar": "Technicals",
-   "status": "GREEN",
+   "status": "YELLOW",
    "headline": "192/192 names analysed on technicals",
    "metrics": [
     {
      "label": "newest bar",
      "value": "2026-12-04",
-     "status": "GREEN",
+     "status": "YELLOW",
      "detail": "502 series; median series ends 2026-12-04",
      "dimension": "fresh"
     },
@@ -228,21 +228,21 @@
    "metrics": [
     {
      "label": "newest headline",
-     "value": "2026-12-07 (0d)",
+     "value": "2026-12-07 (1d)",
      "status": "GREEN",
      "detail": "publish refuses anything older than 3 days",
      "dimension": "fresh"
     },
     {
      "label": "names with news",
-     "value": "342",
+     "value": "331",
      "status": "GREEN",
      "detail": "of the 500 universe",
      "dimension": "fresh"
     },
     {
      "label": "headlines typed",
-     "value": "3103/3104 (100%)",
+     "value": "3040/3041 (100%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
@@ -266,11 +266,11 @@
   {
    "pillar": "Macro",
    "status": "YELLOW",
-   "headline": "macro snapshot 2026-12-07",
+   "headline": "macro snapshot 2026-12-08",
    "metrics": [
     {
      "label": "snapshot date",
-     "value": "2026-12-07 (0d)",
+     "value": "2026-12-08 (0d)",
      "status": "GREEN",
      "detail": "sector quadrants, momentum, events \u2014 rebuilt on every publish",
      "dimension": "fresh"
