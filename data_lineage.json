@@ -1129,7 +1129,7 @@
    "latest_extracted_filing_date": "2026-08-07",
    "latest_extract_written": "2026-12-09",
    "expected_annual": "FY26",
-   "latest_annual_period": null,
+   "latest_annual_period": "FY26",
    "status": "no_filing",
    "latest_filing_sha16": null,
    "latest_filing_receipt": null
