@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-10",
- "generated_at": "2026-12-10T00:58:14Z",
+ "generated_at": "2026-12-10T13:50:42Z",
  "overall": "RED",
  "alerts": [
   "Engine output: 199 decisions on 2026-12-10",
@@ -19,7 +19,7 @@
   "date": "2026-12-10",
   "names_analysed": 198,
   "agent_calls": {
-   "macro_indicator_extractor": 2,
+   "macro_indicator_extractor": 4,
    "macro_strategist": 1,
    "sentiment_analyst": 198,
    "technical_analyst": 198,
@@ -39,8 +39,8 @@
    "unread": 0
   },
   "reads_today": {
-   "accepted": 0,
-   "attempted": 0
+   "accepted": 7,
+   "attempted": 33
   },
   "stale_sessions": 3,
   "stale": []
@@ -109,7 +109,7 @@
     },
     {
      "label": "reads today",
-     "value": "0 accepted / 0 attempted",
+     "value": "7 accepted / 33 attempted",
      "status": "GREEN",
      "detail": "extraction attempts receipted today (UTC) by the 17:00 prep and the weekend backlog job",
      "dimension": "used"
@@ -224,25 +224,25 @@
   {
    "pillar": "Sentiment / news",
    "status": "GREEN",
-   "headline": "newest headline 2026-12-09; 100% typed",
+   "headline": "newest headline 2026-12-10; 100% typed",
    "metrics": [
     {
      "label": "newest headline",
-     "value": "2026-12-09 (1d)",
+     "value": "2026-12-10 (0d)",
      "status": "GREEN",
      "detail": "publish refuses anything older than 3 days",
      "dimension": "fresh"
     },
     {
      "label": "names with news",
-     "value": "394",
+     "value": "392",
      "status": "GREEN",
      "detail": "of the 500 universe",
      "dimension": "fresh"
     },
     {
      "label": "headlines typed",
-     "value": "3493/3493 (100%)",
+     "value": "3426/3426 (100%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
