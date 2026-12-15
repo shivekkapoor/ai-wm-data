@@ -1,32 +1,32 @@
 {
  "as_of": "2026-12-15",
- "generated_at": "2026-12-14T21:13:09Z",
+ "generated_at": "2026-12-15T01:17:18Z",
  "overall": "RED",
  "alerts": [
-  "Fundamentals: 7/91 names analysed with a fresh fundamental view; 87.4% of filings read"
+  "Fundamentals: 8/154 names analysed with a fresh fundamental view; 87.4% of filings read"
  ],
  "engine": {
   "date": "2026-12-15",
-  "real": 89,
+  "real": 149,
   "errors": 0,
-  "gated": 409,
-  "other": 2,
-  "fills": 0,
+  "gated": 846,
+  "other": 4,
+  "fills": 1,
   "top_error": "",
   "last_real_date": "2026-12-15"
  },
  "last_run": {
   "date": "2026-12-15",
-  "names_analysed": 91,
+  "names_analysed": 154,
   "agent_calls": {
-   "macro_indicator_extractor": 1,
+   "macro_indicator_extractor": 2,
+   "sentiment_analyst": 154,
+   "technical_analyst": 154,
+   "timing_analyst": 154,
+   "trader": 154,
+   "trader_v2": 154,
    "macro_strategist": 1,
-   "sentiment_analyst": 91,
-   "technical_analyst": 91,
-   "timing_analyst": 91,
-   "trader": 91,
-   "trader_v2": 91,
-   "fundamental_analyst": 7,
+   "fundamental_analyst": 8,
    "devils_advocate": 1
   }
  },
@@ -50,13 +50,13 @@
   {
    "pillar": "Engine output",
    "status": "GREEN",
-   "headline": "89 decisions on 2026-12-15",
+   "headline": "149 decisions on 2026-12-15",
    "metrics": [
     {
      "label": "decisions (latest run)",
-     "value": "89 real / 0 errors / 409 gated",
+     "value": "149 real / 0 errors / 846 gated",
      "status": "GREEN",
-     "detail": "run of 2026-12-15",
+     "detail": "run of 2026-12-15; 1 queued fill(s) of earlier decisions not counted",
      "dimension": "used"
     },
     {
@@ -68,7 +68,7 @@
     },
     {
      "label": "trader traces (same date)",
-     "value": "91 traces / 89 decisions",
+     "value": "154 traces / 149 decisions",
      "status": "GREEN",
      "detail": "each decision has a trader trace from the same run",
      "dimension": "verified"
@@ -78,7 +78,7 @@
   {
    "pillar": "Fundamentals",
    "status": "RED",
-   "headline": "7/91 names analysed with a fresh fundamental view; 87.4% of filings read",
+   "headline": "8/154 names analysed with a fresh fundamental view; 87.4% of filings read",
    "metrics": [
     {
      "label": "filings read",
@@ -145,7 +145,7 @@
     },
     {
      "label": "agent ran",
-     "value": "7/91 names",
+     "value": "8/154 names",
      "status": "YELLOW",
      "detail": "last run 2026-12-15: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
      "dimension": "used"
@@ -169,7 +169,7 @@
   {
    "pillar": "Technicals",
    "status": "GREEN",
-   "headline": "91/91 names analysed on technicals",
+   "headline": "154/154 names analysed on technicals",
    "metrics": [
     {
      "label": "newest bar",
@@ -208,7 +208,7 @@
     },
     {
      "label": "agent ran",
-     "value": "91/91 names",
+     "value": "154/154 names",
      "status": "GREEN",
      "detail": "last run 2026-12-15",
      "dimension": "used"
@@ -243,14 +243,14 @@
     },
     {
      "label": "headlines typed",
-     "value": "4505/4508 (100%)",
+     "value": "4486/4488 (100%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
     },
     {
      "label": "agent ran",
-     "value": "91/91 names",
+     "value": "154/154 names",
      "status": "GREEN",
      "detail": "last run 2026-12-15",
      "dimension": "used"
