@@ -1,33 +1,33 @@
 {
  "as_of": "2026-12-19",
- "generated_at": "2026-12-19T03:25:03Z",
+ "generated_at": "2026-12-19T07:00:54Z",
  "overall": "RED",
  "alerts": [
-  "Fundamentals: 25/220 names analysed with a fresh fundamental view; 89.4% of filings read"
+  "Fundamentals: 42/395 names analysed with a fresh fundamental view; 89.4% of filings read"
  ],
  "engine": {
   "date": "2026-12-19",
-  "real": 220,
+  "real": 394,
   "errors": 0,
-  "gated": 280,
-  "other": 2,
+  "gated": 605,
+  "other": 4,
   "fills": 5,
   "top_error": "",
   "last_real_date": "2026-12-19"
  },
  "last_run": {
   "date": "2026-12-19",
-  "names_analysed": 220,
+  "names_analysed": 395,
   "agent_calls": {
-   "macro_indicator_extractor": 2,
+   "macro_indicator_extractor": 3,
    "macro_strategist": 1,
-   "sentiment_analyst": 220,
-   "technical_analyst": 220,
-   "timing_analyst": 220,
-   "trader": 220,
-   "trader_v2": 220,
-   "devils_advocate": 3,
-   "fundamental_analyst": 25
+   "sentiment_analyst": 395,
+   "technical_analyst": 395,
+   "timing_analyst": 395,
+   "trader": 395,
+   "trader_v2": 395,
+   "devils_advocate": 4,
+   "fundamental_analyst": 42
   }
  },
  "read_receipts": {
@@ -50,11 +50,11 @@
   {
    "pillar": "Engine output",
    "status": "GREEN",
-   "headline": "220 decisions on 2026-12-19",
+   "headline": "394 decisions on 2026-12-19",
    "metrics": [
     {
      "label": "decisions (latest run)",
-     "value": "220 real / 0 errors / 280 gated",
+     "value": "394 real / 0 errors / 605 gated",
      "status": "GREEN",
      "detail": "run of 2026-12-19; 5 queued fill(s) of earlier decisions not counted",
      "dimension": "used"
@@ -68,7 +68,7 @@
     },
     {
      "label": "trader traces (same date)",
-     "value": "220 traces / 220 decisions",
+     "value": "395 traces / 394 decisions",
      "status": "GREEN",
      "detail": "each decision has a trader trace from the same run",
      "dimension": "verified"
@@ -78,7 +78,7 @@
   {
    "pillar": "Fundamentals",
    "status": "RED",
-   "headline": "25/220 names analysed with a fresh fundamental view; 89.4% of filings read",
+   "headline": "42/395 names analysed with a fresh fundamental view; 89.4% of filings read",
    "metrics": [
     {
      "label": "filings read",
@@ -145,14 +145,14 @@
     },
     {
      "label": "agent ran",
-     "value": "25/220 names",
+     "value": "42/395 names",
      "status": "YELLOW",
      "detail": "last run 2026-12-19: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
      "dimension": "used"
     },
     {
      "label": "cached view age",
-     "value": "median 36d, p90 54d",
+     "value": "median 36d, p90 53d",
      "status": "YELLOW",
      "detail": "1 names' views older than 90 days (newest view per name, 502 names cached)",
      "dimension": "used"
@@ -169,7 +169,7 @@
   {
    "pillar": "Technicals",
    "status": "GREEN",
-   "headline": "220/220 names analysed on technicals",
+   "headline": "395/395 names analysed on technicals",
    "metrics": [
     {
      "label": "newest bar",
@@ -208,7 +208,7 @@
     },
     {
      "label": "agent ran",
-     "value": "220/220 names",
+     "value": "395/395 names",
      "status": "GREEN",
      "detail": "last run 2026-12-19",
      "dimension": "used"
@@ -225,7 +225,7 @@
   {
    "pillar": "Sentiment / news",
    "status": "GREEN",
-   "headline": "newest headline 2026-12-18; 98% typed",
+   "headline": "newest headline 2026-12-18; 99% typed",
    "metrics": [
     {
      "label": "newest headline",
@@ -236,21 +236,21 @@
     },
     {
      "label": "names with news",
-     "value": "475",
+     "value": "473",
      "status": "GREEN",
      "detail": "of the 500 universe",
      "dimension": "fresh"
     },
     {
      "label": "headlines typed",
-     "value": "4829/4903 (98%)",
+     "value": "4782/4854 (99%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
     },
     {
      "label": "agent ran",
-     "value": "220/220 names",
+     "value": "395/395 names",
      "status": "GREEN",
      "detail": "last run 2026-12-19",
      "dimension": "used"
