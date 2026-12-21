@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-21",
- "generated_at": "2026-12-21T15:01:21Z",
+ "as_of": "2026-12-22",
+ "generated_at": "2026-12-21T20:09:27Z",
  "overall": "RED",
  "alerts": [
   "Fundamentals: 15/232 names analysed with a fresh fundamental view; 90.2% of filings read",
@@ -42,8 +42,8 @@
    "unread": 0
   },
   "reads_today": {
-   "accepted": 4,
-   "attempted": 31
+   "accepted": 0,
+   "attempted": 0
   },
   "stale_sessions": 3,
   "stale": []
@@ -65,7 +65,7 @@
      "label": "last real decision",
      "value": "2026-12-21",
      "status": "GREEN",
-     "detail": "0d ago",
+     "detail": "1d ago",
      "dimension": "fresh"
     },
     {
@@ -112,7 +112,7 @@
     },
     {
      "label": "reads today",
-     "value": "4 accepted / 31 attempted",
+     "value": "0 accepted / 0 attempted",
      "status": "GREEN",
      "detail": "extraction attempts receipted today (UTC) by the 17:00 prep and the weekend backlog job",
      "dimension": "used"
@@ -154,7 +154,7 @@
     },
     {
      "label": "cached view age",
-     "value": "median 38d, p90 53d",
+     "value": "median 39d, p90 54d",
      "status": "YELLOW",
      "detail": "1 names' views older than 90 days (newest view per name, 502 names cached)",
      "dimension": "used"
@@ -168,7 +168,7 @@
     },
     {
      "label": "validation age",
-     "value": "10d",
+     "value": "11d",
      "status": "YELLOW",
      "detail": "the weekly check has not run recently",
      "dimension": "verified"
@@ -183,7 +183,7 @@
     {
      "label": "newest bar",
      "value": "2026-12-18",
-     "status": "GREEN",
+     "status": "YELLOW",
      "detail": "502 series; median series ends 2026-12-18",
      "dimension": "fresh"
     },
@@ -231,7 +231,7 @@
     },
     {
      "label": "validation age",
-     "value": "10d",
+     "value": "11d",
      "status": "YELLOW",
      "detail": "the weekly check has not run recently",
      "dimension": "verified"
@@ -245,21 +245,21 @@
    "metrics": [
     {
      "label": "newest headline",
-     "value": "2026-12-21 (0d)",
+     "value": "2026-12-21 (1d)",
      "status": "GREEN",
      "detail": "publish refuses anything older than 3 days",
      "dimension": "fresh"
     },
     {
      "label": "names with news",
-     "value": "475",
+     "value": "474",
      "status": "GREEN",
      "detail": "of the 500 universe",
      "dimension": "fresh"
     },
     {
      "label": "headlines typed",
-     "value": "4940/4978 (99%)",
+     "value": "4885/4923 (99%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
@@ -280,7 +280,7 @@
     },
     {
      "label": "validation age",
-     "value": "10d",
+     "value": "11d",
      "status": "YELLOW",
      "detail": "the weekly check has not run recently",
      "dimension": "verified"
@@ -294,7 +294,7 @@
    "metrics": [
     {
      "label": "snapshot date",
-     "value": "2026-12-21 (0d)",
+     "value": "2026-12-21 (1d)",
      "status": "GREEN",
      "detail": "sector quadrants, momentum, events \u2014 rebuilt on every publish",
      "dimension": "fresh"
@@ -350,7 +350,7 @@
     },
     {
      "label": "validation age",
-     "value": "10d",
+     "value": "11d",
      "status": "YELLOW",
      "detail": "the weekly check has not run recently",
      "dimension": "verified"
