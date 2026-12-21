@@ -1,11 +1,11 @@
 {
  "as_of": "2026-12-21",
- "generated_at": "2026-12-21T02:35:13Z",
+ "generated_at": "2026-12-21T15:01:21Z",
  "overall": "RED",
  "alerts": [
-  "Fundamentals: 15/232 names analysed with a fresh fundamental view; 89.6% of filings read",
+  "Fundamentals: 15/232 names analysed with a fresh fundamental view; 90.2% of filings read",
   "Technicals: 232/232 names analysed on technicals",
-  "Sentiment / news: newest headline 2026-12-18; 99% typed",
+  "Sentiment / news: newest headline 2026-12-21; 99% typed",
   "Macro: macro snapshot 2026-12-21"
  ],
  "engine": {
@@ -29,7 +29,7 @@
    "trader": 232,
    "trader_v2": 232,
    "fundamental_analyst": 15,
-   "macro_indicator_extractor": 2
+   "macro_indicator_extractor": 3
   }
  },
  "read_receipts": {
@@ -42,8 +42,8 @@
    "unread": 0
   },
   "reads_today": {
-   "accepted": 0,
-   "attempted": 0
+   "accepted": 4,
+   "attempted": 31
   },
   "stale_sessions": 3,
   "stale": []
@@ -80,13 +80,13 @@
   {
    "pillar": "Fundamentals",
    "status": "RED",
-   "headline": "15/232 names analysed with a fresh fundamental view; 89.6% of filings read",
+   "headline": "15/232 names analysed with a fresh fundamental view; 90.2% of filings read",
    "metrics": [
     {
      "label": "filings read",
      "value": "90% current",
-     "status": "YELLOW",
-     "detail": "expected Q2 FY27: 448 current, 24 behind, 0 with an unread filing (0 PDFs)",
+     "status": "GREEN",
+     "detail": "expected Q2 FY27: 451 current, 21 behind, 0 with an unread filing (0 PDFs)",
      "dimension": "fresh"
     },
     {
@@ -98,9 +98,9 @@
     },
     {
      "label": "repair loop",
-     "value": "+0 names since the last run",
-     "status": "RED",
-     "detail": "24 still to repair. The extractor works the ledger's own list, biggest first \u2014 measuring a stale filing does not read it",
+     "value": "+2 names since the last run",
+     "status": "GREEN",
+     "detail": "21 still to repair; ~11 run(s) to clear at this rate. The extractor works the ledger's own list, biggest first \u2014 measuring a stale filing does not read it",
      "dimension": "used"
     },
     {
@@ -112,7 +112,7 @@
     },
     {
      "label": "reads today",
-     "value": "0 accepted / 0 attempted",
+     "value": "4 accepted / 31 attempted",
      "status": "GREEN",
      "detail": "extraction attempts receipted today (UTC) by the 17:00 prep and the weekend backlog job",
      "dimension": "used"
@@ -241,25 +241,25 @@
   {
    "pillar": "Sentiment / news",
    "status": "UNKNOWN",
-   "headline": "newest headline 2026-12-18; 99% typed",
+   "headline": "newest headline 2026-12-21; 99% typed",
    "metrics": [
     {
      "label": "newest headline",
-     "value": "2026-12-18 (3d)",
-     "status": "YELLOW",
+     "value": "2026-12-21 (0d)",
+     "status": "GREEN",
      "detail": "publish refuses anything older than 3 days",
      "dimension": "fresh"
     },
     {
      "label": "names with news",
-     "value": "472",
+     "value": "475",
      "status": "GREEN",
      "detail": "of the 500 universe",
      "dimension": "fresh"
     },
     {
      "label": "headlines typed",
-     "value": "4604/4674 (99%)",
+     "value": "4940/4978 (99%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"

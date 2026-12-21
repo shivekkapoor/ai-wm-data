@@ -4,13 +4,13 @@
  "expected_annual": "FY26",
  "universe": 500,
  "counts": {
-  "current": 448,
-  "behind": 24,
+  "current": 451,
+  "behind": 21,
   "unread": 0,
   "annual_behind": 24,
   "no_filing": 4
  },
- "pct_current": 89.6,
+ "pct_current": 90.2,
  "pct_unread": 0.0,
  "unread_docs_total": 0,
  "rows": [
@@ -3941,12 +3941,12 @@
    "latest_results_title": "Outcome of Board Meeting held on 13.11.2026 and submission of Financial Results for the period ended 30.09.2026.",
    "latest_filing_read": null,
    "unread_results_docs": 0,
-   "latest_extracted_period": "Q1 FY27",
-   "latest_extracted_filing_date": "2026-08-07",
+   "latest_extracted_period": "H1 FY27",
+   "latest_extracted_filing_date": "2026-11-13",
    "latest_extract_written": "2026-12-21",
    "expected_annual": "FY26",
    "latest_annual_period": "FY26",
-   "status": "behind",
+   "status": "current",
    "latest_filing_sha16": null,
    "latest_filing_receipt": null
   },
@@ -4689,7 +4689,7 @@
   {
    "symbol": "ZENTEC",
    "expected_period": "Q2 FY27",
-   "latest_results_filing": "2026-11-18",
+   "latest_results_filing": "2026-12-19",
    "latest_results_title": "Outcome of Board Meeting",
    "latest_filing_read": null,
    "unread_results_docs": 0,
@@ -6581,12 +6581,12 @@
    "latest_results_title": "Craftsman Automation Limited has submitted to the Exchange, the financial results for the period ended September 30, 202",
    "latest_filing_read": null,
    "unread_results_docs": 0,
-   "latest_extracted_period": "Q1 FY27",
-   "latest_extracted_filing_date": "2026-07-29",
+   "latest_extracted_period": "H1 FY27",
+   "latest_extracted_filing_date": "2026-10-28",
    "latest_extract_written": "2026-12-21",
    "expected_annual": "FY26",
    "latest_annual_period": "FY26",
-   "status": "behind",
+   "status": "current",
    "latest_filing_sha16": null,
    "latest_filing_receipt": null
   },
@@ -7429,12 +7429,12 @@
    "latest_results_title": "Outcome of Board Meeting held on 19th October, 2026",
    "latest_filing_read": null,
    "unread_results_docs": 0,
-   "latest_extracted_period": "Q1 FY27",
-   "latest_extracted_filing_date": "2026-07-22",
+   "latest_extracted_period": "Q2 FY27",
+   "latest_extracted_filing_date": "2026-10-19",
    "latest_extract_written": "2026-12-21",
    "expected_annual": "FY26",
    "latest_annual_period": "FY26",
-   "status": "behind",
+   "status": "current",
    "latest_filing_sha16": null,
    "latest_filing_receipt": null
   },
@@ -8018,13 +8018,13 @@
  "previous": {
   "as_of": "2026-12-21",
   "counts": {
-   "current": 448,
-   "behind": 24,
-   "unread": 0,
+   "current": 449,
+   "behind": 20,
+   "unread": 3,
    "annual_behind": 24,
    "no_filing": 4
   },
-  "pct_current": 89.6
+  "pct_current": 89.8
  },
- "repaired_since_previous": 0
+ "repaired_since_previous": 2
 }
