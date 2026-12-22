@@ -1,36 +1,35 @@
 {
- "as_of": "2026-12-22",
- "generated_at": "2026-12-22T13:35:37Z",
+ "as_of": "2026-12-23",
+ "generated_at": "2026-12-22T21:37:12Z",
  "overall": "RED",
  "alerts": [
-  "Fundamentals: 9/145 names analysed with a fresh fundamental view; 90.4% of filings read",
-  "Technicals: 146/145 names analysed on technicals",
-  "Sentiment / news: newest headline 2026-12-22; 100% typed",
-  "Macro: macro snapshot 2026-12-22"
+  "Fundamentals: 9/96 names analysed with a fresh fundamental view; 90.4% of filings read",
+  "Technicals: 96/96 names analysed on technicals",
+  "Sentiment / news: newest headline 2026-12-22; 99% typed",
+  "Macro: macro snapshot 2026-12-23"
  ],
  "engine": {
-  "date": "2026-12-22",
-  "real": 145,
-  "errors": 55,
-  "gated": 800,
-  "other": 4,
-  "fills": 6,
-  "top_error": "cli-unavailable: claude CLI failed for sentiment_analyst and the API fallback is disabled (sentinel ",
-  "last_real_date": "2026-12-22"
+  "date": "2026-12-23",
+  "real": 93,
+  "errors": 0,
+  "gated": 404,
+  "other": 2,
+  "fills": 0,
+  "top_error": "",
+  "last_real_date": "2026-12-23"
  },
  "last_run": {
-  "date": "2026-12-22",
-  "names_analysed": 145,
+  "date": "2026-12-23",
+  "names_analysed": 96,
   "agent_calls": {
-   "sentiment_analyst": 146,
-   "technical_analyst": 146,
-   "timing_analyst": 146,
-   "trader": 145,
-   "trader_v2": 145,
    "macro_strategist": 1,
+   "sentiment_analyst": 96,
+   "technical_analyst": 96,
+   "timing_analyst": 96,
+   "trader": 96,
+   "trader_v2": 96,
    "fundamental_analyst": 9,
-   "devils_advocate": 1,
-   "macro_indicator_extractor": 3
+   "macro_indicator_extractor": 1
   }
  },
  "read_receipts": {
@@ -43,8 +42,8 @@
    "unread": 0
   },
   "reads_today": {
-   "accepted": 2,
-   "attempted": 36
+   "accepted": 0,
+   "attempted": 0
   },
   "stale_sessions": 3,
   "stale": []
@@ -52,26 +51,26 @@
  "pillars": [
   {
    "pillar": "Engine output",
-   "status": "YELLOW",
-   "headline": "145 decisions on 2026-12-22",
+   "status": "GREEN",
+   "headline": "93 decisions on 2026-12-23",
    "metrics": [
     {
      "label": "decisions (latest run)",
-     "value": "145 real / 55 errors / 800 gated",
-     "status": "YELLOW",
-     "detail": "run of 2026-12-22; 6 queued fill(s) of earlier decisions not counted; top error: cli-unavailable: claude CLI failed for sentiment_analyst and the API fallback is disabled (sentinel ",
+     "value": "93 real / 0 errors / 404 gated",
+     "status": "GREEN",
+     "detail": "run of 2026-12-23",
      "dimension": "used"
     },
     {
      "label": "last real decision",
-     "value": "2026-12-22",
+     "value": "2026-12-23",
      "status": "GREEN",
      "detail": "0d ago",
      "dimension": "fresh"
     },
     {
      "label": "trader traces (same date)",
-     "value": "145 traces / 145 decisions",
+     "value": "96 traces / 93 decisions",
      "status": "GREEN",
      "detail": "each decision has a trader trace from the same run",
      "dimension": "verified"
@@ -81,7 +80,7 @@
   {
    "pillar": "Fundamentals",
    "status": "RED",
-   "headline": "9/145 names analysed with a fresh fundamental view; 90.4% of filings read",
+   "headline": "9/96 names analysed with a fresh fundamental view; 90.4% of filings read",
    "metrics": [
     {
      "label": "filings read",
@@ -113,7 +112,7 @@
     },
     {
      "label": "reads today",
-     "value": "2 accepted / 36 attempted",
+     "value": "0 accepted / 0 attempted",
      "status": "GREEN",
      "detail": "extraction attempts receipted today (UTC) by the 17:00 prep and the weekend backlog job",
      "dimension": "used"
@@ -127,7 +126,7 @@
     },
     {
      "label": "rows flagged",
-     "value": "61 (12.2%)",
+     "value": "62 (12.4%)",
      "status": "RED",
      "detail": "failed a validation gate or an independent cross-check",
      "dimension": "correct"
@@ -148,14 +147,14 @@
     },
     {
      "label": "agent ran",
-     "value": "9/145 names",
+     "value": "9/96 names",
      "status": "YELLOW",
-     "detail": "last run 2026-12-22: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
+     "detail": "last run 2026-12-23: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
      "dimension": "used"
     },
     {
      "label": "cached view age",
-     "value": "median 39d, p90 54d",
+     "value": "median 39d, p90 55d",
      "status": "YELLOW",
      "detail": "1 names' views older than 90 days (newest view per name, 502 names cached)",
      "dimension": "used"
@@ -169,7 +168,7 @@
     },
     {
      "label": "validation age",
-     "value": "11d",
+     "value": "12d",
      "status": "YELLOW",
      "detail": "the weekly check has not run recently",
      "dimension": "verified"
@@ -179,13 +178,13 @@
   {
    "pillar": "Technicals",
    "status": "UNKNOWN",
-   "headline": "146/145 names analysed on technicals",
+   "headline": "96/96 names analysed on technicals",
    "metrics": [
     {
      "label": "newest bar",
-     "value": "2026-12-21",
+     "value": "2026-12-22",
      "status": "GREEN",
-     "detail": "502 series; median series ends 2026-12-21",
+     "detail": "502 series; median series ends 2026-12-22",
      "dimension": "fresh"
     },
     {
@@ -218,9 +217,9 @@
     },
     {
      "label": "agent ran",
-     "value": "146/145 names",
+     "value": "96/96 names",
      "status": "GREEN",
-     "detail": "last run 2026-12-22",
+     "detail": "last run 2026-12-23",
      "dimension": "used"
     },
     {
@@ -232,7 +231,7 @@
     },
     {
      "label": "validation age",
-     "value": "11d",
+     "value": "12d",
      "status": "YELLOW",
      "detail": "the weekly check has not run recently",
      "dimension": "verified"
@@ -242,11 +241,11 @@
   {
    "pillar": "Sentiment / news",
    "status": "UNKNOWN",
-   "headline": "newest headline 2026-12-22; 100% typed",
+   "headline": "newest headline 2026-12-22; 99% typed",
    "metrics": [
     {
      "label": "newest headline",
-     "value": "2026-12-22 (0d)",
+     "value": "2026-12-22 (1d)",
      "status": "GREEN",
      "detail": "publish refuses anything older than 3 days",
      "dimension": "fresh"
@@ -260,16 +259,16 @@
     },
     {
      "label": "headlines typed",
-     "value": "5011/5036 (100%)",
+     "value": "4929/4954 (99%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
     },
     {
      "label": "agent ran",
-     "value": "146/145 names",
+     "value": "96/96 names",
      "status": "GREEN",
-     "detail": "last run 2026-12-22",
+     "detail": "last run 2026-12-23",
      "dimension": "used"
     },
     {
@@ -281,7 +280,7 @@
     },
     {
      "label": "validation age",
-     "value": "11d",
+     "value": "12d",
      "status": "YELLOW",
      "detail": "the weekly check has not run recently",
      "dimension": "verified"
@@ -291,11 +290,11 @@
   {
    "pillar": "Macro",
    "status": "UNKNOWN",
-   "headline": "macro snapshot 2026-12-22",
+   "headline": "macro snapshot 2026-12-23",
    "metrics": [
     {
      "label": "snapshot date",
-     "value": "2026-12-22 (0d)",
+     "value": "2026-12-23 (0d)",
      "status": "GREEN",
      "detail": "sector quadrants, momentum, events \u2014 rebuilt on every publish",
      "dimension": "fresh"
@@ -351,7 +350,7 @@
     },
     {
      "label": "validation age",
-     "value": "11d",
+     "value": "12d",
      "status": "YELLOW",
      "detail": "the weekly check has not run recently",
      "dimension": "verified"
