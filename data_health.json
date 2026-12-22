@@ -1,36 +1,36 @@
 {
  "as_of": "2026-12-22",
- "generated_at": "2026-12-21T20:33:27Z",
+ "generated_at": "2026-12-22T01:51:38Z",
  "overall": "RED",
  "alerts": [
-  "Fundamentals: 4/53 names analysed with a fresh fundamental view; 90.2% of filings read",
-  "Technicals: 54/53 names analysed on technicals",
+  "Fundamentals: 9/145 names analysed with a fresh fundamental view; 90.4% of filings read",
+  "Technicals: 146/145 names analysed on technicals",
   "Sentiment / news: newest headline 2026-12-21; 99% typed",
   "Macro: macro snapshot 2026-12-22"
  ],
  "engine": {
   "date": "2026-12-22",
-  "real": 53,
+  "real": 145,
   "errors": 55,
-  "gated": 392,
-  "other": 2,
-  "fills": 0,
+  "gated": 800,
+  "other": 4,
+  "fills": 6,
   "top_error": "cli-unavailable: claude CLI failed for sentiment_analyst and the API fallback is disabled (sentinel ",
   "last_real_date": "2026-12-22"
  },
  "last_run": {
   "date": "2026-12-22",
-  "names_analysed": 53,
+  "names_analysed": 145,
   "agent_calls": {
+   "sentiment_analyst": 146,
+   "technical_analyst": 146,
+   "timing_analyst": 146,
+   "trader": 145,
+   "trader_v2": 145,
    "macro_strategist": 1,
-   "sentiment_analyst": 54,
-   "technical_analyst": 54,
-   "timing_analyst": 54,
-   "trader": 53,
-   "trader_v2": 53,
-   "fundamental_analyst": 4,
+   "fundamental_analyst": 9,
    "devils_advocate": 1,
-   "macro_indicator_extractor": 1
+   "macro_indicator_extractor": 2
   }
  },
  "read_receipts": {
@@ -43,8 +43,8 @@
    "unread": 0
   },
   "reads_today": {
-   "accepted": 0,
-   "attempted": 0
+   "accepted": 1,
+   "attempted": 1
   },
   "stale_sessions": 3,
   "stale": []
@@ -53,13 +53,13 @@
   {
    "pillar": "Engine output",
    "status": "YELLOW",
-   "headline": "53 decisions on 2026-12-22",
+   "headline": "145 decisions on 2026-12-22",
    "metrics": [
     {
      "label": "decisions (latest run)",
-     "value": "53 real / 55 errors / 392 gated",
+     "value": "145 real / 55 errors / 800 gated",
      "status": "YELLOW",
-     "detail": "run of 2026-12-22; top error: cli-unavailable: claude CLI failed for sentiment_analyst and the API fallback is disabled (sentinel ",
+     "detail": "run of 2026-12-22; 6 queued fill(s) of earlier decisions not counted; top error: cli-unavailable: claude CLI failed for sentiment_analyst and the API fallback is disabled (sentinel ",
      "dimension": "used"
     },
     {
@@ -71,7 +71,7 @@
     },
     {
      "label": "trader traces (same date)",
-     "value": "53 traces / 53 decisions",
+     "value": "145 traces / 145 decisions",
      "status": "GREEN",
      "detail": "each decision has a trader trace from the same run",
      "dimension": "verified"
@@ -81,13 +81,13 @@
   {
    "pillar": "Fundamentals",
    "status": "RED",
-   "headline": "4/53 names analysed with a fresh fundamental view; 90.2% of filings read",
+   "headline": "9/145 names analysed with a fresh fundamental view; 90.4% of filings read",
    "metrics": [
     {
      "label": "filings read",
      "value": "90% current",
      "status": "GREEN",
-     "detail": "expected Q2 FY27: 451 current, 21 behind, 0 with an unread filing (0 PDFs)",
+     "detail": "expected Q2 FY27: 452 current, 21 behind, 0 with an unread filing (0 PDFs)",
      "dimension": "fresh"
     },
     {
@@ -113,7 +113,7 @@
     },
     {
      "label": "reads today",
-     "value": "0 accepted / 0 attempted",
+     "value": "1 accepted / 1 attempted",
      "status": "GREEN",
      "detail": "extraction attempts receipted today (UTC) by the 17:00 prep and the weekend backlog job",
      "dimension": "used"
@@ -148,7 +148,7 @@
     },
     {
      "label": "agent ran",
-     "value": "4/53 names",
+     "value": "9/145 names",
      "status": "YELLOW",
      "detail": "last run 2026-12-22: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
      "dimension": "used"
@@ -179,7 +179,7 @@
   {
    "pillar": "Technicals",
    "status": "UNKNOWN",
-   "headline": "54/53 names analysed on technicals",
+   "headline": "146/145 names analysed on technicals",
    "metrics": [
     {
      "label": "newest bar",
@@ -218,7 +218,7 @@
     },
     {
      "label": "agent ran",
-     "value": "54/53 names",
+     "value": "146/145 names",
      "status": "GREEN",
      "detail": "last run 2026-12-22",
      "dimension": "used"
@@ -260,14 +260,14 @@
     },
     {
      "label": "headlines typed",
-     "value": "4885/4923 (99%)",
+     "value": "4863/4901 (99%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
     },
     {
      "label": "agent ran",
-     "value": "54/53 names",
+     "value": "146/145 names",
      "status": "GREEN",
      "detail": "last run 2026-12-22",
      "dimension": "used"
