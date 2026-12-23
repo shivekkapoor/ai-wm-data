@@ -1,35 +1,35 @@
 {
- "as_of": "2026-12-23",
- "generated_at": "2026-12-23T13:24:34Z",
+ "as_of": "2026-12-24",
+ "generated_at": "2026-12-23T20:24:39Z",
  "overall": "RED",
  "alerts": [
-  "Fundamentals: 11/147 names analysed with a fresh fundamental view; 90.4% of filings read",
-  "Technicals: 147/147 names analysed on technicals",
+  "Fundamentals: 3/55 names analysed with a fresh fundamental view; 90.4% of filings read",
+  "Technicals: 55/55 names analysed on technicals",
   "Sentiment / news: newest headline 2026-12-23; 99% typed",
-  "Macro: macro snapshot 2026-12-23"
+  "Macro: macro snapshot 2026-12-24"
  ],
  "engine": {
-  "date": "2026-12-23",
-  "real": 141,
+  "date": "2026-12-24",
+  "real": 50,
   "errors": 0,
-  "gated": 853,
-  "other": 4,
+  "gated": 445,
+  "other": 2,
   "fills": 0,
   "top_error": "",
-  "last_real_date": "2026-12-23"
+  "last_real_date": "2026-12-24"
  },
  "last_run": {
-  "date": "2026-12-23",
-  "names_analysed": 147,
+  "date": "2026-12-24",
+  "names_analysed": 55,
   "agent_calls": {
-   "sentiment_analyst": 147,
-   "technical_analyst": 147,
-   "timing_analyst": 147,
-   "trader": 147,
-   "trader_v2": 147,
-   "fundamental_analyst": 11,
    "macro_strategist": 1,
-   "macro_indicator_extractor": 3
+   "sentiment_analyst": 55,
+   "technical_analyst": 55,
+   "timing_analyst": 55,
+   "trader": 55,
+   "trader_v2": 55,
+   "fundamental_analyst": 3,
+   "macro_indicator_extractor": 1
   }
  },
  "read_receipts": {
@@ -42,8 +42,8 @@
    "unread": 0
   },
   "reads_today": {
-   "accepted": 1,
-   "attempted": 35
+   "accepted": 0,
+   "attempted": 0
   },
   "stale_sessions": 3,
   "stale": []
@@ -52,25 +52,25 @@
   {
    "pillar": "Engine output",
    "status": "GREEN",
-   "headline": "141 decisions on 2026-12-23",
+   "headline": "50 decisions on 2026-12-24",
    "metrics": [
     {
      "label": "decisions (latest run)",
-     "value": "141 real / 0 errors / 853 gated",
+     "value": "50 real / 0 errors / 445 gated",
      "status": "GREEN",
-     "detail": "run of 2026-12-23",
+     "detail": "run of 2026-12-24",
      "dimension": "used"
     },
     {
      "label": "last real decision",
-     "value": "2026-12-23",
+     "value": "2026-12-24",
      "status": "GREEN",
      "detail": "0d ago",
      "dimension": "fresh"
     },
     {
      "label": "trader traces (same date)",
-     "value": "147 traces / 141 decisions",
+     "value": "55 traces / 50 decisions",
      "status": "GREEN",
      "detail": "each decision has a trader trace from the same run",
      "dimension": "verified"
@@ -80,7 +80,7 @@
   {
    "pillar": "Fundamentals",
    "status": "RED",
-   "headline": "11/147 names analysed with a fresh fundamental view; 90.4% of filings read",
+   "headline": "3/55 names analysed with a fresh fundamental view; 90.4% of filings read",
    "metrics": [
     {
      "label": "filings read",
@@ -112,7 +112,7 @@
     },
     {
      "label": "reads today",
-     "value": "1 accepted / 35 attempted",
+     "value": "0 accepted / 0 attempted",
      "status": "GREEN",
      "detail": "extraction attempts receipted today (UTC) by the 17:00 prep and the weekend backlog job",
      "dimension": "used"
@@ -147,14 +147,14 @@
     },
     {
      "label": "agent ran",
-     "value": "11/147 names",
+     "value": "3/55 names",
      "status": "YELLOW",
-     "detail": "last run 2026-12-23: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
+     "detail": "last run 2026-12-24: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
      "dimension": "used"
     },
     {
      "label": "cached view age",
-     "value": "median 39d, p90 55d",
+     "value": "median 40d, p90 56d",
      "status": "YELLOW",
      "detail": "1 names' views older than 90 days (newest view per name, 502 names cached)",
      "dimension": "used"
@@ -168,7 +168,7 @@
     },
     {
      "label": "validation age",
-     "value": "12d",
+     "value": "13d",
      "status": "YELLOW",
      "detail": "the weekly check has not run recently",
      "dimension": "verified"
@@ -178,13 +178,13 @@
   {
    "pillar": "Technicals",
    "status": "UNKNOWN",
-   "headline": "147/147 names analysed on technicals",
+   "headline": "55/55 names analysed on technicals",
    "metrics": [
     {
      "label": "newest bar",
-     "value": "2026-12-22",
+     "value": "2026-12-23",
      "status": "GREEN",
-     "detail": "502 series; median series ends 2026-12-22",
+     "detail": "502 series; median series ends 2026-12-23",
      "dimension": "fresh"
     },
     {
@@ -217,9 +217,9 @@
     },
     {
      "label": "agent ran",
-     "value": "147/147 names",
+     "value": "55/55 names",
      "status": "GREEN",
-     "detail": "last run 2026-12-23",
+     "detail": "last run 2026-12-24",
      "dimension": "used"
     },
     {
@@ -231,7 +231,7 @@
     },
     {
      "label": "validation age",
-     "value": "12d",
+     "value": "13d",
      "status": "YELLOW",
      "detail": "the weekly check has not run recently",
      "dimension": "verified"
@@ -245,7 +245,7 @@
    "metrics": [
     {
      "label": "newest headline",
-     "value": "2026-12-23 (0d)",
+     "value": "2026-12-23 (1d)",
      "status": "GREEN",
      "detail": "publish refuses anything older than 3 days",
      "dimension": "fresh"
@@ -259,16 +259,16 @@
     },
     {
      "label": "headlines typed",
-     "value": "5087/5150 (99%)",
+     "value": "5005/5058 (99%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
     },
     {
      "label": "agent ran",
-     "value": "147/147 names",
+     "value": "55/55 names",
      "status": "GREEN",
-     "detail": "last run 2026-12-23",
+     "detail": "last run 2026-12-24",
      "dimension": "used"
     },
     {
@@ -280,7 +280,7 @@
     },
     {
      "label": "validation age",
-     "value": "12d",
+     "value": "13d",
      "status": "YELLOW",
      "detail": "the weekly check has not run recently",
      "dimension": "verified"
@@ -290,11 +290,11 @@
   {
    "pillar": "Macro",
    "status": "UNKNOWN",
-   "headline": "macro snapshot 2026-12-23",
+   "headline": "macro snapshot 2026-12-24",
    "metrics": [
     {
      "label": "snapshot date",
-     "value": "2026-12-23 (0d)",
+     "value": "2026-12-24 (0d)",
      "status": "GREEN",
      "detail": "sector quadrants, momentum, events \u2014 rebuilt on every publish",
      "dimension": "fresh"
@@ -350,7 +350,7 @@
     },
     {
      "label": "validation age",
-     "value": "12d",
+     "value": "13d",
      "status": "YELLOW",
      "detail": "the weekly check has not run recently",
      "dimension": "verified"
