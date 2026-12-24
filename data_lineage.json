@@ -2625,8 +2625,8 @@
   {
    "symbol": "CANFINHOME",
    "expected_period": "Q2 FY27",
-   "latest_results_filing": "2026-10-09",
-   "latest_results_title": "Please find enclosed Un-Audited Financial Results for the Quarter and Half year ended 30.09.2026.",
+   "latest_results_filing": "2026-12-24",
+   "latest_results_title": "We would like to inform that trading of Shares of the Company shall remain closed from Friday, January 01, 2027 up to 48",
    "latest_filing_read": null,
    "unread_results_docs": 0,
    "latest_extracted_period": "H1 FY27",
@@ -4433,7 +4433,7 @@
   {
    "symbol": "RVNL",
    "expected_period": "Q2 FY27",
-   "latest_results_filing": "2026-11-12",
+   "latest_results_filing": "2026-12-24",
    "latest_results_title": "Outcome of Board Meeting",
    "latest_filing_read": null,
    "unread_results_docs": 0,
@@ -5873,8 +5873,8 @@
   {
    "symbol": "BLS",
    "expected_period": "Q2 FY27",
-   "latest_results_filing": "2026-11-03",
-   "latest_results_title": "BLS International Services Limited has submitted to the Exchange, the financial results for the period ended September 3",
+   "latest_results_filing": "2026-12-22",
+   "latest_results_title": "Outcome of Board Meeting",
    "latest_filing_read": null,
    "unread_results_docs": 0,
    "latest_extracted_period": "H1 FY27",
@@ -6641,8 +6641,8 @@
   {
    "symbol": "HYUNDAI",
    "expected_period": "Q2 FY27",
-   "latest_results_filing": "2026-10-28",
-   "latest_results_title": "Financial Results for the quarter ended September 30, 2026",
+   "latest_results_filing": "2026-12-23",
+   "latest_results_title": "Outcome of Board meeting held on December 23, 2026",
    "latest_filing_read": null,
    "unread_results_docs": 0,
    "latest_extracted_period": "Q2 FY27",
@@ -7025,8 +7025,8 @@
   {
    "symbol": "HONASA",
    "expected_period": "Q2 FY27",
-   "latest_results_filing": "2026-11-06",
-   "latest_results_title": "Press Release on the unaudited financial results for the quarter and half year ended September 30, 2026",
+   "latest_results_filing": "2026-12-24",
+   "latest_results_title": "The Window for trading in the equity shares of the Company will be closed from January 01, 2027 till 48 hours after subm",
    "latest_filing_read": null,
    "unread_results_docs": 0,
    "latest_extracted_period": "H1 FY27",
@@ -7729,8 +7729,8 @@
   {
    "symbol": "OIL",
    "expected_period": "Q2 FY27",
-   "latest_results_filing": "2026-11-12",
-   "latest_results_title": "Financial Results for Q2 and half-year ended 30th September 2026",
+   "latest_results_filing": "2026-12-23",
+   "latest_results_title": "Outcome of Board Meeting",
    "latest_filing_read": null,
    "unread_results_docs": 0,
    "latest_extracted_period": "H1 FY27",
@@ -8018,13 +8018,13 @@
  "previous": {
   "as_of": "2026-12-24",
   "counts": {
-   "current": 451,
+   "current": 452,
    "behind": 21,
-   "unread": 1,
+   "unread": 0,
    "annual_behind": 24,
    "no_filing": 3
   },
-  "pct_current": 90.2
+  "pct_current": 90.4
  },
- "repaired_since_previous": 1
+ "repaired_since_previous": 0
 }
