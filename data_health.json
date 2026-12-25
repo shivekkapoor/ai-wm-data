@@ -1,33 +1,33 @@
 {
  "as_of": "2026-12-25",
- "generated_at": "2026-12-24T22:55:51Z",
+ "generated_at": "2026-12-25T02:41:26Z",
  "overall": "RED",
  "alerts": [
-  "Fundamentals: 22/175 names analysed with a fresh fundamental view; 90.4% of filings read"
+  "Fundamentals: 33/323 names analysed with a fresh fundamental view; 90.4% of filings read"
  ],
  "engine": {
   "date": "2026-12-25",
-  "real": 173,
+  "real": 318,
   "errors": 6,
-  "gated": 319,
-  "other": 2,
-  "fills": 0,
+  "gated": 671,
+  "other": 4,
+  "fills": 3,
   "top_error": "cli-unavailable: claude CLI failed for sentiment_analyst and the API fallback is disabled (sentinel ",
   "last_real_date": "2026-12-25"
  },
  "last_run": {
   "date": "2026-12-25",
-  "names_analysed": 175,
+  "names_analysed": 323,
   "agent_calls": {
-   "macro_indicator_extractor": 1,
+   "macro_indicator_extractor": 2,
    "macro_strategist": 1,
-   "sentiment_analyst": 176,
-   "technical_analyst": 176,
-   "timing_analyst": 175,
-   "trader": 175,
-   "trader_v2": 175,
-   "fundamental_analyst": 22,
-   "devils_advocate": 1
+   "sentiment_analyst": 324,
+   "technical_analyst": 324,
+   "timing_analyst": 323,
+   "trader": 323,
+   "trader_v2": 323,
+   "fundamental_analyst": 33,
+   "devils_advocate": 3
   }
  },
  "read_receipts": {
@@ -41,7 +41,7 @@
   },
   "reads_today": {
    "accepted": 0,
-   "attempted": 0
+   "attempted": 1
   },
   "stale_sessions": 3,
   "stale": []
@@ -50,13 +50,13 @@
   {
    "pillar": "Engine output",
    "status": "GREEN",
-   "headline": "173 decisions on 2026-12-25",
+   "headline": "318 decisions on 2026-12-25",
    "metrics": [
     {
      "label": "decisions (latest run)",
-     "value": "173 real / 6 errors / 319 gated",
+     "value": "318 real / 6 errors / 671 gated",
      "status": "GREEN",
-     "detail": "run of 2026-12-25; top error: cli-unavailable: claude CLI failed for sentiment_analyst and the API fallback is disabled (sentinel ",
+     "detail": "run of 2026-12-25; 3 queued fill(s) of earlier decisions not counted; top error: cli-unavailable: claude CLI failed for sentiment_analyst and the API fallback is disabled (sentinel ",
      "dimension": "used"
     },
     {
@@ -68,7 +68,7 @@
     },
     {
      "label": "trader traces (same date)",
-     "value": "175 traces / 173 decisions",
+     "value": "323 traces / 318 decisions",
      "status": "GREEN",
      "detail": "each decision has a trader trace from the same run",
      "dimension": "verified"
@@ -78,7 +78,7 @@
   {
    "pillar": "Fundamentals",
    "status": "RED",
-   "headline": "22/175 names analysed with a fresh fundamental view; 90.4% of filings read",
+   "headline": "33/323 names analysed with a fresh fundamental view; 90.4% of filings read",
    "metrics": [
     {
      "label": "filings read",
@@ -110,8 +110,8 @@
     },
     {
      "label": "reads today",
-     "value": "0 accepted / 0 attempted",
-     "status": "GREEN",
+     "value": "0 accepted / 1 attempted",
+     "status": "YELLOW",
      "detail": "extraction attempts receipted today (UTC) by the 17:00 prep and the weekend backlog job",
      "dimension": "used"
     },
@@ -145,14 +145,14 @@
     },
     {
      "label": "agent ran",
-     "value": "22/175 names",
+     "value": "33/323 names",
      "status": "YELLOW",
      "detail": "last run 2026-12-25: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
      "dimension": "used"
     },
     {
      "label": "cached view age",
-     "value": "median 41d, p90 57d",
+     "value": "median 40d, p90 57d",
      "status": "YELLOW",
      "detail": "1 names' views older than 90 days (newest view per name, 502 names cached)",
      "dimension": "used"
@@ -169,7 +169,7 @@
   {
    "pillar": "Technicals",
    "status": "GREEN",
-   "headline": "176/175 names analysed on technicals",
+   "headline": "324/323 names analysed on technicals",
    "metrics": [
     {
      "label": "newest bar",
@@ -208,7 +208,7 @@
     },
     {
      "label": "agent ran",
-     "value": "176/175 names",
+     "value": "324/323 names",
      "status": "GREEN",
      "detail": "last run 2026-12-25",
      "dimension": "used"
@@ -217,7 +217,7 @@
      "label": "vs the exchange's own bhavcopy",
      "value": "100.0% agreed",
      "status": "GREEN",
-     "detail": "2490 bar-checks over 5 days, 0 corrected",
+     "detail": "2988 bar-checks over 5 days, 0 corrected",
      "dimension": "verified"
     }
    ]
@@ -243,14 +243,14 @@
     },
     {
      "label": "headlines typed",
-     "value": "4985/4988 (100%)",
+     "value": "4958/4958 (100%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
     },
     {
      "label": "agent ran",
-     "value": "176/175 names",
+     "value": "324/323 names",
      "status": "GREEN",
      "detail": "last run 2026-12-25",
      "dimension": "used"
