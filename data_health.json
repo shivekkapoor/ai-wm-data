@@ -1,33 +1,33 @@
 {
- "as_of": "2026-12-25",
- "generated_at": "2026-12-25T13:41:26Z",
+ "as_of": "2026-12-28",
+ "generated_at": "2026-12-28T00:22:24Z",
  "overall": "RED",
  "alerts": [
-  "Fundamentals: 33/323 names analysed with a fresh fundamental view; 90.4% of filings read"
+  "Fundamentals: 9/150 names analysed with a fresh fundamental view; 90.4% of filings read"
  ],
  "engine": {
-  "date": "2026-12-25",
-  "real": 318,
-  "errors": 6,
-  "gated": 671,
-  "other": 4,
-  "fills": 3,
-  "top_error": "cli-unavailable: claude CLI failed for sentiment_analyst and the API fallback is disabled (sentinel ",
-  "last_real_date": "2026-12-25"
+  "date": "2026-12-28",
+  "real": 149,
+  "errors": 1,
+  "gated": 349,
+  "other": 2,
+  "fills": 0,
+  "top_error": "(psycopg2.OperationalError) could not receive data from server: Operation timed out\nSSL SYSCALL erro",
+  "last_real_date": "2026-12-28"
  },
  "last_run": {
-  "date": "2026-12-25",
-  "names_analysed": 323,
+  "date": "2026-12-28",
+  "names_analysed": 150,
   "agent_calls": {
-   "macro_indicator_extractor": 3,
+   "macro_indicator_extractor": 1,
    "macro_strategist": 1,
-   "sentiment_analyst": 324,
-   "technical_analyst": 324,
-   "timing_analyst": 323,
-   "trader": 323,
-   "trader_v2": 323,
-   "fundamental_analyst": 33,
-   "devils_advocate": 3
+   "sentiment_analyst": 150,
+   "technical_analyst": 150,
+   "timing_analyst": 150,
+   "trader": 150,
+   "trader_v2": 150,
+   "devils_advocate": 2,
+   "fundamental_analyst": 9
   }
  },
  "read_receipts": {
@@ -41,7 +41,7 @@
   },
   "reads_today": {
    "accepted": 0,
-   "attempted": 8
+   "attempted": 0
   },
   "stale_sessions": 3,
   "stale": []
@@ -50,25 +50,25 @@
   {
    "pillar": "Engine output",
    "status": "GREEN",
-   "headline": "318 decisions on 2026-12-25",
+   "headline": "149 decisions on 2026-12-28",
    "metrics": [
     {
      "label": "decisions (latest run)",
-     "value": "318 real / 6 errors / 671 gated",
+     "value": "149 real / 1 errors / 349 gated",
      "status": "GREEN",
-     "detail": "run of 2026-12-25; 3 queued fill(s) of earlier decisions not counted; top error: cli-unavailable: claude CLI failed for sentiment_analyst and the API fallback is disabled (sentinel ",
+     "detail": "run of 2026-12-28; top error: (psycopg2.OperationalError) could not receive data from server: Operation timed out\nSSL SYSCALL erro",
      "dimension": "used"
     },
     {
      "label": "last real decision",
-     "value": "2026-12-25",
+     "value": "2026-12-28",
      "status": "GREEN",
      "detail": "0d ago",
      "dimension": "fresh"
     },
     {
      "label": "trader traces (same date)",
-     "value": "323 traces / 318 decisions",
+     "value": "150 traces / 149 decisions",
      "status": "GREEN",
      "detail": "each decision has a trader trace from the same run",
      "dimension": "verified"
@@ -78,7 +78,7 @@
   {
    "pillar": "Fundamentals",
    "status": "RED",
-   "headline": "33/323 names analysed with a fresh fundamental view; 90.4% of filings read",
+   "headline": "9/150 names analysed with a fresh fundamental view; 90.4% of filings read",
    "metrics": [
     {
      "label": "filings read",
@@ -110,8 +110,8 @@
     },
     {
      "label": "reads today",
-     "value": "0 accepted / 8 attempted",
-     "status": "YELLOW",
+     "value": "0 accepted / 0 attempted",
+     "status": "GREEN",
      "detail": "extraction attempts receipted today (UTC) by the 17:00 prep and the weekend backlog job",
      "dimension": "used"
     },
@@ -145,14 +145,14 @@
     },
     {
      "label": "agent ran",
-     "value": "33/323 names",
+     "value": "9/150 names",
      "status": "YELLOW",
-     "detail": "last run 2026-12-25: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
+     "detail": "last run 2026-12-28: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
      "dimension": "used"
     },
     {
      "label": "cached view age",
-     "value": "median 40d, p90 57d",
+     "value": "median 43d, p90 60d",
      "status": "YELLOW",
      "detail": "1 names' views older than 90 days (newest view per name, 502 names cached)",
      "dimension": "used"
@@ -168,13 +168,13 @@
   },
   {
    "pillar": "Technicals",
-   "status": "GREEN",
-   "headline": "324/323 names analysed on technicals",
+   "status": "YELLOW",
+   "headline": "150/150 names analysed on technicals",
    "metrics": [
     {
      "label": "newest bar",
      "value": "2026-12-24",
-     "status": "GREEN",
+     "status": "YELLOW",
      "detail": "502 series; median series ends 2026-12-24",
      "dimension": "fresh"
     },
@@ -208,9 +208,9 @@
     },
     {
      "label": "agent ran",
-     "value": "324/323 names",
+     "value": "150/150 names",
      "status": "GREEN",
-     "detail": "last run 2026-12-25",
+     "detail": "last run 2026-12-28",
      "dimension": "used"
     },
     {
@@ -224,13 +224,13 @@
   },
   {
    "pillar": "Sentiment / news",
-   "status": "GREEN",
+   "status": "YELLOW",
    "headline": "newest headline 2026-12-25; 99% typed",
    "metrics": [
     {
      "label": "newest headline",
-     "value": "2026-12-25 (0d)",
-     "status": "GREEN",
+     "value": "2026-12-25 (3d)",
+     "status": "YELLOW",
      "detail": "publish refuses anything older than 3 days",
      "dimension": "fresh"
     },
@@ -243,16 +243,16 @@
     },
     {
      "label": "headlines typed",
-     "value": "5073/5110 (99%)",
+     "value": "4773/4810 (99%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
     },
     {
      "label": "agent ran",
-     "value": "324/323 names",
+     "value": "150/150 names",
      "status": "GREEN",
-     "detail": "last run 2026-12-25",
+     "detail": "last run 2026-12-28",
      "dimension": "used"
     },
     {
@@ -267,11 +267,11 @@
   {
    "pillar": "Macro",
    "status": "YELLOW",
-   "headline": "macro snapshot 2026-12-25",
+   "headline": "macro snapshot 2026-12-28",
    "metrics": [
     {
      "label": "snapshot date",
-     "value": "2026-12-25 (0d)",
+     "value": "2026-12-28 (0d)",
      "status": "GREEN",
      "detail": "sector quadrants, momentum, events \u2014 rebuilt on every publish",
      "dimension": "fresh"
