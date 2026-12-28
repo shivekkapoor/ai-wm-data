@@ -1,33 +1,33 @@
 {
  "as_of": "2026-12-28",
- "generated_at": "2026-12-28T00:22:24Z",
+ "generated_at": "2026-12-28T02:09:28Z",
  "overall": "RED",
  "alerts": [
-  "Fundamentals: 9/150 names analysed with a fresh fundamental view; 90.4% of filings read"
+  "Fundamentals: 19/267 names analysed with a fresh fundamental view; 90.4% of filings read"
  ],
  "engine": {
   "date": "2026-12-28",
-  "real": 149,
+  "real": 264,
   "errors": 1,
-  "gated": 349,
-  "other": 2,
+  "gated": 732,
+  "other": 4,
   "fills": 0,
   "top_error": "(psycopg2.OperationalError) could not receive data from server: Operation timed out\nSSL SYSCALL erro",
   "last_real_date": "2026-12-28"
  },
  "last_run": {
   "date": "2026-12-28",
-  "names_analysed": 150,
+  "names_analysed": 267,
   "agent_calls": {
-   "macro_indicator_extractor": 1,
+   "macro_indicator_extractor": 2,
+   "sentiment_analyst": 267,
+   "technical_analyst": 267,
+   "timing_analyst": 267,
+   "trader": 267,
+   "trader_v2": 267,
+   "fundamental_analyst": 19,
    "macro_strategist": 1,
-   "sentiment_analyst": 150,
-   "technical_analyst": 150,
-   "timing_analyst": 150,
-   "trader": 150,
-   "trader_v2": 150,
-   "devils_advocate": 2,
-   "fundamental_analyst": 9
+   "devils_advocate": 2
   }
  },
  "read_receipts": {
@@ -50,11 +50,11 @@
   {
    "pillar": "Engine output",
    "status": "GREEN",
-   "headline": "149 decisions on 2026-12-28",
+   "headline": "264 decisions on 2026-12-28",
    "metrics": [
     {
      "label": "decisions (latest run)",
-     "value": "149 real / 1 errors / 349 gated",
+     "value": "264 real / 1 errors / 732 gated",
      "status": "GREEN",
      "detail": "run of 2026-12-28; top error: (psycopg2.OperationalError) could not receive data from server: Operation timed out\nSSL SYSCALL erro",
      "dimension": "used"
@@ -68,7 +68,7 @@
     },
     {
      "label": "trader traces (same date)",
-     "value": "150 traces / 149 decisions",
+     "value": "267 traces / 264 decisions",
      "status": "GREEN",
      "detail": "each decision has a trader trace from the same run",
      "dimension": "verified"
@@ -78,7 +78,7 @@
   {
    "pillar": "Fundamentals",
    "status": "RED",
-   "headline": "9/150 names analysed with a fresh fundamental view; 90.4% of filings read",
+   "headline": "19/267 names analysed with a fresh fundamental view; 90.4% of filings read",
    "metrics": [
     {
      "label": "filings read",
@@ -145,14 +145,14 @@
     },
     {
      "label": "agent ran",
-     "value": "9/150 names",
+     "value": "19/267 names",
      "status": "YELLOW",
      "detail": "last run 2026-12-28: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
      "dimension": "used"
     },
     {
      "label": "cached view age",
-     "value": "median 43d, p90 60d",
+     "value": "median 42d, p90 60d",
      "status": "YELLOW",
      "detail": "1 names' views older than 90 days (newest view per name, 502 names cached)",
      "dimension": "used"
@@ -169,7 +169,7 @@
   {
    "pillar": "Technicals",
    "status": "YELLOW",
-   "headline": "150/150 names analysed on technicals",
+   "headline": "267/267 names analysed on technicals",
    "metrics": [
     {
      "label": "newest bar",
@@ -208,7 +208,7 @@
     },
     {
      "label": "agent ran",
-     "value": "150/150 names",
+     "value": "267/267 names",
      "status": "GREEN",
      "detail": "last run 2026-12-28",
      "dimension": "used"
@@ -243,14 +243,14 @@
     },
     {
      "label": "headlines typed",
-     "value": "4773/4810 (99%)",
+     "value": "4767/4804 (99%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
     },
     {
      "label": "agent ran",
-     "value": "150/150 names",
+     "value": "267/267 names",
      "status": "GREEN",
      "detail": "last run 2026-12-28",
      "dimension": "used"
