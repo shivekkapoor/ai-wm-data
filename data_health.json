@@ -1,32 +1,32 @@
 {
- "as_of": "2026-12-29",
- "generated_at": "2026-12-29T12:42:32Z",
+ "as_of": "2026-12-30",
+ "generated_at": "2026-12-29T21:56:50Z",
  "overall": "RED",
  "alerts": [
-  "Fundamentals: 15/201 names analysed with a fresh fundamental view; 90.4% of filings read"
+  "Fundamentals: 4/87 names analysed with a fresh fundamental view; 90.4% of filings read"
  ],
  "engine": {
-  "date": "2026-12-29",
-  "real": 197,
-  "errors": 2,
-  "gated": 797,
-  "other": 4,
-  "fills": 6,
-  "top_error": "(psycopg2.OperationalError) could not receive data from server: Operation timed out\nSSL SYSCALL erro",
-  "last_real_date": "2026-12-29"
+  "date": "2026-12-30",
+  "real": 85,
+  "errors": 0,
+  "gated": 413,
+  "other": 2,
+  "fills": 0,
+  "top_error": "",
+  "last_real_date": "2026-12-30"
  },
  "last_run": {
-  "date": "2026-12-29",
-  "names_analysed": 201,
+  "date": "2026-12-30",
+  "names_analysed": 87,
   "agent_calls": {
    "macro_strategist": 1,
-   "sentiment_analyst": 201,
-   "technical_analyst": 201,
-   "timing_analyst": 201,
-   "trader": 201,
-   "trader_v2": 201,
-   "fundamental_analyst": 15,
-   "macro_indicator_extractor": 3
+   "sentiment_analyst": 87,
+   "technical_analyst": 87,
+   "timing_analyst": 87,
+   "trader": 87,
+   "trader_v2": 87,
+   "fundamental_analyst": 4,
+   "macro_indicator_extractor": 1
   }
  },
  "read_receipts": {
@@ -49,25 +49,25 @@
   {
    "pillar": "Engine output",
    "status": "GREEN",
-   "headline": "197 decisions on 2026-12-29",
+   "headline": "85 decisions on 2026-12-30",
    "metrics": [
     {
      "label": "decisions (latest run)",
-     "value": "197 real / 2 errors / 797 gated",
+     "value": "85 real / 0 errors / 413 gated",
      "status": "GREEN",
-     "detail": "run of 2026-12-29; 6 queued fill(s) of earlier decisions not counted; top error: (psycopg2.OperationalError) could not receive data from server: Operation timed out\nSSL SYSCALL erro",
+     "detail": "run of 2026-12-30",
      "dimension": "used"
     },
     {
      "label": "last real decision",
-     "value": "2026-12-29",
+     "value": "2026-12-30",
      "status": "GREEN",
      "detail": "0d ago",
      "dimension": "fresh"
     },
     {
      "label": "trader traces (same date)",
-     "value": "201 traces / 197 decisions",
+     "value": "87 traces / 85 decisions",
      "status": "GREEN",
      "detail": "each decision has a trader trace from the same run",
      "dimension": "verified"
@@ -77,7 +77,7 @@
   {
    "pillar": "Fundamentals",
    "status": "RED",
-   "headline": "15/201 names analysed with a fresh fundamental view; 90.4% of filings read",
+   "headline": "4/87 names analysed with a fresh fundamental view; 90.4% of filings read",
    "metrics": [
     {
      "label": "filings read",
@@ -144,16 +144,16 @@
     },
     {
      "label": "agent ran",
-     "value": "15/201 names",
+     "value": "4/87 names",
      "status": "YELLOW",
-     "detail": "last run 2026-12-29: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
+     "detail": "last run 2026-12-30: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
      "dimension": "used"
     },
     {
      "label": "cached view age",
-     "value": "median 42d, p90 61d",
+     "value": "median 43d, p90 62d",
      "status": "YELLOW",
-     "detail": "1 names' views older than 90 days (newest view per name, 502 names cached)",
+     "detail": "2 names' views older than 90 days (newest view per name, 502 names cached)",
      "dimension": "used"
     },
     {
@@ -168,13 +168,13 @@
   {
    "pillar": "Technicals",
    "status": "GREEN",
-   "headline": "201/201 names analysed on technicals",
+   "headline": "87/87 names analysed on technicals",
    "metrics": [
     {
      "label": "newest bar",
-     "value": "2026-12-28",
+     "value": "2026-12-29",
      "status": "GREEN",
-     "detail": "502 series; median series ends 2026-12-28",
+     "detail": "502 series; median series ends 2026-12-29",
      "dimension": "fresh"
     },
     {
@@ -207,9 +207,9 @@
     },
     {
      "label": "agent ran",
-     "value": "201/201 names",
+     "value": "87/87 names",
      "status": "GREEN",
-     "detail": "last run 2026-12-29",
+     "detail": "last run 2026-12-30",
      "dimension": "used"
     },
     {
@@ -228,7 +228,7 @@
    "metrics": [
     {
      "label": "newest headline",
-     "value": "2026-12-29 (0d)",
+     "value": "2026-12-29 (1d)",
      "status": "GREEN",
      "detail": "publish refuses anything older than 3 days",
      "dimension": "fresh"
@@ -242,16 +242,16 @@
     },
     {
      "label": "headlines typed",
-     "value": "5087/5143 (99%)",
+     "value": "5015/5070 (99%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
     },
     {
      "label": "agent ran",
-     "value": "201/201 names",
+     "value": "87/87 names",
      "status": "GREEN",
-     "detail": "last run 2026-12-29",
+     "detail": "last run 2026-12-30",
      "dimension": "used"
     },
     {
@@ -266,11 +266,11 @@
   {
    "pillar": "Macro",
    "status": "YELLOW",
-   "headline": "macro snapshot 2026-12-29",
+   "headline": "macro snapshot 2026-12-30",
    "metrics": [
     {
      "label": "snapshot date",
-     "value": "2026-12-29 (0d)",
+     "value": "2026-12-30 (0d)",
      "status": "GREEN",
      "detail": "sector quadrants, momentum, events \u2014 rebuilt on every publish",
      "dimension": "fresh"
