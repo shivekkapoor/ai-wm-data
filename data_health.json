@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-29",
- "generated_at": "2026-12-29T01:43:26Z",
+ "generated_at": "2026-12-29T12:42:32Z",
  "overall": "RED",
  "alerts": [
   "Fundamentals: 15/201 names analysed with a fresh fundamental view; 90.4% of filings read"
@@ -26,7 +26,7 @@
    "trader": 201,
    "trader_v2": 201,
    "fundamental_analyst": 15,
-   "macro_indicator_extractor": 2
+   "macro_indicator_extractor": 3
   }
  },
  "read_receipts": {
@@ -224,25 +224,25 @@
   {
    "pillar": "Sentiment / news",
    "status": "GREEN",
-   "headline": "newest headline 2026-12-28; 100% typed",
+   "headline": "newest headline 2026-12-29; 99% typed",
    "metrics": [
     {
      "label": "newest headline",
-     "value": "2026-12-28 (1d)",
+     "value": "2026-12-29 (0d)",
      "status": "GREEN",
      "detail": "publish refuses anything older than 3 days",
      "dimension": "fresh"
     },
     {
      "label": "names with news",
-     "value": "479",
+     "value": "483",
      "status": "GREEN",
      "detail": "of the 500 universe",
      "dimension": "fresh"
     },
     {
      "label": "headlines typed",
-     "value": "4928/4934 (100%)",
+     "value": "5087/5143 (99%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
