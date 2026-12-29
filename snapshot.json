@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:37:24.059638+05:30",
+  "generated_at": "2026-12-30T02:48:48.884444+05:30",
   "portfolio": {
     "cash_inr": 8416.74,
     "invested_inr": 920736.85,
@@ -25,7 +25,7 @@
     "twr_pct": -3.92,
     "money_weighted_pct": -3.79,
     "return_method": "time_weighted",
-    "twr_pct_v2": -3.9,
+    "twr_pct_v2": -4.27,
     "nav_history_v2": [
       {
         "date": "2026-06-02",
@@ -610,12 +610,16 @@
       {
         "date": "2026-12-28",
         "value": 962227.24
+      },
+      {
+        "date": "2026-12-29",
+        "value": 958520.72
       }
     ],
     "nav_v2_reconcile": {
       "available": true,
       "twr_pct_v1": -3.92,
-      "twr_pct_v2": -3.9,
+      "twr_pct_v2": -4.27,
       "n_common": 146,
       "max_abs_diff_inr": 38412.45,
       "max_abs_diff_pct": 4.4451,
@@ -706,7 +710,7 @@
         "2026-12-28"
       ],
       "flag_pct": 1.0,
-      "computed_through": "2026-12-28",
+      "computed_through": "2026-12-29",
       "versions": 283,
       "trades": 461,
       "trades_audit_dated": 436,
@@ -108011,506 +108015,6 @@
         "peer_count": 473
       }
     },
-    "WELSPUNLIV": {
-      "fundamental": {
-        "thesis": "Welspun Living is a home-textiles maker with a market cap of about Rs 19,689 cr, and it is recovering from a very weak FY26. Q2FY27 revenue rose 16.9% YoY to Rs 2,870 cr and PAT rose to Rs 170 cr from about Rs 15 cr, with PAT margin improving from 0.1% in Q3FY26 to 5.8% in Q1FY27 and 5.9% in Q2FY27; however, growth slowed from +23.7% in Q1, the table's 'accelerating' signal mainly reflects a low base, and revenue is only about back to its implied Q2FY25 level. Valuation is fair using EV/EBITDA as the main yardstick: 23.2x is in line with the 23.3x broad-market median (P49), forward P/E of 22.5x is also mid-pack (P48), and the 71.6x trailing P/E (P84) looks inflated by depressed earnings, as the latest quarter annualises to about 29x; trading at 92% of the 52-week range limits upside, while the consensus target data looks unreliable because it does not reconcile with that range. The biggest risk is that the recovery has only two quarters of evidence, and this analysis had no usable management guidance or Q2 EBITDA margin to test its durability.",
-        "valuation_grade": "fair",
-        "growth_grade": "moderate",
-        "risk_grade": "medium",
-        "conviction": 0.5,
-        "from_cache": true
-      },
-      "earnings_surprise": {
-        "filing_date": "2026-10-31",
-        "document_kind": "financial_results",
-        "days_since_filing": 60,
-        "reaction_1d_pct": 10.62,
-        "reaction_2d_pct": 10.62,
-        "surprise": "positive_surprise",
-        "freshness": "medium"
-      },
-      "peer_valuation": {
-        "sector": "Consumer Discr.",
-        "as_of": "2026-12-30",
-        "metrics": {
-          "trailing_pe": {
-            "stock_value": 71.6,
-            "sector_median": 35.2,
-            "pct_rank": 83.9,
-            "premium_pct": 103.6,
-            "label": "expensive",
-            "cheapest_peers": [
-              "ZFCVINDIA",
-              "IDEA"
-            ],
-            "priciest_peers": [
-              "NSLNISP",
-              "PTCIL"
-            ],
-            "peer_count": 473
-          },
-          "forward_pe": {
-            "stock_value": 22.5,
-            "sector_median": 23.2,
-            "pct_rank": 48.0,
-            "premium_pct": -3.1,
-            "label": "fair",
-            "cheapest_peers": [
-              "CHENNPETRO",
-              "MRPL"
-            ],
-            "priciest_peers": [
-              "DEVYANI",
-              "NYKAA"
-            ],
-            "peer_count": 472
-          },
-          "pb_ratio": {
-            "stock_value": 4.0,
-            "sector_median": 4.6,
-            "pct_rank": 45.0,
-            "premium_pct": -12.1,
-            "label": "fair",
-            "cheapest_peers": [
-              "GICRE",
-              "RPOWER"
-            ],
-            "priciest_peers": [
-              "ANANDRATHI",
-              "FACT"
-            ],
-            "peer_count": 490
-          },
-          "ev_ebitda": {
-            "stock_value": 23.2,
-            "sector_median": 23.3,
-            "pct_rank": 49.0,
-            "premium_pct": -0.4,
-            "label": "fair",
-            "cheapest_peers": [
-              "BBTC",
-              "NIACL"
-            ],
-            "priciest_peers": [
-              "FIRSTCRY",
-              "BDL"
-            ],
-            "peer_count": 403
-          }
-        },
-        "verdict": "expensive",
-        "pe_pct_rank": 83.9,
-        "pe_premium_pct": 103.6,
-        "pe_sector_median": 35.2,
-        "peer_count": 473
-      }
-    },
-    "IPCALAB": {
-      "fundamental": {
-        "thesis": "IPCA Laboratories is a mid-cap Indian drug maker, mainly selling chronic and pain-management brands in India (about 45% of revenue) and exporting formulations and APIs (about 55%); its US generics exposure is limited, so the patented-drug US tariff mostly doesn't apply. H1 FY27 revenue grew 17.1% YoY to Rs 5,698 cr and PAT rose 50.7% to Rs 814 cr, and EBITDA margin widened 280 bps to 22.9%, in line with the 22-22.3% FY27 guidance. However, the quarter split shows a slowdown: Q2 revenue of about Rs 2,910 cr grew roughly 14% YoY, down from 20.8% in Q1, and the Q2 PAT margin of about 13.4% is below Q1's 15.2%. On valuation, a trailing P/E of 38x and EV/EBITDA of 22.6x sit at the top of the 28-40x pharma range and at the 69th percentile of peers on P/E (about 4% above the median), so it grades fair rather than cheap; the stock trades at 96% of its 52-week range and the mean sell-side target is only about 5.5% above the price, so much of the good news looks priced in. The main risks are that cash conversion has weakened (CFO/PAT fell to 0.70x in H1 FY27 from 1.51x a year ago, with free cash flow of only Rs 130 cr) and that legal provisions keep recurring (the Servier/Perindopril settlement this half, an EU fine last year).",
-        "valuation_grade": "fair",
-        "growth_grade": "strong",
-        "risk_grade": "medium",
-        "conviction": 0.58,
-        "from_cache": true
-      },
-      "earnings_surprise": {
-        "filing_date": "2026-11-05",
-        "document_kind": "financial_results",
-        "days_since_filing": 55,
-        "reaction_1d_pct": -1.53,
-        "reaction_2d_pct": -0.62,
-        "surprise": "inline",
-        "freshness": "medium"
-      },
-      "peer_valuation": {
-        "sector": "Healthcare",
-        "as_of": "2026-12-30",
-        "metrics": {
-          "trailing_pe": {
-            "stock_value": 38.0,
-            "sector_median": 36.4,
-            "pct_rank": 69.2,
-            "premium_pct": 4.4,
-            "label": "fair",
-            "cheapest_peers": [
-              "LUPIN",
-              "ZYDUSLIFE"
-            ],
-            "priciest_peers": [
-              "TORNTPHARM",
-              "LAURUSLABS"
-            ],
-            "peer_count": 14
-          },
-          "forward_pe": {
-            "stock_value": 28.0,
-            "sector_median": 25.5,
-            "pct_rank": 69.2,
-            "premium_pct": 9.8,
-            "label": "fair",
-            "cheapest_peers": [
-              "AUROPHARMA",
-              "DRREDDY"
-            ],
-            "priciest_peers": [
-              "DIVISLAB",
-              "LAURUSLABS"
-            ],
-            "peer_count": 14
-          },
-          "pb_ratio": {
-            "stock_value": 6.2,
-            "sector_median": 5.9,
-            "pct_rank": 53.8,
-            "premium_pct": 5.8,
-            "label": "fair",
-            "cheapest_peers": [
-              "AUROPHARMA",
-              "DRREDDY"
-            ],
-            "priciest_peers": [
-              "TORNTPHARM",
-              "LAURUSLABS"
-            ],
-            "peer_count": 14
-          },
-          "ev_ebitda": {
-            "stock_value": 22.6,
-            "sector_median": 21.4,
-            "pct_rank": 53.8,
-            "premium_pct": 5.7,
-            "label": "fair",
-            "cheapest_peers": [
-              "AUROPHARMA",
-              "LUPIN"
-            ],
-            "priciest_peers": [
-              "DIVISLAB",
-              "LAURUSLABS"
-            ],
-            "peer_count": 14
-          }
-        },
-        "verdict": "fair",
-        "pe_pct_rank": 69.2,
-        "pe_premium_pct": 4.4,
-        "pe_sector_median": 36.4,
-        "peer_count": 14
-      }
-    },
-    "FACT": {
-      "fundamental": {
-        "thesis": "Fertilisers and Chemicals Travancore (FACT) is a government-owned fertiliser maker. Its profits depend on the government's subsidy and pricing rules and on imported inputs like sulphur and ammonia, so it behaves like a commodity cyclical rather than a consumer franchise like paints. Revenue has grown strongly: Q1 FY27 revenue was \u20b91,484 cr (+41.9% YoY) and FY26 was \u20b95,736 cr (+41.0%). Profit has not followed, with an H1 FY27 net loss of \u20b939.6 cr (-1.5% margin), finance costs of \u20b9123.6 cr (about 4.4\u00d7 pre-tax profit), operating cash flow of -\u20b9142 cr, and \u20b964 cr of sulphur subsidy propping up the half. Using EV/EBITDA, the right yardstick for a capital-intensive, loss-making cyclical, the stock trades at 120.6\u00d7 against a broad-market median of 23.3\u00d7 (P99), alongside 36.8\u00d7 P/B and 21.8\u00d7 sales, so it is clearly expensive for a business that barely breaks even. The biggest risk is the balance sheet: high debt, \u20b9389.5 cr of disputed penal interest owed to the Department of Fertilizers that has not been booked, and an unresolved restructuring request, any of which could hit book value hard.",
-        "valuation_grade": "expensive",
-        "growth_grade": "weak",
-        "risk_grade": "high",
-        "conviction": 0.6,
-        "from_cache": true
-      },
-      "earnings_surprise": {
-        "filing_date": "2026-12-10",
-        "document_kind": "financial_results",
-        "days_since_filing": 20,
-        "reaction_1d_pct": -0.33,
-        "reaction_2d_pct": 1.61,
-        "surprise": "inline",
-        "freshness": "high"
-      },
-      "peer_valuation": {
-        "sector": "Materials",
-        "as_of": "2026-12-30",
-        "metrics": {
-          "ev_ebitda": {
-            "stock_value": 120.6,
-            "sector_median": 23.3,
-            "pct_rank": 98.8,
-            "premium_pct": 417.3,
-            "label": "expensive",
-            "cheapest_peers": [
-              "BBTC",
-              "NIACL"
-            ],
-            "priciest_peers": [
-              "FIRSTCRY",
-              "BDL"
-            ],
-            "peer_count": 403
-          }
-        },
-        "verdict": "unknown",
-        "pe_pct_rank": null,
-        "pe_premium_pct": null,
-        "pe_sector_median": null,
-        "peer_count": 0
-      }
-    },
-    "BSE": {
-      "fundamental": {
-        "thesis": "BSE is India's second-largest stock exchange. Its revenue comes mainly from equity-derivatives transaction charges, with additional income from cash equities, the StAR MF mutual-fund platform, the SME listing platform and index services, and it carries no debt. In H1 FY27, revenue grew 49% YoY to about \u20b93,257 cr and PAT grew 55% to about \u20b91,680 cr, at a PAT margin of about 52%. Growth is slowing, though: revenue growth was +63.5% in Q1 FY27 and FY26, and the H1 numbers imply roughly +38% for Q2 alone, while EBITDA margin fell from 77.5% to 69% across the two H1 readings. BSE is an exchange, not a lender, so I graded valuation on earnings multiples (P/E and EV/EBITDA), not P/B. Trailing P/E is 48.1x and forward P/E is 37.8x, against a broad-market median of 35.2x (P68). EV/EBITDA of 28.4x sits at P63. Because the forward multiple is lower than the trailing one and FY EPS estimates rose 10.5% over the last 30 days, I grade it fair, not expensive. With the price about 1% below the mean analyst target and in the middle of its 52-week range, upside from re-rating looks limited. The biggest risk is that around 75% of revenue depends on derivatives transaction charges, which leaves BSE exposed to SEBI curbs on F&O or expiry days and to NSE's pricing response.",
-        "valuation_grade": "fair",
-        "growth_grade": "strong",
-        "risk_grade": "medium",
-        "conviction": 0.55,
-        "from_cache": true
-      },
-      "earnings_surprise": {
-        "filing_date": "2026-11-04",
-        "document_kind": "financial_results",
-        "days_since_filing": 56,
-        "reaction_1d_pct": 3.39,
-        "reaction_2d_pct": 3.66,
-        "surprise": "positive_surprise",
-        "freshness": "medium"
-      },
-      "peer_valuation": {
-        "sector": "Financials",
-        "as_of": "2026-12-30",
-        "metrics": {
-          "trailing_pe": {
-            "stock_value": 48.1,
-            "sector_median": 35.2,
-            "pct_rank": 67.6,
-            "premium_pct": 36.7,
-            "label": "fair",
-            "cheapest_peers": [
-              "ZFCVINDIA",
-              "IDEA"
-            ],
-            "priciest_peers": [
-              "NSLNISP",
-              "PTCIL"
-            ],
-            "peer_count": 473
-          },
-          "forward_pe": {
-            "stock_value": 37.8,
-            "sector_median": 23.2,
-            "pct_rank": 77.9,
-            "premium_pct": 62.7,
-            "label": "expensive",
-            "cheapest_peers": [
-              "CHENNPETRO",
-              "MRPL"
-            ],
-            "priciest_peers": [
-              "DEVYANI",
-              "NYKAA"
-            ],
-            "peer_count": 472
-          },
-          "pb_ratio": {
-            "stock_value": 17.4,
-            "sector_median": 4.6,
-            "pct_rank": 94.3,
-            "premium_pct": 278.1,
-            "label": "expensive",
-            "cheapest_peers": [
-              "GICRE",
-              "RPOWER"
-            ],
-            "priciest_peers": [
-              "ANANDRATHI",
-              "FACT"
-            ],
-            "peer_count": 490
-          },
-          "ev_ebitda": {
-            "stock_value": 28.4,
-            "sector_median": 23.3,
-            "pct_rank": 62.7,
-            "premium_pct": 21.8,
-            "label": "fair",
-            "cheapest_peers": [
-              "BBTC",
-              "NIACL"
-            ],
-            "priciest_peers": [
-              "FIRSTCRY",
-              "BDL"
-            ],
-            "peer_count": 403
-          }
-        },
-        "verdict": "fair",
-        "pe_pct_rank": 67.6,
-        "pe_premium_pct": 36.7,
-        "pe_sector_median": 35.2,
-        "peer_count": 473
-      }
-    },
-    "TBOTEK": {
-      "fundamental": {
-        "thesis": "TBO Tek runs a B2B travel-distribution platform that connects travel agents worldwide to hotel and airline inventory, and since the Classic Vacations acquisition it also has a North American leisure arm. In Q2FY27 reported revenue of \u20b9866 cr grew 52.5% YoY, slower than Q1's +81%, and most of that headline growth comes from the acquisition: organic GTV grew 22% and organic gross profit 21%, while organic adjusted EBITDA grew 36%. Consolidated EBITDA margin has contracted from 22.5% to 17.6% over the trend window, and the last PAT margin we have is 9.0% in Q1FY27, down from about 14% a year earlier, because the lower-margin Classic Vacations business now makes up more of the mix. Q2 PAT was not available from the filings, and the revenue scale in the trend table does not match the yfinance rows, so treat the absolute figures with some caution. On valuation, the sector card says platform names should be judged on EV/EBITDA and growth delivery, not P/E alone: at 39.3x EV/EBITDA (P81 vs the broad market) and 68.4x trailing P/E (P83), with the stock at 88.8% of its 52-week range, the shares look expensive even though the forward P/E of 33.5x assumes strong earnings growth. The biggest risk is that the price assumes perfection while FY EPS estimates were cut about 10% in the last 30 days and governance issues are piling up: an unprovisioned ED/FEMA penalty of about \u20b922 cr, an \u20b98.1 cr employee fraud at an overseas subsidiary, and \u20b98.9 cr of FX losses.",
-        "valuation_grade": "expensive",
-        "growth_grade": "strong",
-        "risk_grade": "high",
-        "conviction": 0.45,
-        "from_cache": true
-      },
-      "earnings_surprise": {
-        "filing_date": "2026-11-02",
-        "document_kind": "financial_results",
-        "days_since_filing": 58,
-        "reaction_1d_pct": 4.06,
-        "reaction_2d_pct": -0.39,
-        "surprise": "positive_surprise",
-        "freshness": "medium"
-      },
-      "peer_valuation": {
-        "sector": "Consumer Discr.",
-        "as_of": "2026-12-30",
-        "metrics": {
-          "trailing_pe": {
-            "stock_value": 68.4,
-            "sector_median": 35.2,
-            "pct_rank": 82.6,
-            "premium_pct": 94.4,
-            "label": "expensive",
-            "cheapest_peers": [
-              "ZFCVINDIA",
-              "IDEA"
-            ],
-            "priciest_peers": [
-              "NSLNISP",
-              "PTCIL"
-            ],
-            "peer_count": 473
-          },
-          "forward_pe": {
-            "stock_value": 33.5,
-            "sector_median": 23.2,
-            "pct_rank": 71.3,
-            "premium_pct": 44.4,
-            "label": "fair",
-            "cheapest_peers": [
-              "CHENNPETRO",
-              "MRPL"
-            ],
-            "priciest_peers": [
-              "DEVYANI",
-              "NYKAA"
-            ],
-            "peer_count": 472
-          },
-          "pb_ratio": {
-            "stock_value": 11.6,
-            "sector_median": 4.6,
-            "pct_rank": 86.5,
-            "premium_pct": 151.2,
-            "label": "expensive",
-            "cheapest_peers": [
-              "GICRE",
-              "RPOWER"
-            ],
-            "priciest_peers": [
-              "ANANDRATHI",
-              "FACT"
-            ],
-            "peer_count": 490
-          },
-          "ev_ebitda": {
-            "stock_value": 39.3,
-            "sector_median": 23.3,
-            "pct_rank": 80.8,
-            "premium_pct": 68.4,
-            "label": "expensive",
-            "cheapest_peers": [
-              "BBTC",
-              "NIACL"
-            ],
-            "priciest_peers": [
-              "FIRSTCRY",
-              "BDL"
-            ],
-            "peer_count": 403
-          }
-        },
-        "verdict": "expensive",
-        "pe_pct_rank": 82.6,
-        "pe_premium_pct": 94.4,
-        "pe_sector_median": 35.2,
-        "peer_count": 473
-      }
-    },
-    "PPLPHARMA": {
-      "fundamental": {
-        "thesis": "Piramal Pharma is a loss-making midcap pharma company (market cap about \u20b921,256 cr) with a contract drug manufacturing (CDMO) business, recently expanded by raising its stake in vaccine and biologics CDMO Yapan Bio to 74%; the filings data provided does not establish its market position. Revenue growth has accelerated from -8.8% in Q2 FY26 to +17.4% in Q1 FY27 and about +28% in Q2 FY27 (about \u20b92,617 cr, derived as H1 less Q1), though against a weak base, while EBITDA margin rose from 11.0% to about 15.4% and PAT improved from a \u20b999 cr loss to about \u20b95 cr profit, leaving H1 at a \u20b964 cr loss versus \u20b9181 cr a year earlier. Valuation is fair using EV/EBITDA, the better yardstick for a capital-intensive CDMO with negative earnings: the snapshot's 28.5x is P63 against a broad-market peer set, or roughly 22x on my estimate of trailing EBITDA, while trailing P/E is not meaningful, forward P/E of 37x is within the 28-40x pharma range, and the stock sits at 31.5% of its 52-week range. The biggest risk is that recovery depends on a stretched balance sheet, with H1 free cash flow of -\u20b9468 cr and net debt of \u20b95,097 cr; the reported 7.21x leverage appears to use unannualised H1 EBITDA, with about 4.2x being my trailing estimate, and the +8% consensus upside and 9% dividend yield look unreliable because the 52-week data and market cap imply a price near \u20b9160.",
-        "valuation_grade": "fair",
-        "growth_grade": "strong",
-        "risk_grade": "high",
-        "conviction": 0.45,
-        "from_cache": true
-      },
-      "earnings_surprise": {
-        "filing_date": "2026-10-27",
-        "document_kind": "financial_results",
-        "days_since_filing": 64,
-        "reaction_1d_pct": 19.28,
-        "reaction_2d_pct": 18.25,
-        "surprise": "positive_surprise",
-        "freshness": "low"
-      },
-      "peer_valuation": {
-        "sector": "Healthcare",
-        "as_of": "2026-12-30",
-        "metrics": {
-          "forward_pe": {
-            "stock_value": 37.0,
-            "sector_median": 23.2,
-            "pct_rank": 77.3,
-            "premium_pct": 59.2,
-            "label": "expensive",
-            "cheapest_peers": [
-              "CHENNPETRO",
-              "MRPL"
-            ],
-            "priciest_peers": [
-              "DEVYANI",
-              "NYKAA"
-            ],
-            "peer_count": 472
-          },
-          "pb_ratio": {
-            "stock_value": 2.5,
-            "sector_median": 4.6,
-            "pct_rank": 26.2,
-            "premium_pct": -46.4,
-            "label": "fair",
-            "cheapest_peers": [
-              "GICRE",
-              "RPOWER"
-            ],
-            "priciest_peers": [
-              "ANANDRATHI",
-              "FACT"
-            ],
-            "peer_count": 490
-          },
-          "ev_ebitda": {
-            "stock_value": 28.5,
-            "sector_median": 23.3,
-            "pct_rank": 62.9,
-            "premium_pct": 22.3,
-            "label": "fair",
-            "cheapest_peers": [
-              "BBTC",
-              "NIACL"
-            ],
-            "priciest_peers": [
-              "FIRSTCRY",
-              "BDL"
-            ],
-            "peer_count": 403
-          }
-        },
-        "verdict": "expensive",
-        "pe_pct_rank": 77.3,
-        "pe_premium_pct": 59.2,
-        "pe_sector_median": 23.2,
-        "peer_count": 472
-      }
-    },
     "AMBER": {
       "fundamental": {
         "thesis": "Amber Enterprises is a contract manufacturer of room-AC components and electronics (it also owns PCB maker IL JIN Electronics), so its earnings ride on consumer durables and electronics outsourcing. Revenue jumped 59.5% YoY to \u20b92,627 cr in Q2 FY27, following +7.9% in Q1 FY27, but the business made a loss of \u20b966 cr (PAT margin -2.5%), double the \u20b932 cr loss a year ago; PAT margin has fallen from 2.8% in FY26 and 2.5% in Q1 FY27, and H1 FY27 free cash flow was -\u20b91,583 cr. Because margins are thin and the business is capital-heavy, I graded valuation on EV/EBITDA plus forward P/E: EV/EBITDA is 32.7\u00d7 (P69 vs the market, +40% vs median), forward P/E is 41.9\u00d7 (P85), trailing P/E is 159\u00d7 and ROE is only 5.6% against P/B of 6.4\u00d7, so the stock looks expensive even next to the sector card's 60-100\u00d7 premium norm. The biggest warning is that sell-side FY EPS estimates were cut 16.7% in 30 days and 18.5% in 90 days while 17 of 24 analysts still rate it a buy, a pattern that often comes before a de-rating. Data caveats: the trend table is internally inconsistent (H1 FY27 \u20b96,515 cr does not equal Q1 + Q2 of \u20b95,290 cr; the PAT YoY figure is labelled +106.4% when the loss actually widened), and the reported debt/equity of 46.57 is probably a percentage (about 0.47\u00d7), not extreme leverage.",
@@ -108605,33 +108109,33 @@
         "peer_count": 473
       }
     },
-    "PHOENIXLTD": {
+    "GILLETTE": {
       "fundamental": {
-        "thesis": "Phoenix Mills is India's leading owner-operator of large urban malls (with a growing office and small residential arm), so it earns mainly from recurring rent rather than one-off home sales. The residential-developer sector card does not really fit it; I judged it on annuity metrics: Q2FY27 annuity EBITDA grew 21% YoY to \u20b9669 cr, mall consumption rose 25%, and office occupancy improved from 70% to 79%. Reported revenue is slowing, though. H1FY27 revenue was \u20b92,228 cr (+7.7% YoY), down from +12.8% in Q1FY27 and +16.0% in FY26, which implies only about +3% in Q2 (\u20b91,153 cr), mainly because residential recognition was weak at \u20b962 cr in H1. Q2 PAT margin was 28.3%. On valuation I used EV/EBITDA, the right yardstick for a capital-heavy rental business: at 28.3x it is about 21% above the broad-market median of 23.3x, P/B of 6.0x sits against an ROE of only 11.1%, and trailing P/E of 53x is above the 20\u201335x real-estate band, so the stock looks expensive for management's guided 14\u201315% rental growth. The biggest risk is that heavy capex and acquisitions (~\u20b91,500 cr capex in H1, \u20b91,350 cr for the ISMDPL stake) keep free cash flow lumpy (H1FY27 FCF was -\u20b928 cr) while the price already assumes flawless mall ramp-ups.",
-        "valuation_grade": "expensive",
+        "thesis": "Gillette India is the listed Indian arm of P&G's grooming franchise, holding a leading share in razors and blades (about 80% of revenue) plus a smaller Oral-B oral care business (about 20%); it carries no debt and pays out most of its profit as dividends. Revenue growth slowed sharply in Q2FY27 to +4.0% YoY (\u20b9846 cr) from +10.8% in Q1FY27 and +15.2% in Q3FY26, so the pre-computed 'accelerating' label is wrong for the latest quarter. PAT rose +11.0% YoY to \u20b9159 cr, but PAT margin of 18.8% is down from 20.4% in Q1 and 21.8% in Q3FY26, so margins are only up against a weak base year. Within H1FY27, grooming grew just 5.2% while oral care grew 17%, and cash conversion was strong at 1.81x CFO/PAT. On valuation, the yardstick is trailing P/E against the FMCG band: 35.6x sits below the 40\u201360x sector range, EV/EBITDA is 24.5x, and the stock is at 3% of its 52-week range, so it grades cheap. However, the sector card warns that cheap FMCG usually signals a structural problem, and here the slowing core grooming business is the likely reason. The biggest risk is that grooming growth stalls further under D2C and quick-commerce competition, with ad spend already at 13% of sales and no volume-versus-price split disclosed, which would justify a lower multiple.",
+        "valuation_grade": "cheap",
         "growth_grade": "moderate",
         "risk_grade": "medium",
         "conviction": 0.5,
         "from_cache": true
       },
       "earnings_surprise": {
-        "filing_date": "2026-10-30",
+        "filing_date": "2026-11-13",
         "document_kind": "financial_results",
-        "days_since_filing": 61,
-        "reaction_1d_pct": 2.37,
-        "reaction_2d_pct": 2.37,
-        "surprise": "inline",
-        "freshness": "low"
+        "days_since_filing": 47,
+        "reaction_1d_pct": -5.13,
+        "reaction_2d_pct": -5.13,
+        "surprise": "negative_surprise",
+        "freshness": "medium"
       },
       "peer_valuation": {
-        "sector": "Real Estate",
+        "sector": "FMCG",
         "as_of": "2026-12-30",
         "metrics": {
           "trailing_pe": {
-            "stock_value": 53.0,
+            "stock_value": 35.6,
             "sector_median": 35.2,
-            "pct_rank": 71.6,
-            "premium_pct": 50.8,
+            "pct_rank": 51.1,
+            "premium_pct": 1.2,
             "label": "fair",
             "cheapest_peers": [
               "ZFCVINDIA",
@@ -108643,11 +108147,73 @@
             ],
             "peer_count": 473
           },
+          "pb_ratio": {
+            "stock_value": 25.2,
+            "sector_median": 4.6,
+            "pct_rank": 98.0,
+            "premium_pct": 445.8,
+            "label": "expensive",
+            "cheapest_peers": [
+              "GICRE",
+              "RPOWER"
+            ],
+            "priciest_peers": [
+              "ANANDRATHI",
+              "FACT"
+            ],
+            "peer_count": 490
+          },
+          "ev_ebitda": {
+            "stock_value": 24.5,
+            "sector_median": 23.3,
+            "pct_rank": 54.0,
+            "premium_pct": 5.0,
+            "label": "fair",
+            "cheapest_peers": [
+              "BBTC",
+              "NIACL"
+            ],
+            "priciest_peers": [
+              "FIRSTCRY",
+              "BDL"
+            ],
+            "peer_count": 403
+          }
+        },
+        "verdict": "fair",
+        "pe_pct_rank": 51.1,
+        "pe_premium_pct": 1.2,
+        "pe_sector_median": 35.2,
+        "peer_count": 473
+      }
+    },
+    "PPLPHARMA": {
+      "fundamental": {
+        "thesis": "Piramal Pharma is a loss-making midcap pharma company (market cap about \u20b921,256 cr) with a contract drug manufacturing (CDMO) business, recently expanded by raising its stake in vaccine and biologics CDMO Yapan Bio to 74%; the filings data provided does not establish its market position. Revenue growth has accelerated from -8.8% in Q2 FY26 to +17.4% in Q1 FY27 and about +28% in Q2 FY27 (about \u20b92,617 cr, derived as H1 less Q1), though against a weak base, while EBITDA margin rose from 11.0% to about 15.4% and PAT improved from a \u20b999 cr loss to about \u20b95 cr profit, leaving H1 at a \u20b964 cr loss versus \u20b9181 cr a year earlier. Valuation is fair using EV/EBITDA, the better yardstick for a capital-intensive CDMO with negative earnings: the snapshot's 28.5x is P63 against a broad-market peer set, or roughly 22x on my estimate of trailing EBITDA, while trailing P/E is not meaningful, forward P/E of 37x is within the 28-40x pharma range, and the stock sits at 31.5% of its 52-week range. The biggest risk is that recovery depends on a stretched balance sheet, with H1 free cash flow of -\u20b9468 cr and net debt of \u20b95,097 cr; the reported 7.21x leverage appears to use unannualised H1 EBITDA, with about 4.2x being my trailing estimate, and the +8% consensus upside and 9% dividend yield look unreliable because the 52-week data and market cap imply a price near \u20b9160.",
+        "valuation_grade": "fair",
+        "growth_grade": "strong",
+        "risk_grade": "high",
+        "conviction": 0.45,
+        "from_cache": true
+      },
+      "earnings_surprise": {
+        "filing_date": "2026-10-27",
+        "document_kind": "financial_results",
+        "days_since_filing": 64,
+        "reaction_1d_pct": 19.28,
+        "reaction_2d_pct": 18.25,
+        "surprise": "positive_surprise",
+        "freshness": "low"
+      },
+      "peer_valuation": {
+        "sector": "Healthcare",
+        "as_of": "2026-12-30",
+        "metrics": {
           "forward_pe": {
-            "stock_value": 35.9,
+            "stock_value": 37.0,
             "sector_median": 23.2,
-            "pct_rank": 75.2,
-            "premium_pct": 54.4,
+            "pct_rank": 77.3,
+            "premium_pct": 59.2,
             "label": "expensive",
             "cheapest_peers": [
               "CHENNPETRO",
@@ -108660,10 +108226,10 @@
             "peer_count": 472
           },
           "pb_ratio": {
-            "stock_value": 6.0,
+            "stock_value": 2.5,
             "sector_median": 4.6,
-            "pct_rank": 61.6,
-            "premium_pct": 30.8,
+            "pct_rank": 26.2,
+            "premium_pct": -46.4,
             "label": "fair",
             "cheapest_peers": [
               "GICRE",
@@ -108676,10 +108242,10 @@
             "peer_count": 490
           },
           "ev_ebitda": {
-            "stock_value": 28.3,
+            "stock_value": 28.5,
             "sector_median": 23.3,
-            "pct_rank": 62.2,
-            "premium_pct": 21.4,
+            "pct_rank": 62.9,
+            "premium_pct": 22.3,
             "label": "fair",
             "cheapest_peers": [
               "BBTC",
@@ -108692,228 +108258,228 @@
             "peer_count": 403
           }
         },
-        "verdict": "fair",
-        "pe_pct_rank": 71.6,
-        "pe_premium_pct": 50.8,
-        "pe_sector_median": 35.2,
-        "peer_count": 473
+        "verdict": "expensive",
+        "pe_pct_rank": 77.3,
+        "pe_premium_pct": 59.2,
+        "pe_sector_median": 23.2,
+        "peer_count": 472
       }
     },
-    "CCL": {
+    "MRF": {
       "fundamental": {
-        "thesis": "CCL Products is one of the world's largest private-label instant coffee makers, with plants in India and Vietnam (Ngon Coffee, which earned \u20b953 cr PAT in Q2 alone), plus a small but growing branded domestic business; it trades as FMCG but is mostly a B2B coffee processor exposed to green-coffee price swings. Revenue growth has slowed sharply, from +44.5% (H1FY26) and +38.5% (Q3FY26) to +13.7% in Q1FY27 and +10.5% for H1FY27 (\u20b92,411 cr). That implies Q2FY27 grew only about +7\u20138% (\u2248\u20b91,211 cr vs \u2248\u20b91,127 cr), most likely as coffee-price pass-through fades. Profits are still growing much faster than sales: H1 PAT is up 42.5% to \u20b9247 cr, PAT margin has widened from 8.0% to 10.2%, and cash conversion is strong (H1 CFO/PAT 1.78x, FCF \u20b9414 cr). Valuation is fair rather than cheap. I used EV/EBITDA because this is a capital- and working-capital-heavy processor, not a classic staples brand: EV/EBITDA is 21.6x (P46 vs market) and trailing P/E is 38.9x, at the bottom of the FMCG 40\u201360x band but rich for a commodity-linked exporter. Forward P/E of 24.1x already prices in strong earnings growth, and the stock sits at 77% of its 52-week range. The biggest risk is that revenue growth keeps slowing toward single digits as coffee prices normalise, while margin gains, which drove most of this year's profit growth, become harder to repeat.",
+        "thesis": "MRF is India's largest tyre maker, with strong positions in truck/bus, passenger-vehicle and two-wheeler tyres, a AAA credit rating and net cash of about \u20b91,850 cr. Sales are growing faster but profit is shrinking. H1 FY27 revenue rose 13.4% YoY to \u20b917,076 cr while PAT fell 14.3% to \u20b9882 cr. Subtracting Q1 from H1 gives Q2 FY27 revenue of about \u20b98,660 cr (+17% YoY) but PAT of only about \u20b9387 cr (-26% YoY). Q2 PAT margin works out to about 4.5%, down from 8.5% in Q3 FY26, as raw materials rose to 72.7% of revenue and EBITDA margin fell from 17.8% to about 10%. On a trailing P/E of 22.5x, which sits inside the 18\u201328x Auto band, I grade valuation fair. It looks cheap against auto-parts peers (lowest P/E and EV/EBITDA in the group at 11.1x, versus a 19.1x median), but that peer group is mostly pricier ancillaries, and the multiple sits on profits that are still falling. Analysts cut their EPS estimates 7.7% over 90 days, and the stock trades near its 52-week low. The biggest risk is that rubber and crude-linked input costs keep squeezing margins. H1 also shows inventory up 32% since March, negative free cash flow (-\u20b9371 cr) and CFO/PAT down to 0.72x, which may point to softer demand or stock building. Note: the snapshot's 15.29 debt/equity and 36% dividend yield contradict the filings (D/E 0.03, net cash) and look like data errors.",
         "valuation_grade": "fair",
         "growth_grade": "moderate",
-        "risk_grade": "medium",
-        "conviction": 0.45,
-        "from_cache": true
-      },
-      "earnings_surprise": {
-        "filing_date": "2026-10-15",
-        "document_kind": "financial_results",
-        "days_since_filing": 76,
-        "reaction_1d_pct": -8.39,
-        "reaction_2d_pct": -10.34,
-        "surprise": "negative_surprise",
-        "freshness": "low"
-      },
-      "peer_valuation": {
-        "sector": "FMCG",
-        "as_of": "2026-12-30",
-        "metrics": {
-          "trailing_pe": {
-            "stock_value": 38.9,
-            "sector_median": 35.2,
-            "pct_rank": 56.1,
-            "premium_pct": 10.5,
-            "label": "fair",
-            "cheapest_peers": [
-              "ZFCVINDIA",
-              "IDEA"
-            ],
-            "priciest_peers": [
-              "NSLNISP",
-              "PTCIL"
-            ],
-            "peer_count": 473
-          },
-          "forward_pe": {
-            "stock_value": 24.1,
-            "sector_median": 23.2,
-            "pct_rank": 52.7,
-            "premium_pct": 3.6,
-            "label": "fair",
-            "cheapest_peers": [
-              "CHENNPETRO",
-              "MRPL"
-            ],
-            "priciest_peers": [
-              "DEVYANI",
-              "NYKAA"
-            ],
-            "peer_count": 472
-          },
-          "pb_ratio": {
-            "stock_value": 6.4,
-            "sector_median": 4.6,
-            "pct_rank": 63.4,
-            "premium_pct": 39.5,
-            "label": "fair",
-            "cheapest_peers": [
-              "GICRE",
-              "RPOWER"
-            ],
-            "priciest_peers": [
-              "ANANDRATHI",
-              "FACT"
-            ],
-            "peer_count": 490
-          },
-          "ev_ebitda": {
-            "stock_value": 21.6,
-            "sector_median": 23.3,
-            "pct_rank": 46.0,
-            "premium_pct": -7.2,
-            "label": "fair",
-            "cheapest_peers": [
-              "BBTC",
-              "NIACL"
-            ],
-            "priciest_peers": [
-              "FIRSTCRY",
-              "BDL"
-            ],
-            "peer_count": 403
-          }
-        },
-        "verdict": "fair",
-        "pe_pct_rank": 56.1,
-        "pe_premium_pct": 10.5,
-        "pe_sector_median": 35.2,
-        "peer_count": 473
-      }
-    },
-    "AIAENG": {
-      "fundamental": {
-        "thesis": "AIA Engineering is a leading global maker of high-chrome wear parts (mill liners and grinding media) for mining and cement, with a net-cash balance sheet (\u20b9406 cr net cash, debt/equity 0.13). It is not an order-book business, so the sector card's book-to-bill test does not fit it. Revenue growth picked up from about +1-3% through FY26 to +12.4% in Q1 FY27, but slowed again in Q2 FY27: Q2 revenue is about \u20b91,113 cr, up roughly 6.2% YoY (worked out as H1 \u20b92,281 cr minus Q1 \u20b91,168 cr). Profit is moving the wrong way. Q2 PAT is about \u20b9249 cr, down roughly 10% YoY, H1 PAT fell 5.5% to \u20b9550 cr, and EBITDA margin has dropped from 39.9% to 34.5% at the H1 level (about 32% in Q2 alone) over six periods. On the positive side, H1 cash conversion recovered to 1.18x CFO/PAT. Because the business is capital-intensive I graded valuation mainly on EV/EBITDA: at 27.4x it is about 18% above the broad-market median, while trailing P/E of 30.7x sits inside the 28-45x Industrials band, so valuation is fair rather than cheap, especially with margins still falling. The biggest worry is that sell-side EPS estimates have been cut 8.6% in 30 days while 9 of 13 analysts still rate it a buy, a pattern that often comes before a de-rating.",
-        "valuation_grade": "fair",
-        "growth_grade": "weak",
         "risk_grade": "medium",
         "conviction": 0.5,
         "from_cache": true
       },
       "earnings_surprise": {
-        "filing_date": "2026-11-03",
+        "filing_date": "2026-11-10",
         "document_kind": "financial_results",
-        "days_since_filing": 57,
-        "reaction_1d_pct": -10.74,
-        "reaction_2d_pct": -11.23,
-        "surprise": "negative_surprise",
-        "freshness": "medium"
-      },
-      "peer_valuation": {
-        "sector": "Industrials",
-        "as_of": "2026-12-30",
-        "metrics": {
-          "trailing_pe": {
-            "stock_value": 30.7,
-            "sector_median": 35.2,
-            "pct_rank": 42.8,
-            "premium_pct": -12.7,
-            "label": "fair",
-            "cheapest_peers": [
-              "ZFCVINDIA",
-              "IDEA"
-            ],
-            "priciest_peers": [
-              "NSLNISP",
-              "PTCIL"
-            ],
-            "peer_count": 473
-          },
-          "forward_pe": {
-            "stock_value": 27.3,
-            "sector_median": 23.2,
-            "pct_rank": 59.4,
-            "premium_pct": 17.5,
-            "label": "fair",
-            "cheapest_peers": [
-              "CHENNPETRO",
-              "MRPL"
-            ],
-            "priciest_peers": [
-              "DEVYANI",
-              "NYKAA"
-            ],
-            "peer_count": 472
-          },
-          "pb_ratio": {
-            "stock_value": 4.8,
-            "sector_median": 4.6,
-            "pct_rank": 50.9,
-            "premium_pct": 5.2,
-            "label": "fair",
-            "cheapest_peers": [
-              "GICRE",
-              "RPOWER"
-            ],
-            "priciest_peers": [
-              "ANANDRATHI",
-              "FACT"
-            ],
-            "peer_count": 490
-          },
-          "ev_ebitda": {
-            "stock_value": 27.4,
-            "sector_median": 23.3,
-            "pct_rank": 60.0,
-            "premium_pct": 17.6,
-            "label": "fair",
-            "cheapest_peers": [
-              "BBTC",
-              "NIACL"
-            ],
-            "priciest_peers": [
-              "FIRSTCRY",
-              "BDL"
-            ],
-            "peer_count": 403
-          }
-        },
-        "verdict": "fair",
-        "pe_pct_rank": 42.8,
-        "pe_premium_pct": -12.7,
-        "pe_sector_median": 35.2,
-        "peer_count": 473
-      }
-    },
-    "FORCEMOT": {
-      "fundamental": {
-        "thesis": "Force Motors is a midcap maker of vans, utility and specialty vehicles that also supplies engines and aggregates to premium global carmakers, with a net-cash balance sheet of about \u20b9734 cr and strong cash conversion (H1FY27 operating cash flow/PAT 1.49x, FCF \u20b9486 cr). H1FY27 revenue rose 22.5% YoY to \u20b95,365 cr, but reported PAT fell 3.1% to \u20b9510 cr and EBITDA margin slipped from 16.0% to 14.7%; stripping the one-time \u20b985 cr tax benefit in the year-ago half, underlying PAT grew roughly 15%, and Q1 revenue growth of only +6.2% means Q2 carried most of the half. The pre-computed 'accelerating/expanding' trajectory signals mix half-year, quarter, full-year and nine-month periods, so I do not rely on them, and the section header for sector KPIs is present but contains no EV mix or volume data. On the card's OEM P/E yardstick (18-30x), the trailing P/E of 19.15x and EV/EBITDA of 14.95x sit at the low end of the range, with the stock at 28% of its 52-week range, so I grade it fair (leaning cheap); the broad-market peer rank is a fallback with no true auto peers and the 29% dividend yield is clearly a data error, so I give neither much weight. The biggest risks are continued margin squeeze as revenue grows faster than profit, plus thin data: yfinance Q2 revenue (\u20b92,091 cr) disagrees with the \u20b92,925 cr implied by the filings, and there is only one analyst covering the stock.",
-        "valuation_grade": "fair",
-        "growth_grade": "moderate",
-        "risk_grade": "medium",
-        "conviction": 0.45,
-        "from_cache": true
-      },
-      "earnings_surprise": {
-        "filing_date": "2026-10-29",
-        "document_kind": "financial_results",
-        "days_since_filing": 62,
-        "reaction_1d_pct": 1.53,
-        "reaction_2d_pct": 3.36,
+        "days_since_filing": 50,
+        "reaction_1d_pct": 1.61,
+        "reaction_2d_pct": 2.79,
         "surprise": "inline",
-        "freshness": "low"
+        "freshness": "medium"
       },
       "peer_valuation": {
         "sector": "Auto",
         "as_of": "2026-12-30",
         "metrics": {
           "trailing_pe": {
-            "stock_value": 19.1,
+            "stock_value": 22.5,
+            "sector_median": 39.2,
+            "pct_rank": 0.0,
+            "premium_pct": -42.7,
+            "label": "cheap",
+            "cheapest_peers": [
+              "BALKRISIND",
+              "BOSCHLTD"
+            ],
+            "priciest_peers": [
+              "EXIDEIND",
+              "BHARATFORG"
+            ],
+            "peer_count": 6
+          },
+          "forward_pe": {
+            "stock_value": 19.2,
+            "sector_median": 23.0,
+            "pct_rank": 0.0,
+            "premium_pct": -16.7,
+            "label": "cheap",
+            "cheapest_peers": [
+              "BALKRISIND",
+              "MOTHERSON"
+            ],
+            "priciest_peers": [
+              "BOSCHLTD",
+              "BHARATFORG"
+            ],
+            "peer_count": 6
+          },
+          "pb_ratio": {
+            "stock_value": 2.6,
+            "sector_median": 4.0,
+            "pct_rank": 20.0,
+            "premium_pct": -34.8,
+            "label": "cheap",
+            "cheapest_peers": [
+              "EXIDEIND",
+              "BALKRISIND"
+            ],
+            "priciest_peers": [
+              "BOSCHLTD",
+              "BHARATFORG"
+            ],
+            "peer_count": 6
+          },
+          "ev_ebitda": {
+            "stock_value": 11.1,
+            "sector_median": 19.1,
+            "pct_rank": 0.0,
+            "premium_pct": -42.1,
+            "label": "cheap",
+            "cheapest_peers": [
+              "MOTHERSON",
+              "EXIDEIND"
+            ],
+            "priciest_peers": [
+              "BHARATFORG",
+              "BOSCHLTD"
+            ],
+            "peer_count": 6
+          }
+        },
+        "verdict": "cheap",
+        "pe_pct_rank": 0.0,
+        "pe_premium_pct": -42.7,
+        "pe_sector_median": 39.2,
+        "peer_count": 6
+      }
+    },
+    "SUMICHEM": {
+      "fundamental": {
+        "thesis": "Sumitomo Chemical India is a monsoon-dependent agrochemical company with a net-cash balance sheet; no sector KPIs or management guidance were available. Reported H1 FY27 revenue fell 0.8% YoY to \u20b91,971 cr and PAT rose 1.6% to \u20b9372 cr, but derived figures show Q2 weakening, with revenue down about 2.4% to about \u20b9908 cr and PAT down about 16% to \u20b9157 cr, after Q1 revenue growth of +0.6% and PAT growth of +20.4% that was helped by a \u20b926.9 cr pre-tax insurance gain, so the reported margin expansion overstates underlying progress, although cash conversion was strong at 1.20x CFO/PAT. Using EV/EBITDA as the main yardstick, the stock looks expensive at 34.6\u00d7 against the sector card's 5-8\u00d7 mid-cycle range for chemical cyclicals and a 23.3\u00d7 broad-market median (P73), with trailing P/E of 41.9\u00d7 also above the 12-22\u00d7 Materials range; there are no tight industry peers, and the feed's 27% dividend yield, 1.86 debt/equity and +54% target upside look wrong because the \u20b9494 mean target is only about 2.5% above the roughly \u20b9482 price implied by market cap. The biggest risk is a de-rating if growth stays flat, because forward P/E of 33\u00d7 still assumes an earnings recovery while FY estimates have been cut by 10.7% over 90 days, with crude, monsoon and glyphosate-litigation risks adding pressure.",
+        "valuation_grade": "expensive",
+        "growth_grade": "weak",
+        "risk_grade": "medium",
+        "conviction": 0.55,
+        "from_cache": true
+      },
+      "earnings_surprise": {
+        "filing_date": "2026-10-26",
+        "document_kind": "financial_results",
+        "days_since_filing": 65,
+        "reaction_1d_pct": -5.85,
+        "reaction_2d_pct": -6.97,
+        "surprise": "negative_surprise",
+        "freshness": "low"
+      },
+      "peer_valuation": {
+        "sector": "Materials",
+        "as_of": "2026-12-30",
+        "metrics": {
+          "trailing_pe": {
+            "stock_value": 41.9,
             "sector_median": 35.2,
-            "pct_rank": 20.1,
-            "premium_pct": -45.6,
+            "pct_rank": 61.9,
+            "premium_pct": 19.0,
+            "label": "fair",
+            "cheapest_peers": [
+              "ZFCVINDIA",
+              "IDEA"
+            ],
+            "priciest_peers": [
+              "NSLNISP",
+              "PTCIL"
+            ],
+            "peer_count": 473
+          },
+          "forward_pe": {
+            "stock_value": 33.0,
+            "sector_median": 23.2,
+            "pct_rank": 69.9,
+            "premium_pct": 42.0,
+            "label": "fair",
+            "cheapest_peers": [
+              "CHENNPETRO",
+              "MRPL"
+            ],
+            "priciest_peers": [
+              "DEVYANI",
+              "NYKAA"
+            ],
+            "peer_count": 472
+          },
+          "pb_ratio": {
+            "stock_value": 7.1,
+            "sector_median": 4.6,
+            "pct_rank": 66.5,
+            "premium_pct": 53.8,
+            "label": "fair",
+            "cheapest_peers": [
+              "GICRE",
+              "RPOWER"
+            ],
+            "priciest_peers": [
+              "ANANDRATHI",
+              "FACT"
+            ],
+            "peer_count": 490
+          },
+          "ev_ebitda": {
+            "stock_value": 34.6,
+            "sector_median": 23.3,
+            "pct_rank": 72.6,
+            "premium_pct": 48.3,
+            "label": "fair",
+            "cheapest_peers": [
+              "BBTC",
+              "NIACL"
+            ],
+            "priciest_peers": [
+              "FIRSTCRY",
+              "BDL"
+            ],
+            "peer_count": 403
+          }
+        },
+        "verdict": "fair",
+        "pe_pct_rank": 61.9,
+        "pe_premium_pct": 19.0,
+        "pe_sector_median": 35.2,
+        "peer_count": 473
+      }
+    },
+    "PARADEEP": {
+      "fundamental": {
+        "thesis": "Paradeep Phosphates is a mid-sized Indian phosphatic and complex fertiliser maker (about 3.7 MT capacity running near full utilisation, 18 states, around 12 mn farmers). It is a commodity-spread business exposed to sulphur, ammonia and phosphoric-acid costs and to government subsidy timing, so it should be judged on EBITDA per tonne rather than on volume. Q2FY27 revenue grew only +7% YoY to \u20b97,364 cr, slowing sharply from +49% in Q2FY26 and +36% in Q1FY27, while PAT fell 64% YoY to \u20b9122 cr and PAT margin compressed from 5.0% to 1.7%; EBITDA margin halved from 10.2% to 5.8% on sulphur cost and availability pressure. On the capital-intensive yardstick, EV/EBITDA of 9.9x is above the card's 5\u20138x mid-cycle range for chemical cyclicals, while trailing P/E of 15.3x sits inside the 12\u201322x Materials band; I grade it fair, not cheap. The 'cheap vs peers' signal comes from a broad-market comparison with no fertiliser peers, and the trailing multiple is flattered by earlier high-margin quarters while FY EPS estimates were cut about 28% in 30 days. The biggest risk is that the margin squeeze persists while working capital balloons: H1FY27 free cash flow was -\u20b92,625 cr with CFO/PAT of -4.5x, likely from subsidy receivables and inventory build, on a balance sheet with roughly 1x debt/equity.",
+        "valuation_grade": "fair",
+        "growth_grade": "weak",
+        "risk_grade": "high",
+        "conviction": 0.55,
+        "from_cache": true
+      },
+      "earnings_surprise": {
+        "filing_date": "2026-11-02",
+        "document_kind": "financial_results",
+        "days_since_filing": 58,
+        "reaction_1d_pct": 3.68,
+        "reaction_2d_pct": 6.28,
+        "surprise": "positive_surprise",
+        "freshness": "medium"
+      },
+      "peer_valuation": {
+        "sector": "Materials",
+        "as_of": "2026-12-30",
+        "metrics": {
+          "trailing_pe": {
+            "stock_value": 15.3,
+            "sector_median": 35.2,
+            "pct_rank": 14.8,
+            "premium_pct": -56.5,
             "label": "cheap",
             "cheapest_peers": [
               "ZFCVINDIA",
@@ -108925,11 +108491,27 @@
             ],
             "peer_count": 473
           },
+          "forward_pe": {
+            "stock_value": 13.8,
+            "sector_median": 23.2,
+            "pct_rank": 21.0,
+            "premium_pct": -40.6,
+            "label": "cheap",
+            "cheapest_peers": [
+              "CHENNPETRO",
+              "MRPL"
+            ],
+            "priciest_peers": [
+              "DEVYANI",
+              "NYKAA"
+            ],
+            "peer_count": 472
+          },
           "pb_ratio": {
-            "stock_value": 5.8,
+            "stock_value": 2.4,
             "sector_median": 4.6,
-            "pct_rank": 59.9,
-            "premium_pct": 26.0,
+            "pct_rank": 25.2,
+            "premium_pct": -47.5,
             "label": "fair",
             "cheapest_peers": [
               "GICRE",
@@ -108942,11 +108524,11 @@
             "peer_count": 490
           },
           "ev_ebitda": {
-            "stock_value": 14.9,
+            "stock_value": 9.9,
             "sector_median": 23.3,
-            "pct_rank": 25.1,
-            "premium_pct": -35.9,
-            "label": "fair",
+            "pct_rank": 10.2,
+            "premium_pct": -57.5,
+            "label": "cheap",
             "cheapest_peers": [
               "BBTC",
               "NIACL"
@@ -108959,8 +108541,8 @@
           }
         },
         "verdict": "cheap",
-        "pe_pct_rank": 20.1,
-        "pe_premium_pct": -45.6,
+        "pe_pct_rank": 14.8,
+        "pe_premium_pct": -56.5,
         "pe_sector_median": 35.2,
         "peer_count": 473
       }
@@ -109059,127 +108641,33 @@
         "peer_count": 473
       }
     },
-    "GILLETTE": {
+    "RPOWER": {
       "fundamental": {
-        "thesis": "Gillette India is the listed Indian arm of P&G's grooming franchise, holding a leading share in razors and blades (about 80% of revenue) plus a smaller Oral-B oral care business (about 20%); it carries no debt and pays out most of its profit as dividends. Revenue growth slowed sharply in Q2FY27 to +4.0% YoY (\u20b9846 cr) from +10.8% in Q1FY27 and +15.2% in Q3FY26, so the pre-computed 'accelerating' label is wrong for the latest quarter. PAT rose +11.0% YoY to \u20b9159 cr, but PAT margin of 18.8% is down from 20.4% in Q1 and 21.8% in Q3FY26, so margins are only up against a weak base year. Within H1FY27, grooming grew just 5.2% while oral care grew 17%, and cash conversion was strong at 1.81x CFO/PAT. On valuation, the yardstick is trailing P/E against the FMCG band: 35.6x sits below the 40\u201360x sector range, EV/EBITDA is 24.5x, and the stock is at 3% of its 52-week range, so it grades cheap. However, the sector card warns that cheap FMCG usually signals a structural problem, and here the slowing core grooming business is the likely reason. The biggest risk is that grooming growth stalls further under D2C and quick-commerce competition, with ad spend already at 13% of sales and no volume-versus-price split disclosed, which would justify a lower multiple.",
+        "thesis": "Reliance Power is a leveraged private power producer with about 5.3 GW of operating capacity, anchored by the Sasan ultra-mega plant (92% PLF) and Rosa, and with a 4.8 GW renewable/hydro pipeline that is currently locked. It is not a regulated-ROE utility like NTPC or POWERGRID. H1 FY27 revenue was \u20b93,786 cr (-1.9% YoY) and PAT was \u20b995 cr (-28.2% YoY). Subtracting Q1 (\u20b91,956 cr revenue / \u20b965 cr PAT) gives an implied Q2 FY27 of about \u20b91,830 cr revenue (-7.3% YoY vs \u20b91,974 cr) and about \u20b930 cr PAT (down from \u20b987 cr), so growth slowed from +12.2% a year ago to negative, and PAT margin shrank to about 1.6% even though EBITDA margin held near 34%. Using EV/EBITDA, the right yardstick for a capital-intensive power business, the stock trades at 8.3x with P/B 0.69x and forward P/E 5.9x, which is cheap on the numbers and among the cheapest in the broad-market peer set. But with TTM ROE at -2.1% and debt/equity of about 92, the discount looks justified rather than a mispricing. The dominant risk is solvency and governance: the auditors flagged a material going-concern uncertainty, a lender has invoked a \u20b91,892 cr corporate guarantee on SMPL, an insolvency process (CIRP) was started against the parent in June 2026, and the ED's provisional asset attachments now reach parent bank balances, so the strong cash flow from operations (\u20b91,550 cr in H1) may not reach equity holders.",
         "valuation_grade": "cheap",
-        "growth_grade": "moderate",
-        "risk_grade": "medium",
+        "growth_grade": "weak",
+        "risk_grade": "high",
         "conviction": 0.5,
         "from_cache": true
       },
       "earnings_surprise": {
-        "filing_date": "2026-11-13",
+        "filing_date": "2026-11-12",
         "document_kind": "financial_results",
-        "days_since_filing": 47,
-        "reaction_1d_pct": -5.13,
-        "reaction_2d_pct": -5.13,
+        "days_since_filing": 48,
+        "reaction_1d_pct": -3.99,
+        "reaction_2d_pct": -6.47,
         "surprise": "negative_surprise",
         "freshness": "medium"
       },
       "peer_valuation": {
-        "sector": "FMCG",
+        "sector": "Utilities",
         "as_of": "2026-12-30",
         "metrics": {
-          "trailing_pe": {
-            "stock_value": 35.6,
-            "sector_median": 35.2,
-            "pct_rank": 51.1,
-            "premium_pct": 1.2,
-            "label": "fair",
-            "cheapest_peers": [
-              "ZFCVINDIA",
-              "IDEA"
-            ],
-            "priciest_peers": [
-              "NSLNISP",
-              "PTCIL"
-            ],
-            "peer_count": 473
-          },
-          "pb_ratio": {
-            "stock_value": 25.2,
-            "sector_median": 4.6,
-            "pct_rank": 98.0,
-            "premium_pct": 445.8,
-            "label": "expensive",
-            "cheapest_peers": [
-              "GICRE",
-              "RPOWER"
-            ],
-            "priciest_peers": [
-              "ANANDRATHI",
-              "FACT"
-            ],
-            "peer_count": 490
-          },
-          "ev_ebitda": {
-            "stock_value": 24.5,
-            "sector_median": 23.3,
-            "pct_rank": 54.0,
-            "premium_pct": 5.0,
-            "label": "fair",
-            "cheapest_peers": [
-              "BBTC",
-              "NIACL"
-            ],
-            "priciest_peers": [
-              "FIRSTCRY",
-              "BDL"
-            ],
-            "peer_count": 403
-          }
-        },
-        "verdict": "fair",
-        "pe_pct_rank": 51.1,
-        "pe_premium_pct": 1.2,
-        "pe_sector_median": 35.2,
-        "peer_count": 473
-      }
-    },
-    "SUNTV": {
-      "fundamental": {
-        "thesis": "Sun TV Network is the dominant South Indian broadcaster, with 8 channels in 7 languages, the Sun NXT streaming app and three SunRisers cricket franchises, which are now a meaningful earnings engine (\u20b9730 cr H1 revenue against \u20b9404 cr costs). H1 FY27 revenue fell 7.4% YoY to \u20b92,398 cr, while PAT rose 11.3% to \u20b9984 cr (36.3% margin). The implied Q2 is weaker: revenue of about \u20b9940 cr against \u20b91,300 cr a year ago, and PAT roughly flat at about \u20b9365 cr. The core TV business looks soft, with Q2 ad revenue down 13.5% YoY to \u20b9253 cr and subscription revenue up only 2.3%, and the trajectory signals show decelerating revenue and choppy, contracting PAT margins. On EV/EBITDA, the yardstick for this cash-generative media and capital-intensive franchise model, the stock trades at 4.6x versus a broad-market median of 23.3x (P2), with trailing P/E at 12.2x (P10) near its 52-week low, which grades as cheap. The biggest risk is that the cheapness reflects a structural decline in linear-TV advertising, with earnings increasingly tied to lumpy, cricket-calendar revenue.",
-        "valuation_grade": "cheap",
-        "growth_grade": "weak",
-        "risk_grade": "medium",
-        "conviction": 0.5,
-        "from_cache": true
-      },
-      "earnings_surprise": {
-        "filing_date": "2026-10-30",
-        "document_kind": "financial_results",
-        "days_since_filing": 61,
-        "reaction_1d_pct": -4.6,
-        "reaction_2d_pct": -4.6,
-        "surprise": "negative_surprise",
-        "freshness": "low"
-      },
-      "peer_valuation": {
-        "sector": "Consumer Discr.",
-        "as_of": "2026-12-30",
-        "metrics": {
-          "trailing_pe": {
-            "stock_value": 12.2,
-            "sector_median": 35.2,
-            "pct_rank": 10.0,
-            "premium_pct": -65.2,
-            "label": "cheap",
-            "cheapest_peers": [
-              "ZFCVINDIA",
-              "IDEA"
-            ],
-            "priciest_peers": [
-              "NSLNISP",
-              "PTCIL"
-            ],
-            "peer_count": 473
-          },
           "forward_pe": {
-            "stock_value": 10.7,
+            "stock_value": 5.9,
             "sector_median": 23.2,
-            "pct_rank": 10.8,
-            "premium_pct": -53.9,
+            "pct_rank": 1.7,
+            "premium_pct": -74.6,
             "label": "cheap",
             "cheapest_peers": [
               "CHENNPETRO",
@@ -109192,14 +108680,14 @@
             "peer_count": 472
           },
           "pb_ratio": {
-            "stock_value": 1.5,
+            "stock_value": 0.7,
             "sector_median": 4.6,
-            "pct_rank": 10.0,
-            "premium_pct": -67.9,
+            "pct_rank": 0.2,
+            "premium_pct": -85.0,
             "label": "cheap",
             "cheapest_peers": [
               "GICRE",
-              "RPOWER"
+              "BANKINDIA"
             ],
             "priciest_peers": [
               "ANANDRATHI",
@@ -109208,10 +108696,10 @@
             "peer_count": 490
           },
           "ev_ebitda": {
-            "stock_value": 4.6,
+            "stock_value": 8.3,
             "sector_median": 23.3,
-            "pct_rank": 1.7,
-            "premium_pct": -80.2,
+            "pct_rank": 7.5,
+            "premium_pct": -64.2,
             "label": "cheap",
             "cheapest_peers": [
               "BBTC",
@@ -109225,39 +108713,39 @@
           }
         },
         "verdict": "cheap",
-        "pe_pct_rank": 10.0,
-        "pe_premium_pct": -65.2,
-        "pe_sector_median": 35.2,
-        "peer_count": 473
+        "pe_pct_rank": 1.7,
+        "pe_premium_pct": -74.6,
+        "pe_sector_median": 23.2,
+        "peer_count": 472
       }
     },
-    "IKS": {
+    "HBLENGINE": {
       "fundamental": {
-        "thesis": "Inventurus Knowledge Solutions (IKS) runs outsourced revenue-cycle and clinical-support services for US hospitals and physician groups. In mid-2026 it roughly doubled in size by buying TruBridge, and 90%+ of its revenue comes from repeat clients. Q2FY27 revenue rose 103.9% YoY to \u20b91,592 cr, but most of that came from the acquisition; organic growth was +20.7% in Q1FY27, and management guides the legacy business to only 13\u201314%. PAT grew just 20.4% to \u20b9218 cr, the PAT margin fell from 23.1% to 13.7%, EBITDA margin fell from 34.8% to 27.7%, finance costs rose 531% on acquisition debt, and only 0.55x of H1 profit turned into operating cash. I graded valuation on EV/EBITDA and forward P/E because acquisition amortisation and interest distort reported profit. EV/EBITDA of 25.4x and forward P/E of 25.7x sit near the broad-market medians (P57/P56; no close peers are in the universe), and trailing P/E of 39.8x is above the 22\u201330x IT range but normal for healthcare. That makes it fair rather than cheap, with the stock at 71% of its 52-week range. The biggest risk is that TruBridge integration drags on, with flat TruBridge growth guided for FY27. Analysts have cut earnings estimates 4.8\u20136.1% over 30\u201390 days while all 10 still rate it a buy, a pattern that often comes before a re-rating lower.",
+        "thesis": "HBL Engineering is a midcap industrial and defence battery maker with a high-margin electronics segment, carrying a net cash balance of \u20b9274 cr and ROCE of 32.9%. Growth has reversed sharply: H1 FY27 revenue fell 17.3% YoY to \u20b91,510 cr and PAT fell 43.1% to \u20b9302 cr, against +75% revenue growth a year ago. The derived Q2 alone (H1 minus Q1) was worse at about \u20b9872 cr revenue (roughly -29% YoY) and \u20b9193 cr PAT (roughly -50% YoY), driven by a 39.4% collapse in electronics revenue to \u20b9591 cr, while batteries grew modestly (industrial +7.5%, defence +16.4%) and EBITDA margin compressed from 42.3% to 25.8%. On valuation, the quoted trailing P/E of 27.3\u00d7 sits just below the 28\u201345\u00d7 Industrials band and EV/EBITDA of 19.3\u00d7 is about 17% below the market median. However, on the shrunken trailing earnings (about \u20b9586 cr) the P/E is closer to 38\u00d7, so the stock is fair, not cheap, on the EV/EBITDA plus order-execution yardstick the sector card asks for. The biggest risk is that earnings are not turning into cash: H1 operating cash flow was roughly zero against \u20b9302 cr PAT, with \u20b91,511 cr tied up in inventory and receivables.",
         "valuation_grade": "fair",
-        "growth_grade": "moderate",
+        "growth_grade": "weak",
         "risk_grade": "high",
-        "conviction": 0.45,
+        "conviction": 0.55,
         "from_cache": true
       },
       "earnings_surprise": {
-        "filing_date": "2026-11-05",
+        "filing_date": "2026-11-07",
         "document_kind": "financial_results",
-        "days_since_filing": 55,
-        "reaction_1d_pct": -5.33,
-        "reaction_2d_pct": -5.66,
+        "days_since_filing": 53,
+        "reaction_1d_pct": -4.98,
+        "reaction_2d_pct": -4.98,
         "surprise": "negative_surprise",
         "freshness": "medium"
       },
       "peer_valuation": {
-        "sector": "IT",
+        "sector": "Industrials",
         "as_of": "2026-12-30",
         "metrics": {
           "trailing_pe": {
-            "stock_value": 39.8,
+            "stock_value": 27.3,
             "sector_median": 35.2,
-            "pct_rank": 58.5,
-            "premium_pct": 13.3,
+            "pct_rank": 34.7,
+            "premium_pct": -22.3,
             "label": "fair",
             "cheapest_peers": [
               "ZFCVINDIA",
@@ -109269,27 +108757,11 @@
             ],
             "peer_count": 473
           },
-          "forward_pe": {
-            "stock_value": 25.7,
-            "sector_median": 23.2,
-            "pct_rank": 55.8,
-            "premium_pct": 10.7,
-            "label": "fair",
-            "cheapest_peers": [
-              "CHENNPETRO",
-              "MRPL"
-            ],
-            "priciest_peers": [
-              "DEVYANI",
-              "NYKAA"
-            ],
-            "peer_count": 472
-          },
           "pb_ratio": {
-            "stock_value": 10.4,
+            "stock_value": 10.0,
             "sector_median": 4.6,
-            "pct_rank": 83.4,
-            "premium_pct": 125.6,
+            "pct_rank": 81.4,
+            "premium_pct": 116.5,
             "label": "expensive",
             "cheapest_peers": [
               "GICRE",
@@ -109302,10 +108774,10 @@
             "peer_count": 490
           },
           "ev_ebitda": {
-            "stock_value": 25.4,
+            "stock_value": 19.3,
             "sector_median": 23.3,
-            "pct_rank": 57.0,
-            "premium_pct": 9.0,
+            "pct_rank": 39.6,
+            "premium_pct": -17.3,
             "label": "fair",
             "cheapest_peers": [
               "BBTC",
@@ -109319,39 +108791,39 @@
           }
         },
         "verdict": "fair",
-        "pe_pct_rank": 58.5,
-        "pe_premium_pct": 13.3,
+        "pe_pct_rank": 34.7,
+        "pe_premium_pct": -22.3,
         "pe_sector_median": 35.2,
         "peer_count": 473
       }
     },
-    "LATENTVIEW": {
+    "AIAENG": {
       "fundamental": {
-        "thesis": "Latent View Analytics is a mid-cap data-analytics and AI consulting firm with about 1,800 employees and 40 Fortune 500 clients; it is still growing much faster than tier-1 Indian IT, which is close to flat. Growth is slowing quarter by quarter, though. Revenue growth fell from +27.3% YoY in H1FY26 and +24.3% in FY26 to +14.2% in Q2FY27 (\u20b9294 cr). Q2 PAT was \u20b948 cr (+6.1% YoY), and H1FY27 PAT was flat at -0.8% even though revenue grew 17.7%. Margins are shrinking because employee costs rose 21.8% YoY and now take 68.8% of revenue, and outside Industrials (+21.4%) the segments are barely growing (Financial Services +3.5%, CPG/Retail +2.7%). On valuation I used the IT sector P/E range plus EV/EBITDA. Trailing P/E is 32.3x, a little above the 22\u201330x IT range. Forward P/E is 22.1x and EV/EBITDA is 24.2x, close to the broad-market median (about P50). That makes it fair overall, not cheap, since estimates are being cut. The biggest worry is earnings quality: in H1 only about 26% of profit turned into operating cash (CFO/PAT 0.26x, down from 0.60x), and analysts have cut FY EPS estimates by 6% over 90 days. Both suggest the growth premium could shrink further.",
+        "thesis": "AIA Engineering is a leading global maker of high-chrome wear parts (mill liners and grinding media) for mining and cement, with a net-cash balance sheet (\u20b9406 cr net cash, debt/equity 0.13). It is not an order-book business, so the sector card's book-to-bill test does not fit it. Revenue growth picked up from about +1-3% through FY26 to +12.4% in Q1 FY27, but slowed again in Q2 FY27: Q2 revenue is about \u20b91,113 cr, up roughly 6.2% YoY (worked out as H1 \u20b92,281 cr minus Q1 \u20b91,168 cr). Profit is moving the wrong way. Q2 PAT is about \u20b9249 cr, down roughly 10% YoY, H1 PAT fell 5.5% to \u20b9550 cr, and EBITDA margin has dropped from 39.9% to 34.5% at the H1 level (about 32% in Q2 alone) over six periods. On the positive side, H1 cash conversion recovered to 1.18x CFO/PAT. Because the business is capital-intensive I graded valuation mainly on EV/EBITDA: at 27.4x it is about 18% above the broad-market median, while trailing P/E of 30.7x sits inside the 28-45x Industrials band, so valuation is fair rather than cheap, especially with margins still falling. The biggest worry is that sell-side EPS estimates have been cut 8.6% in 30 days while 9 of 13 analysts still rate it a buy, a pattern that often comes before a de-rating.",
         "valuation_grade": "fair",
-        "growth_grade": "moderate",
-        "risk_grade": "high",
+        "growth_grade": "weak",
+        "risk_grade": "medium",
         "conviction": 0.5,
         "from_cache": true
       },
       "earnings_surprise": {
-        "filing_date": "2026-10-31",
+        "filing_date": "2026-11-03",
         "document_kind": "financial_results",
-        "days_since_filing": 60,
-        "reaction_1d_pct": -3.74,
-        "reaction_2d_pct": -3.74,
+        "days_since_filing": 57,
+        "reaction_1d_pct": -10.74,
+        "reaction_2d_pct": -11.23,
         "surprise": "negative_surprise",
         "freshness": "medium"
       },
       "peer_valuation": {
-        "sector": "IT",
+        "sector": "Industrials",
         "as_of": "2026-12-30",
         "metrics": {
           "trailing_pe": {
-            "stock_value": 32.3,
+            "stock_value": 30.7,
             "sector_median": 35.2,
-            "pct_rank": 45.6,
-            "premium_pct": -8.1,
+            "pct_rank": 42.8,
+            "premium_pct": -12.7,
             "label": "fair",
             "cheapest_peers": [
               "ZFCVINDIA",
@@ -109364,10 +108836,10 @@
             "peer_count": 473
           },
           "forward_pe": {
-            "stock_value": 22.1,
+            "stock_value": 27.3,
             "sector_median": 23.2,
-            "pct_rank": 46.7,
-            "premium_pct": -4.8,
+            "pct_rank": 59.4,
+            "premium_pct": 17.5,
             "label": "fair",
             "cheapest_peers": [
               "CHENNPETRO",
@@ -109380,10 +108852,10 @@
             "peer_count": 472
           },
           "pb_ratio": {
-            "stock_value": 3.6,
+            "stock_value": 4.8,
             "sector_median": 4.6,
-            "pct_rank": 40.7,
-            "premium_pct": -20.8,
+            "pct_rank": 50.9,
+            "premium_pct": 5.2,
             "label": "fair",
             "cheapest_peers": [
               "GICRE",
@@ -109396,10 +108868,10 @@
             "peer_count": 490
           },
           "ev_ebitda": {
-            "stock_value": 24.2,
+            "stock_value": 27.4,
             "sector_median": 23.3,
-            "pct_rank": 52.2,
-            "premium_pct": 3.8,
+            "pct_rank": 60.0,
+            "premium_pct": 17.6,
             "label": "fair",
             "cheapest_peers": [
               "BBTC",
@@ -109413,10 +108885,88 @@
           }
         },
         "verdict": "fair",
-        "pe_pct_rank": 45.6,
-        "pe_premium_pct": -8.1,
+        "pe_pct_rank": 42.8,
+        "pe_premium_pct": -12.7,
         "pe_sector_median": 35.2,
         "peer_count": 473
+      }
+    },
+    "TATACHEM": {
+      "fundamental": {
+        "thesis": "Tata Chemicals is a global commodity producer of soda ash and salt, with plants in India, the USA, the UK and Kenya, plus a majority stake in Rallis (agrochemicals). It buys at whatever the global price is, so it should be judged on its cost position and balance sheet. Revenue in H1 FY27 rose 11.0% to \u20b98,432 cr, but growth is slowing. Q2 FY27 revenue works out to about \u20b94,177 cr (H1 minus Q1), roughly +8% YoY, down from +13.9% in Q1. Q2 swung to a consolidated loss of \u20b950 cr from a \u20b9219 cr profit a year ago, so H1 PAT fell 98% to just \u20b910 cr. UK gas costs, the Kenya shutdown and global oversupply hurt the overseas units, while India standalone EBITDA rose 22%. On EV/EBITDA, the right yardstick for a capital-intensive commodity business, the stock trades at 14.5\u00d7. That is below the Materials peer median of 17.9\u00d7 but well above the 5\u20138\u00d7 mid-cycle norm for commodity chemicals, because earnings are at a cyclical low. P/B of 0.8\u00d7 is the cheapest in the sector, but ROE is -7.7%, so the low book multiple is earned rather than a mispricing. Overall valuation grades as fair, not cheap. Analysts have cut FY EPS estimates by 55% in 30 days and 4 of 9 rate it a sell. With management calling the soda ash outlook challenging, earnings have probably not bottomed yet.",
+        "valuation_grade": "fair",
+        "growth_grade": "weak",
+        "risk_grade": "high",
+        "conviction": 0.5,
+        "from_cache": true
+      },
+      "earnings_surprise": {
+        "filing_date": "2026-11-07",
+        "document_kind": "financial_results",
+        "days_since_filing": 53,
+        "reaction_1d_pct": -0.44,
+        "reaction_2d_pct": -0.44,
+        "surprise": "inline",
+        "freshness": "medium"
+      },
+      "peer_valuation": {
+        "sector": "Materials",
+        "as_of": "2026-12-30",
+        "metrics": {
+          "forward_pe": {
+            "stock_value": 21.2,
+            "sector_median": 21.3,
+            "pct_rank": 43.8,
+            "premium_pct": -0.3,
+            "label": "fair",
+            "cheapest_peers": [
+              "HINDALCO",
+              "TATASTEEL"
+            ],
+            "priciest_peers": [
+              "ASIANPAINT",
+              "PIDILITIND"
+            ],
+            "peer_count": 17
+          },
+          "pb_ratio": {
+            "stock_value": 0.8,
+            "sector_median": 3.1,
+            "pct_rank": 0.0,
+            "premium_pct": -73.5,
+            "label": "cheap",
+            "cheapest_peers": [
+              "AMBUJACEM",
+              "HINDALCO"
+            ],
+            "priciest_peers": [
+              "ASIANPAINT",
+              "PIDILITIND"
+            ],
+            "peer_count": 17
+          },
+          "ev_ebitda": {
+            "stock_value": 14.5,
+            "sector_median": 17.9,
+            "pct_rank": 40.0,
+            "premium_pct": -18.9,
+            "label": "fair",
+            "cheapest_peers": [
+              "VEDL",
+              "HINDALCO"
+            ],
+            "priciest_peers": [
+              "ASIANPAINT",
+              "PIDILITIND"
+            ],
+            "peer_count": 16
+          }
+        },
+        "verdict": "fair",
+        "pe_pct_rank": 43.8,
+        "pe_premium_pct": -0.3,
+        "pe_sector_median": 21.3,
+        "peer_count": 17
       }
     },
     "KIRLOSENG": {
@@ -109513,33 +109063,33 @@
         "peer_count": 473
       }
     },
-    "MAPMYINDIA": {
+    "CCL": {
       "fundamental": {
-        "thesis": "C.E. Info Systems (MapMyIndia) is India's leading digital-map and location-tech company. About 79% of its revenue comes from map data and services, sold to auto OEMs, enterprises and government, and the rest comes from IoT/telematics devices. H1FY27 revenue grew +15.3% YoY to \u20b9271.46 cr and PAT grew +32.1% to \u20b984.99 cr. That is a sharp step up from the roughly +2\u20133% revenue growth and -9% to -16% PAT decline of FY26. The implied Q2 (H1 minus Q1) is about \u20b9131 cr revenue, roughly +15\u201316% YoY, and about \u20b935 cr PAT, a 26.7% margin. However, almost all of the growth came from devices, up +161% to \u20b956 cr. Core map data and services grew just +0.66% to \u20b9215 cr, so this growth is lower-quality and more cyclical than the headline suggests. On valuation, the trailing P/E of 36.9x is above the IT services band of 22\u201330x, but it sits at the 53rd percentile against the broad market. The forward P/E of 22.5x is below trailing, and EV/EBITDA is 29.1x. The stock is near its 52-week low, at 11% of the range. Taken together, I grade valuation fair, not cheap. Sell-side EPS estimates are being cut (-3% over 90 days), and the order book shown (\u20b91,771 cr open book) is not comparable to new-deal TCV.",
+        "thesis": "CCL Products is one of the world's largest private-label instant coffee makers, with plants in India and Vietnam (Ngon Coffee, which earned \u20b953 cr PAT in Q2 alone), plus a small but growing branded domestic business; it trades as FMCG but is mostly a B2B coffee processor exposed to green-coffee price swings. Revenue growth has slowed sharply, from +44.5% (H1FY26) and +38.5% (Q3FY26) to +13.7% in Q1FY27 and +10.5% for H1FY27 (\u20b92,411 cr). That implies Q2FY27 grew only about +7\u20138% (\u2248\u20b91,211 cr vs \u2248\u20b91,127 cr), most likely as coffee-price pass-through fades. Profits are still growing much faster than sales: H1 PAT is up 42.5% to \u20b9247 cr, PAT margin has widened from 8.0% to 10.2%, and cash conversion is strong (H1 CFO/PAT 1.78x, FCF \u20b9414 cr). Valuation is fair rather than cheap. I used EV/EBITDA because this is a capital- and working-capital-heavy processor, not a classic staples brand: EV/EBITDA is 21.6x (P46 vs market) and trailing P/E is 38.9x, at the bottom of the FMCG 40\u201360x band but rich for a commodity-linked exporter. Forward P/E of 24.1x already prices in strong earnings growth, and the stock sits at 77% of its 52-week range. The biggest risk is that revenue growth keeps slowing toward single digits as coffee prices normalise, while margin gains, which drove most of this year's profit growth, become harder to repeat.",
         "valuation_grade": "fair",
         "growth_grade": "moderate",
         "risk_grade": "medium",
-        "conviction": 0.42,
+        "conviction": 0.45,
         "from_cache": true
       },
       "earnings_surprise": {
-        "filing_date": "2026-11-04",
+        "filing_date": "2026-10-15",
         "document_kind": "financial_results",
-        "days_since_filing": 56,
-        "reaction_1d_pct": 3.04,
-        "reaction_2d_pct": -1.39,
-        "surprise": "positive_surprise",
-        "freshness": "medium"
+        "days_since_filing": 76,
+        "reaction_1d_pct": -8.39,
+        "reaction_2d_pct": -10.34,
+        "surprise": "negative_surprise",
+        "freshness": "low"
       },
       "peer_valuation": {
-        "sector": "IT",
+        "sector": "FMCG",
         "as_of": "2026-12-30",
         "metrics": {
           "trailing_pe": {
-            "stock_value": 36.9,
+            "stock_value": 38.9,
             "sector_median": 35.2,
-            "pct_rank": 53.4,
-            "premium_pct": 4.9,
+            "pct_rank": 56.1,
+            "premium_pct": 10.5,
             "label": "fair",
             "cheapest_peers": [
               "ZFCVINDIA",
@@ -109552,10 +109102,10 @@
             "peer_count": 473
           },
           "forward_pe": {
-            "stock_value": 22.5,
+            "stock_value": 24.1,
             "sector_median": 23.2,
-            "pct_rank": 47.8,
-            "premium_pct": -3.2,
+            "pct_rank": 52.7,
+            "premium_pct": 3.6,
             "label": "fair",
             "cheapest_peers": [
               "CHENNPETRO",
@@ -109568,10 +109118,10 @@
             "peer_count": 472
           },
           "pb_ratio": {
-            "stock_value": 5.6,
+            "stock_value": 6.4,
             "sector_median": 4.6,
-            "pct_rank": 57.9,
-            "premium_pct": 21.5,
+            "pct_rank": 63.4,
+            "premium_pct": 39.5,
             "label": "fair",
             "cheapest_peers": [
               "GICRE",
@@ -109584,10 +109134,10 @@
             "peer_count": 490
           },
           "ev_ebitda": {
-            "stock_value": 29.1,
+            "stock_value": 21.6,
             "sector_median": 23.3,
-            "pct_rank": 63.9,
-            "premium_pct": 24.7,
+            "pct_rank": 46.0,
+            "premium_pct": -7.2,
             "label": "fair",
             "cheapest_peers": [
               "BBTC",
@@ -109601,8 +109151,242 @@
           }
         },
         "verdict": "fair",
-        "pe_pct_rank": 53.4,
-        "pe_premium_pct": 4.9,
+        "pe_pct_rank": 56.1,
+        "pe_premium_pct": 10.5,
+        "pe_sector_median": 35.2,
+        "peer_count": 473
+      }
+    },
+    "BSE": {
+      "fundamental": {
+        "thesis": "BSE is India's second-largest stock exchange. Its revenue comes mainly from equity-derivatives transaction charges, with additional income from cash equities, the StAR MF mutual-fund platform, the SME listing platform and index services, and it carries no debt. In H1 FY27, revenue grew 49% YoY to about \u20b93,257 cr and PAT grew 55% to about \u20b91,680 cr, at a PAT margin of about 52%. Growth is slowing, though: revenue growth was +63.5% in Q1 FY27 and FY26, and the H1 numbers imply roughly +38% for Q2 alone, while EBITDA margin fell from 77.5% to 69% across the two H1 readings. BSE is an exchange, not a lender, so I graded valuation on earnings multiples (P/E and EV/EBITDA), not P/B. Trailing P/E is 48.1x and forward P/E is 37.8x, against a broad-market median of 35.2x (P68). EV/EBITDA of 28.4x sits at P63. Because the forward multiple is lower than the trailing one and FY EPS estimates rose 10.5% over the last 30 days, I grade it fair, not expensive. With the price about 1% below the mean analyst target and in the middle of its 52-week range, upside from re-rating looks limited. The biggest risk is that around 75% of revenue depends on derivatives transaction charges, which leaves BSE exposed to SEBI curbs on F&O or expiry days and to NSE's pricing response.",
+        "valuation_grade": "fair",
+        "growth_grade": "strong",
+        "risk_grade": "medium",
+        "conviction": 0.55,
+        "from_cache": true
+      },
+      "earnings_surprise": {
+        "filing_date": "2026-11-04",
+        "document_kind": "financial_results",
+        "days_since_filing": 56,
+        "reaction_1d_pct": 3.39,
+        "reaction_2d_pct": 3.66,
+        "surprise": "positive_surprise",
+        "freshness": "medium"
+      },
+      "peer_valuation": {
+        "sector": "Financials",
+        "as_of": "2026-12-30",
+        "metrics": {
+          "trailing_pe": {
+            "stock_value": 48.1,
+            "sector_median": 35.2,
+            "pct_rank": 67.6,
+            "premium_pct": 36.7,
+            "label": "fair",
+            "cheapest_peers": [
+              "ZFCVINDIA",
+              "IDEA"
+            ],
+            "priciest_peers": [
+              "NSLNISP",
+              "PTCIL"
+            ],
+            "peer_count": 473
+          },
+          "forward_pe": {
+            "stock_value": 37.8,
+            "sector_median": 23.2,
+            "pct_rank": 77.9,
+            "premium_pct": 62.7,
+            "label": "expensive",
+            "cheapest_peers": [
+              "CHENNPETRO",
+              "MRPL"
+            ],
+            "priciest_peers": [
+              "DEVYANI",
+              "NYKAA"
+            ],
+            "peer_count": 472
+          },
+          "pb_ratio": {
+            "stock_value": 17.4,
+            "sector_median": 4.6,
+            "pct_rank": 94.3,
+            "premium_pct": 278.1,
+            "label": "expensive",
+            "cheapest_peers": [
+              "GICRE",
+              "RPOWER"
+            ],
+            "priciest_peers": [
+              "ANANDRATHI",
+              "FACT"
+            ],
+            "peer_count": 490
+          },
+          "ev_ebitda": {
+            "stock_value": 28.4,
+            "sector_median": 23.3,
+            "pct_rank": 62.7,
+            "premium_pct": 21.8,
+            "label": "fair",
+            "cheapest_peers": [
+              "BBTC",
+              "NIACL"
+            ],
+            "priciest_peers": [
+              "FIRSTCRY",
+              "BDL"
+            ],
+            "peer_count": 403
+          }
+        },
+        "verdict": "fair",
+        "pe_pct_rank": 67.6,
+        "pe_premium_pct": 36.7,
+        "pe_sector_median": 35.2,
+        "peer_count": 473
+      }
+    },
+    "FACT": {
+      "fundamental": {
+        "thesis": "Fertilisers and Chemicals Travancore (FACT) is a government-owned fertiliser maker. Its profits depend on the government's subsidy and pricing rules and on imported inputs like sulphur and ammonia, so it behaves like a commodity cyclical rather than a consumer franchise like paints. Revenue has grown strongly: Q1 FY27 revenue was \u20b91,484 cr (+41.9% YoY) and FY26 was \u20b95,736 cr (+41.0%). Profit has not followed, with an H1 FY27 net loss of \u20b939.6 cr (-1.5% margin), finance costs of \u20b9123.6 cr (about 4.4\u00d7 pre-tax profit), operating cash flow of -\u20b9142 cr, and \u20b964 cr of sulphur subsidy propping up the half. Using EV/EBITDA, the right yardstick for a capital-intensive, loss-making cyclical, the stock trades at 120.6\u00d7 against a broad-market median of 23.3\u00d7 (P99), alongside 36.8\u00d7 P/B and 21.8\u00d7 sales, so it is clearly expensive for a business that barely breaks even. The biggest risk is the balance sheet: high debt, \u20b9389.5 cr of disputed penal interest owed to the Department of Fertilizers that has not been booked, and an unresolved restructuring request, any of which could hit book value hard.",
+        "valuation_grade": "expensive",
+        "growth_grade": "weak",
+        "risk_grade": "high",
+        "conviction": 0.6,
+        "from_cache": true
+      },
+      "earnings_surprise": {
+        "filing_date": "2026-12-10",
+        "document_kind": "financial_results",
+        "days_since_filing": 20,
+        "reaction_1d_pct": -0.33,
+        "reaction_2d_pct": 1.61,
+        "surprise": "inline",
+        "freshness": "high"
+      },
+      "peer_valuation": {
+        "sector": "Materials",
+        "as_of": "2026-12-30",
+        "metrics": {
+          "ev_ebitda": {
+            "stock_value": 120.6,
+            "sector_median": 23.3,
+            "pct_rank": 98.8,
+            "premium_pct": 417.3,
+            "label": "expensive",
+            "cheapest_peers": [
+              "BBTC",
+              "NIACL"
+            ],
+            "priciest_peers": [
+              "FIRSTCRY",
+              "BDL"
+            ],
+            "peer_count": 403
+          }
+        },
+        "verdict": "unknown",
+        "pe_pct_rank": null,
+        "pe_premium_pct": null,
+        "pe_sector_median": null,
+        "peer_count": 0
+      }
+    },
+    "SUNTV": {
+      "fundamental": {
+        "thesis": "Sun TV Network is the dominant South Indian broadcaster, with 8 channels in 7 languages, the Sun NXT streaming app and three SunRisers cricket franchises, which are now a meaningful earnings engine (\u20b9730 cr H1 revenue against \u20b9404 cr costs). H1 FY27 revenue fell 7.4% YoY to \u20b92,398 cr, while PAT rose 11.3% to \u20b9984 cr (36.3% margin). The implied Q2 is weaker: revenue of about \u20b9940 cr against \u20b91,300 cr a year ago, and PAT roughly flat at about \u20b9365 cr. The core TV business looks soft, with Q2 ad revenue down 13.5% YoY to \u20b9253 cr and subscription revenue up only 2.3%, and the trajectory signals show decelerating revenue and choppy, contracting PAT margins. On EV/EBITDA, the yardstick for this cash-generative media and capital-intensive franchise model, the stock trades at 4.6x versus a broad-market median of 23.3x (P2), with trailing P/E at 12.2x (P10) near its 52-week low, which grades as cheap. The biggest risk is that the cheapness reflects a structural decline in linear-TV advertising, with earnings increasingly tied to lumpy, cricket-calendar revenue.",
+        "valuation_grade": "cheap",
+        "growth_grade": "weak",
+        "risk_grade": "medium",
+        "conviction": 0.5,
+        "from_cache": true
+      },
+      "earnings_surprise": {
+        "filing_date": "2026-10-30",
+        "document_kind": "financial_results",
+        "days_since_filing": 61,
+        "reaction_1d_pct": -4.6,
+        "reaction_2d_pct": -4.6,
+        "surprise": "negative_surprise",
+        "freshness": "low"
+      },
+      "peer_valuation": {
+        "sector": "Consumer Discr.",
+        "as_of": "2026-12-30",
+        "metrics": {
+          "trailing_pe": {
+            "stock_value": 12.2,
+            "sector_median": 35.2,
+            "pct_rank": 10.0,
+            "premium_pct": -65.2,
+            "label": "cheap",
+            "cheapest_peers": [
+              "ZFCVINDIA",
+              "IDEA"
+            ],
+            "priciest_peers": [
+              "NSLNISP",
+              "PTCIL"
+            ],
+            "peer_count": 473
+          },
+          "forward_pe": {
+            "stock_value": 10.7,
+            "sector_median": 23.2,
+            "pct_rank": 10.8,
+            "premium_pct": -53.9,
+            "label": "cheap",
+            "cheapest_peers": [
+              "CHENNPETRO",
+              "MRPL"
+            ],
+            "priciest_peers": [
+              "DEVYANI",
+              "NYKAA"
+            ],
+            "peer_count": 472
+          },
+          "pb_ratio": {
+            "stock_value": 1.5,
+            "sector_median": 4.6,
+            "pct_rank": 10.0,
+            "premium_pct": -67.9,
+            "label": "cheap",
+            "cheapest_peers": [
+              "GICRE",
+              "RPOWER"
+            ],
+            "priciest_peers": [
+              "ANANDRATHI",
+              "FACT"
+            ],
+            "peer_count": 490
+          },
+          "ev_ebitda": {
+            "stock_value": 4.6,
+            "sector_median": 23.3,
+            "pct_rank": 1.7,
+            "premium_pct": -80.2,
+            "label": "cheap",
+            "cheapest_peers": [
+              "BBTC",
+              "NIACL"
+            ],
+            "priciest_peers": [
+              "FIRSTCRY",
+              "BDL"
+            ],
+            "peer_count": 403
+          }
+        },
+        "verdict": "cheap",
+        "pe_pct_rank": 10.0,
+        "pe_premium_pct": -65.2,
         "pe_sector_median": 35.2,
         "peer_count": 473
       }
@@ -109701,80 +109485,34 @@
         "peer_count": 473
       }
     },
-    "URBANCO": {
+    "TBOTEK": {
       "fundamental": {
-        "thesis": "Urban Company is India's largest online platform for home services such as beauty, cleaning and repairs, and it also sells its own water purifiers and smart locks (Native), runs international operations and has a Saudi joint venture. It is now funding a heavily loss-making quick home-help business called InstaHelp. Q2FY27 revenue was \u20b9537 cr, up 41% YoY, faster than FY26's +36%. Orders rose 103% and Net Transaction Value (NTV, the total value of services booked) rose 39% to \u20b91,432 cr. Profit went the other way: consolidated adjusted EBITDA was -\u20b9144 cr, a -26.8% margin, against +6.8% for FY26. That is because InstaHelp lost \u20b9174 cr, which wiped out a core business that is profitable and improving (core EBITDA \u20b930 cr, up 213% YoY; India consumer margin 3.5%, up 110 bps). Since the business is pre-profit, P/E means nothing here, so I graded valuation on price-to-sales and unit economics instead. At 12.3x sales and 8.6x book value (76th percentile of the broad market), the price is reasonable for 40% growth only if InstaHelp's losses keep shrinking. InstaHelp's loss per order did improve 19% from the previous quarter but is still \u20b9279. I rate valuation fair, not cheap. The biggest risk is that the InstaHelp cash burn continues while the newly approved \u20b92,500 cr capital raise dilutes shareholders, in a risk-off market that punishes high-multiple loss-makers.",
-        "valuation_grade": "fair",
+        "thesis": "TBO Tek runs a B2B travel-distribution platform that connects travel agents worldwide to hotel and airline inventory, and since the Classic Vacations acquisition it also has a North American leisure arm. In Q2FY27 reported revenue of \u20b9866 cr grew 52.5% YoY, slower than Q1's +81%, and most of that headline growth comes from the acquisition: organic GTV grew 22% and organic gross profit 21%, while organic adjusted EBITDA grew 36%. Consolidated EBITDA margin has contracted from 22.5% to 17.6% over the trend window, and the last PAT margin we have is 9.0% in Q1FY27, down from about 14% a year earlier, because the lower-margin Classic Vacations business now makes up more of the mix. Q2 PAT was not available from the filings, and the revenue scale in the trend table does not match the yfinance rows, so treat the absolute figures with some caution. On valuation, the sector card says platform names should be judged on EV/EBITDA and growth delivery, not P/E alone: at 39.3x EV/EBITDA (P81 vs the broad market) and 68.4x trailing P/E (P83), with the stock at 88.8% of its 52-week range, the shares look expensive even though the forward P/E of 33.5x assumes strong earnings growth. The biggest risk is that the price assumes perfection while FY EPS estimates were cut about 10% in the last 30 days and governance issues are piling up: an unprovisioned ED/FEMA penalty of about \u20b922 cr, an \u20b98.1 cr employee fraud at an overseas subsidiary, and \u20b98.9 cr of FX losses.",
+        "valuation_grade": "expensive",
         "growth_grade": "strong",
         "risk_grade": "high",
-        "conviction": 0.35,
-        "from_cache": true
-      },
-      "earnings_surprise": {
-        "filing_date": "2026-10-17",
-        "document_kind": "financial_results",
-        "days_since_filing": 74,
-        "reaction_1d_pct": -9.89,
-        "reaction_2d_pct": -9.89,
-        "surprise": "negative_surprise",
-        "freshness": "low"
-      },
-      "peer_valuation": {
-        "sector": "Consumer Discr.",
-        "as_of": "2026-12-30",
-        "metrics": {
-          "pb_ratio": {
-            "stock_value": 8.6,
-            "sector_median": 4.6,
-            "pct_rank": 76.3,
-            "premium_pct": 86.6,
-            "label": "expensive",
-            "cheapest_peers": [
-              "GICRE",
-              "RPOWER"
-            ],
-            "priciest_peers": [
-              "ANANDRATHI",
-              "FACT"
-            ],
-            "peer_count": 490
-          }
-        },
-        "verdict": "unknown",
-        "pe_pct_rank": null,
-        "pe_premium_pct": null,
-        "pe_sector_median": null,
-        "peer_count": 0
-      }
-    },
-    "PARADEEP": {
-      "fundamental": {
-        "thesis": "Paradeep Phosphates is a mid-sized Indian phosphatic and complex fertiliser maker (about 3.7 MT capacity running near full utilisation, 18 states, around 12 mn farmers). It is a commodity-spread business exposed to sulphur, ammonia and phosphoric-acid costs and to government subsidy timing, so it should be judged on EBITDA per tonne rather than on volume. Q2FY27 revenue grew only +7% YoY to \u20b97,364 cr, slowing sharply from +49% in Q2FY26 and +36% in Q1FY27, while PAT fell 64% YoY to \u20b9122 cr and PAT margin compressed from 5.0% to 1.7%; EBITDA margin halved from 10.2% to 5.8% on sulphur cost and availability pressure. On the capital-intensive yardstick, EV/EBITDA of 9.9x is above the card's 5\u20138x mid-cycle range for chemical cyclicals, while trailing P/E of 15.3x sits inside the 12\u201322x Materials band; I grade it fair, not cheap. The 'cheap vs peers' signal comes from a broad-market comparison with no fertiliser peers, and the trailing multiple is flattered by earlier high-margin quarters while FY EPS estimates were cut about 28% in 30 days. The biggest risk is that the margin squeeze persists while working capital balloons: H1FY27 free cash flow was -\u20b92,625 cr with CFO/PAT of -4.5x, likely from subsidy receivables and inventory build, on a balance sheet with roughly 1x debt/equity.",
-        "valuation_grade": "fair",
-        "growth_grade": "weak",
-        "risk_grade": "high",
-        "conviction": 0.55,
+        "conviction": 0.45,
         "from_cache": true
       },
       "earnings_surprise": {
         "filing_date": "2026-11-02",
         "document_kind": "financial_results",
         "days_since_filing": 58,
-        "reaction_1d_pct": 3.68,
-        "reaction_2d_pct": 6.28,
+        "reaction_1d_pct": 4.06,
+        "reaction_2d_pct": -0.39,
         "surprise": "positive_surprise",
         "freshness": "medium"
       },
       "peer_valuation": {
-        "sector": "Materials",
+        "sector": "Consumer Discr.",
         "as_of": "2026-12-30",
         "metrics": {
           "trailing_pe": {
-            "stock_value": 15.3,
+            "stock_value": 68.4,
             "sector_median": 35.2,
-            "pct_rank": 14.8,
-            "premium_pct": -56.5,
-            "label": "cheap",
+            "pct_rank": 82.6,
+            "premium_pct": 94.4,
+            "label": "expensive",
             "cheapest_peers": [
               "ZFCVINDIA",
               "IDEA"
@@ -109786,11 +109524,11 @@
             "peer_count": 473
           },
           "forward_pe": {
-            "stock_value": 13.8,
+            "stock_value": 33.5,
             "sector_median": 23.2,
-            "pct_rank": 21.0,
-            "premium_pct": -40.6,
-            "label": "cheap",
+            "pct_rank": 71.3,
+            "premium_pct": 44.4,
+            "label": "fair",
             "cheapest_peers": [
               "CHENNPETRO",
               "MRPL"
@@ -109802,11 +109540,11 @@
             "peer_count": 472
           },
           "pb_ratio": {
-            "stock_value": 2.4,
+            "stock_value": 11.6,
             "sector_median": 4.6,
-            "pct_rank": 25.2,
-            "premium_pct": -47.5,
-            "label": "fair",
+            "pct_rank": 86.5,
+            "premium_pct": 151.2,
+            "label": "expensive",
             "cheapest_peers": [
               "GICRE",
               "RPOWER"
@@ -109818,11 +109556,11 @@
             "peer_count": 490
           },
           "ev_ebitda": {
-            "stock_value": 9.9,
+            "stock_value": 39.3,
             "sector_median": 23.3,
-            "pct_rank": 10.2,
-            "premium_pct": -57.5,
-            "label": "cheap",
+            "pct_rank": 80.8,
+            "premium_pct": 68.4,
+            "label": "expensive",
             "cheapest_peers": [
               "BBTC",
               "NIACL"
@@ -109834,9 +109572,9 @@
             "peer_count": 403
           }
         },
-        "verdict": "cheap",
-        "pe_pct_rank": 14.8,
-        "pe_premium_pct": -56.5,
+        "verdict": "expensive",
+        "pe_pct_rank": 82.6,
+        "pe_premium_pct": 94.4,
         "pe_sector_median": 35.2,
         "peer_count": 473
       }
@@ -109935,34 +109673,34 @@
         "peer_count": 473
       }
     },
-    "PGEL": {
+    "MAPMYINDIA": {
       "fundamental": {
-        "thesis": "PG Electroplast is a contract manufacturer (EMS/ODM) for Indian consumer durables brands. Room ACs are its biggest line, followed by washing machines and a fast-growing electronics JV, and it is adding compressor and refrigerator capacity to benefit from import substitution. In Q2FY27, its seasonally weakest quarter, revenue grew 42.5% YoY to \u20b9934 cr and PAT rose to \u20b913.7 cr from a very low base. H1FY27 revenue grew 37.4% to \u20b92,968 cr, but profitability is shrinking: gross contribution margin fell from 21.6% to 17.8%, Q2 PAT margin is only 1.5%, finance costs rose 56%, and the company moved from net cash to \u20b9291 cr of net debt, so RoCE fell from 20.8% to 12.4% and RoE from 12.6% to about 7%. Because the business is capital-intensive, the main valuation yardstick is EV/EBITDA, which is 39.5x (P82 vs the broad market), with trailing P/E at 81.7x (P88) and P/B at 5.3x against an ROE of just 6.7%, so the stock is expensive. The 34x forward P/E only holds if the new capacity ramps up and margins recover, while sell-side FY EPS estimates have been cut 9.5% over 90 days despite 8 of 9 analysts rating it a buy. The biggest risks are that the newly received SEBI show-cause notice turns into a governance problem, or that Q3 results (trading window closes Dec 7) bring another round of margin and estimate cuts, which would hit a stock priced this richly.",
-        "valuation_grade": "expensive",
-        "growth_grade": "strong",
-        "risk_grade": "high",
-        "conviction": 0.5,
+        "thesis": "C.E. Info Systems (MapMyIndia) is India's leading digital-map and location-tech company. About 79% of its revenue comes from map data and services, sold to auto OEMs, enterprises and government, and the rest comes from IoT/telematics devices. H1FY27 revenue grew +15.3% YoY to \u20b9271.46 cr and PAT grew +32.1% to \u20b984.99 cr. That is a sharp step up from the roughly +2\u20133% revenue growth and -9% to -16% PAT decline of FY26. The implied Q2 (H1 minus Q1) is about \u20b9131 cr revenue, roughly +15\u201316% YoY, and about \u20b935 cr PAT, a 26.7% margin. However, almost all of the growth came from devices, up +161% to \u20b956 cr. Core map data and services grew just +0.66% to \u20b9215 cr, so this growth is lower-quality and more cyclical than the headline suggests. On valuation, the trailing P/E of 36.9x is above the IT services band of 22\u201330x, but it sits at the 53rd percentile against the broad market. The forward P/E of 22.5x is below trailing, and EV/EBITDA is 29.1x. The stock is near its 52-week low, at 11% of the range. Taken together, I grade valuation fair, not cheap. Sell-side EPS estimates are being cut (-3% over 90 days), and the order book shown (\u20b91,771 cr open book) is not comparable to new-deal TCV.",
+        "valuation_grade": "fair",
+        "growth_grade": "moderate",
+        "risk_grade": "medium",
+        "conviction": 0.42,
         "from_cache": true
       },
       "earnings_surprise": {
-        "filing_date": "2026-10-27",
+        "filing_date": "2026-11-04",
         "document_kind": "financial_results",
-        "days_since_filing": 64,
-        "reaction_1d_pct": 12.93,
-        "reaction_2d_pct": 13.29,
+        "days_since_filing": 56,
+        "reaction_1d_pct": 3.04,
+        "reaction_2d_pct": -1.39,
         "surprise": "positive_surprise",
-        "freshness": "low"
+        "freshness": "medium"
       },
       "peer_valuation": {
-        "sector": "Consumer Discr.",
+        "sector": "IT",
         "as_of": "2026-12-30",
         "metrics": {
           "trailing_pe": {
-            "stock_value": 81.7,
+            "stock_value": 36.9,
             "sector_median": 35.2,
-            "pct_rank": 87.9,
-            "premium_pct": 132.2,
-            "label": "expensive",
+            "pct_rank": 53.4,
+            "premium_pct": 4.9,
+            "label": "fair",
             "cheapest_peers": [
               "ZFCVINDIA",
               "IDEA"
@@ -109974,10 +109712,10 @@
             "peer_count": 473
           },
           "forward_pe": {
-            "stock_value": 34.1,
+            "stock_value": 22.5,
             "sector_median": 23.2,
-            "pct_rank": 72.6,
-            "premium_pct": 46.8,
+            "pct_rank": 47.8,
+            "premium_pct": -3.2,
             "label": "fair",
             "cheapest_peers": [
               "CHENNPETRO",
@@ -109990,10 +109728,10 @@
             "peer_count": 472
           },
           "pb_ratio": {
-            "stock_value": 5.3,
+            "stock_value": 5.6,
             "sector_median": 4.6,
-            "pct_rank": 55.2,
-            "premium_pct": 14.8,
+            "pct_rank": 57.9,
+            "premium_pct": 21.5,
             "label": "fair",
             "cheapest_peers": [
               "GICRE",
@@ -110006,11 +109744,11 @@
             "peer_count": 490
           },
           "ev_ebitda": {
-            "stock_value": 39.5,
+            "stock_value": 29.1,
             "sector_median": 23.3,
-            "pct_rank": 81.6,
-            "premium_pct": 69.3,
-            "label": "expensive",
+            "pct_rank": 63.9,
+            "premium_pct": 24.7,
+            "label": "fair",
             "cheapest_peers": [
               "BBTC",
               "NIACL"
@@ -110022,11 +109760,323 @@
             "peer_count": 403
           }
         },
-        "verdict": "expensive",
-        "pe_pct_rank": 87.9,
-        "pe_premium_pct": 132.2,
+        "verdict": "fair",
+        "pe_pct_rank": 53.4,
+        "pe_premium_pct": 4.9,
         "pe_sector_median": 35.2,
         "peer_count": 473
+      }
+    },
+    "LATENTVIEW": {
+      "fundamental": {
+        "thesis": "Latent View Analytics is a mid-cap data-analytics and AI consulting firm with about 1,800 employees and 40 Fortune 500 clients; it is still growing much faster than tier-1 Indian IT, which is close to flat. Growth is slowing quarter by quarter, though. Revenue growth fell from +27.3% YoY in H1FY26 and +24.3% in FY26 to +14.2% in Q2FY27 (\u20b9294 cr). Q2 PAT was \u20b948 cr (+6.1% YoY), and H1FY27 PAT was flat at -0.8% even though revenue grew 17.7%. Margins are shrinking because employee costs rose 21.8% YoY and now take 68.8% of revenue, and outside Industrials (+21.4%) the segments are barely growing (Financial Services +3.5%, CPG/Retail +2.7%). On valuation I used the IT sector P/E range plus EV/EBITDA. Trailing P/E is 32.3x, a little above the 22\u201330x IT range. Forward P/E is 22.1x and EV/EBITDA is 24.2x, close to the broad-market median (about P50). That makes it fair overall, not cheap, since estimates are being cut. The biggest worry is earnings quality: in H1 only about 26% of profit turned into operating cash (CFO/PAT 0.26x, down from 0.60x), and analysts have cut FY EPS estimates by 6% over 90 days. Both suggest the growth premium could shrink further.",
+        "valuation_grade": "fair",
+        "growth_grade": "moderate",
+        "risk_grade": "high",
+        "conviction": 0.5,
+        "from_cache": true
+      },
+      "earnings_surprise": {
+        "filing_date": "2026-10-31",
+        "document_kind": "financial_results",
+        "days_since_filing": 60,
+        "reaction_1d_pct": -3.74,
+        "reaction_2d_pct": -3.74,
+        "surprise": "negative_surprise",
+        "freshness": "medium"
+      },
+      "peer_valuation": {
+        "sector": "IT",
+        "as_of": "2026-12-30",
+        "metrics": {
+          "trailing_pe": {
+            "stock_value": 32.3,
+            "sector_median": 35.2,
+            "pct_rank": 45.6,
+            "premium_pct": -8.1,
+            "label": "fair",
+            "cheapest_peers": [
+              "ZFCVINDIA",
+              "IDEA"
+            ],
+            "priciest_peers": [
+              "NSLNISP",
+              "PTCIL"
+            ],
+            "peer_count": 473
+          },
+          "forward_pe": {
+            "stock_value": 22.1,
+            "sector_median": 23.2,
+            "pct_rank": 46.7,
+            "premium_pct": -4.8,
+            "label": "fair",
+            "cheapest_peers": [
+              "CHENNPETRO",
+              "MRPL"
+            ],
+            "priciest_peers": [
+              "DEVYANI",
+              "NYKAA"
+            ],
+            "peer_count": 472
+          },
+          "pb_ratio": {
+            "stock_value": 3.6,
+            "sector_median": 4.6,
+            "pct_rank": 40.7,
+            "premium_pct": -20.8,
+            "label": "fair",
+            "cheapest_peers": [
+              "GICRE",
+              "RPOWER"
+            ],
+            "priciest_peers": [
+              "ANANDRATHI",
+              "FACT"
+            ],
+            "peer_count": 490
+          },
+          "ev_ebitda": {
+            "stock_value": 24.2,
+            "sector_median": 23.3,
+            "pct_rank": 52.2,
+            "premium_pct": 3.8,
+            "label": "fair",
+            "cheapest_peers": [
+              "BBTC",
+              "NIACL"
+            ],
+            "priciest_peers": [
+              "FIRSTCRY",
+              "BDL"
+            ],
+            "peer_count": 403
+          }
+        },
+        "verdict": "fair",
+        "pe_pct_rank": 45.6,
+        "pe_premium_pct": -8.1,
+        "pe_sector_median": 35.2,
+        "peer_count": 473
+      }
+    },
+    "IPCALAB": {
+      "fundamental": {
+        "thesis": "IPCA Laboratories is a mid-cap Indian drug maker, mainly selling chronic and pain-management brands in India (about 45% of revenue) and exporting formulations and APIs (about 55%); its US generics exposure is limited, so the patented-drug US tariff mostly doesn't apply. H1 FY27 revenue grew 17.1% YoY to Rs 5,698 cr and PAT rose 50.7% to Rs 814 cr, and EBITDA margin widened 280 bps to 22.9%, in line with the 22-22.3% FY27 guidance. However, the quarter split shows a slowdown: Q2 revenue of about Rs 2,910 cr grew roughly 14% YoY, down from 20.8% in Q1, and the Q2 PAT margin of about 13.4% is below Q1's 15.2%. On valuation, a trailing P/E of 38x and EV/EBITDA of 22.6x sit at the top of the 28-40x pharma range and at the 69th percentile of peers on P/E (about 4% above the median), so it grades fair rather than cheap; the stock trades at 96% of its 52-week range and the mean sell-side target is only about 5.5% above the price, so much of the good news looks priced in. The main risks are that cash conversion has weakened (CFO/PAT fell to 0.70x in H1 FY27 from 1.51x a year ago, with free cash flow of only Rs 130 cr) and that legal provisions keep recurring (the Servier/Perindopril settlement this half, an EU fine last year).",
+        "valuation_grade": "fair",
+        "growth_grade": "strong",
+        "risk_grade": "medium",
+        "conviction": 0.58,
+        "from_cache": true
+      },
+      "earnings_surprise": {
+        "filing_date": "2026-11-05",
+        "document_kind": "financial_results",
+        "days_since_filing": 55,
+        "reaction_1d_pct": -1.53,
+        "reaction_2d_pct": -0.62,
+        "surprise": "inline",
+        "freshness": "medium"
+      },
+      "peer_valuation": {
+        "sector": "Healthcare",
+        "as_of": "2026-12-30",
+        "metrics": {
+          "trailing_pe": {
+            "stock_value": 38.0,
+            "sector_median": 36.4,
+            "pct_rank": 69.2,
+            "premium_pct": 4.4,
+            "label": "fair",
+            "cheapest_peers": [
+              "LUPIN",
+              "ZYDUSLIFE"
+            ],
+            "priciest_peers": [
+              "TORNTPHARM",
+              "LAURUSLABS"
+            ],
+            "peer_count": 14
+          },
+          "forward_pe": {
+            "stock_value": 28.0,
+            "sector_median": 25.5,
+            "pct_rank": 69.2,
+            "premium_pct": 9.8,
+            "label": "fair",
+            "cheapest_peers": [
+              "AUROPHARMA",
+              "DRREDDY"
+            ],
+            "priciest_peers": [
+              "DIVISLAB",
+              "LAURUSLABS"
+            ],
+            "peer_count": 14
+          },
+          "pb_ratio": {
+            "stock_value": 6.2,
+            "sector_median": 5.9,
+            "pct_rank": 53.8,
+            "premium_pct": 5.8,
+            "label": "fair",
+            "cheapest_peers": [
+              "AUROPHARMA",
+              "DRREDDY"
+            ],
+            "priciest_peers": [
+              "TORNTPHARM",
+              "LAURUSLABS"
+            ],
+            "peer_count": 14
+          },
+          "ev_ebitda": {
+            "stock_value": 22.6,
+            "sector_median": 21.4,
+            "pct_rank": 53.8,
+            "premium_pct": 5.7,
+            "label": "fair",
+            "cheapest_peers": [
+              "AUROPHARMA",
+              "LUPIN"
+            ],
+            "priciest_peers": [
+              "DIVISLAB",
+              "LAURUSLABS"
+            ],
+            "peer_count": 14
+          }
+        },
+        "verdict": "fair",
+        "pe_pct_rank": 69.2,
+        "pe_premium_pct": 4.4,
+        "pe_sector_median": 36.4,
+        "peer_count": 14
+      }
+    },
+    "FORCEMOT": {
+      "fundamental": {
+        "thesis": "Force Motors is a midcap maker of vans, utility and specialty vehicles that also supplies engines and aggregates to premium global carmakers, with a net-cash balance sheet of about \u20b9734 cr and strong cash conversion (H1FY27 operating cash flow/PAT 1.49x, FCF \u20b9486 cr). H1FY27 revenue rose 22.5% YoY to \u20b95,365 cr, but reported PAT fell 3.1% to \u20b9510 cr and EBITDA margin slipped from 16.0% to 14.7%; stripping the one-time \u20b985 cr tax benefit in the year-ago half, underlying PAT grew roughly 15%, and Q1 revenue growth of only +6.2% means Q2 carried most of the half. The pre-computed 'accelerating/expanding' trajectory signals mix half-year, quarter, full-year and nine-month periods, so I do not rely on them, and the section header for sector KPIs is present but contains no EV mix or volume data. On the card's OEM P/E yardstick (18-30x), the trailing P/E of 19.15x and EV/EBITDA of 14.95x sit at the low end of the range, with the stock at 28% of its 52-week range, so I grade it fair (leaning cheap); the broad-market peer rank is a fallback with no true auto peers and the 29% dividend yield is clearly a data error, so I give neither much weight. The biggest risks are continued margin squeeze as revenue grows faster than profit, plus thin data: yfinance Q2 revenue (\u20b92,091 cr) disagrees with the \u20b92,925 cr implied by the filings, and there is only one analyst covering the stock.",
+        "valuation_grade": "fair",
+        "growth_grade": "moderate",
+        "risk_grade": "medium",
+        "conviction": 0.45,
+        "from_cache": true
+      },
+      "earnings_surprise": {
+        "filing_date": "2026-10-29",
+        "document_kind": "financial_results",
+        "days_since_filing": 62,
+        "reaction_1d_pct": 1.53,
+        "reaction_2d_pct": 3.36,
+        "surprise": "inline",
+        "freshness": "low"
+      },
+      "peer_valuation": {
+        "sector": "Auto",
+        "as_of": "2026-12-30",
+        "metrics": {
+          "trailing_pe": {
+            "stock_value": 19.1,
+            "sector_median": 35.2,
+            "pct_rank": 20.1,
+            "premium_pct": -45.6,
+            "label": "cheap",
+            "cheapest_peers": [
+              "ZFCVINDIA",
+              "IDEA"
+            ],
+            "priciest_peers": [
+              "NSLNISP",
+              "PTCIL"
+            ],
+            "peer_count": 473
+          },
+          "pb_ratio": {
+            "stock_value": 5.8,
+            "sector_median": 4.6,
+            "pct_rank": 59.9,
+            "premium_pct": 26.0,
+            "label": "fair",
+            "cheapest_peers": [
+              "GICRE",
+              "RPOWER"
+            ],
+            "priciest_peers": [
+              "ANANDRATHI",
+              "FACT"
+            ],
+            "peer_count": 490
+          },
+          "ev_ebitda": {
+            "stock_value": 14.9,
+            "sector_median": 23.3,
+            "pct_rank": 25.1,
+            "premium_pct": -35.9,
+            "label": "fair",
+            "cheapest_peers": [
+              "BBTC",
+              "NIACL"
+            ],
+            "priciest_peers": [
+              "FIRSTCRY",
+              "BDL"
+            ],
+            "peer_count": 403
+          }
+        },
+        "verdict": "cheap",
+        "pe_pct_rank": 20.1,
+        "pe_premium_pct": -45.6,
+        "pe_sector_median": 35.2,
+        "peer_count": 473
+      }
+    },
+    "URBANCO": {
+      "fundamental": {
+        "thesis": "Urban Company is India's largest online platform for home services such as beauty, cleaning and repairs, and it also sells its own water purifiers and smart locks (Native), runs international operations and has a Saudi joint venture. It is now funding a heavily loss-making quick home-help business called InstaHelp. Q2FY27 revenue was \u20b9537 cr, up 41% YoY, faster than FY26's +36%. Orders rose 103% and Net Transaction Value (NTV, the total value of services booked) rose 39% to \u20b91,432 cr. Profit went the other way: consolidated adjusted EBITDA was -\u20b9144 cr, a -26.8% margin, against +6.8% for FY26. That is because InstaHelp lost \u20b9174 cr, which wiped out a core business that is profitable and improving (core EBITDA \u20b930 cr, up 213% YoY; India consumer margin 3.5%, up 110 bps). Since the business is pre-profit, P/E means nothing here, so I graded valuation on price-to-sales and unit economics instead. At 12.3x sales and 8.6x book value (76th percentile of the broad market), the price is reasonable for 40% growth only if InstaHelp's losses keep shrinking. InstaHelp's loss per order did improve 19% from the previous quarter but is still \u20b9279. I rate valuation fair, not cheap. The biggest risk is that the InstaHelp cash burn continues while the newly approved \u20b92,500 cr capital raise dilutes shareholders, in a risk-off market that punishes high-multiple loss-makers.",
+        "valuation_grade": "fair",
+        "growth_grade": "strong",
+        "risk_grade": "high",
+        "conviction": 0.35,
+        "from_cache": true
+      },
+      "earnings_surprise": {
+        "filing_date": "2026-10-17",
+        "document_kind": "financial_results",
+        "days_since_filing": 74,
+        "reaction_1d_pct": -9.89,
+        "reaction_2d_pct": -9.89,
+        "surprise": "negative_surprise",
+        "freshness": "low"
+      },
+      "peer_valuation": {
+        "sector": "Consumer Discr.",
+        "as_of": "2026-12-30",
+        "metrics": {
+          "pb_ratio": {
+            "stock_value": 8.6,
+            "sector_median": 4.6,
+            "pct_rank": 76.3,
+            "premium_pct": 86.6,
+            "label": "expensive",
+            "cheapest_peers": [
+              "GICRE",
+              "RPOWER"
+            ],
+            "priciest_peers": [
+              "ANANDRATHI",
+              "FACT"
+            ],
+            "peer_count": 490
+          }
+        },
+        "verdict": "unknown",
+        "pe_pct_rank": null,
+        "pe_premium_pct": null,
+        "pe_sector_median": null,
+        "peer_count": 0
       }
     },
     "APARINDS": {
@@ -110123,283 +110173,33 @@
         "peer_count": 473
       }
     },
-    "RPOWER": {
+    "IKS": {
       "fundamental": {
-        "thesis": "Reliance Power is a leveraged private power producer with about 5.3 GW of operating capacity, anchored by the Sasan ultra-mega plant (92% PLF) and Rosa, and with a 4.8 GW renewable/hydro pipeline that is currently locked. It is not a regulated-ROE utility like NTPC or POWERGRID. H1 FY27 revenue was \u20b93,786 cr (-1.9% YoY) and PAT was \u20b995 cr (-28.2% YoY). Subtracting Q1 (\u20b91,956 cr revenue / \u20b965 cr PAT) gives an implied Q2 FY27 of about \u20b91,830 cr revenue (-7.3% YoY vs \u20b91,974 cr) and about \u20b930 cr PAT (down from \u20b987 cr), so growth slowed from +12.2% a year ago to negative, and PAT margin shrank to about 1.6% even though EBITDA margin held near 34%. Using EV/EBITDA, the right yardstick for a capital-intensive power business, the stock trades at 8.3x with P/B 0.69x and forward P/E 5.9x, which is cheap on the numbers and among the cheapest in the broad-market peer set. But with TTM ROE at -2.1% and debt/equity of about 92, the discount looks justified rather than a mispricing. The dominant risk is solvency and governance: the auditors flagged a material going-concern uncertainty, a lender has invoked a \u20b91,892 cr corporate guarantee on SMPL, an insolvency process (CIRP) was started against the parent in June 2026, and the ED's provisional asset attachments now reach parent bank balances, so the strong cash flow from operations (\u20b91,550 cr in H1) may not reach equity holders.",
-        "valuation_grade": "cheap",
-        "growth_grade": "weak",
-        "risk_grade": "high",
-        "conviction": 0.5,
-        "from_cache": true
-      },
-      "earnings_surprise": {
-        "filing_date": "2026-11-12",
-        "document_kind": "financial_results",
-        "days_since_filing": 48,
-        "reaction_1d_pct": -3.99,
-        "reaction_2d_pct": -6.47,
-        "surprise": "negative_surprise",
-        "freshness": "medium"
-      },
-      "peer_valuation": {
-        "sector": "Utilities",
-        "as_of": "2026-12-30",
-        "metrics": {
-          "forward_pe": {
-            "stock_value": 5.9,
-            "sector_median": 23.2,
-            "pct_rank": 1.7,
-            "premium_pct": -74.6,
-            "label": "cheap",
-            "cheapest_peers": [
-              "CHENNPETRO",
-              "MRPL"
-            ],
-            "priciest_peers": [
-              "DEVYANI",
-              "NYKAA"
-            ],
-            "peer_count": 472
-          },
-          "pb_ratio": {
-            "stock_value": 0.7,
-            "sector_median": 4.6,
-            "pct_rank": 0.2,
-            "premium_pct": -85.0,
-            "label": "cheap",
-            "cheapest_peers": [
-              "GICRE",
-              "BANKINDIA"
-            ],
-            "priciest_peers": [
-              "ANANDRATHI",
-              "FACT"
-            ],
-            "peer_count": 490
-          },
-          "ev_ebitda": {
-            "stock_value": 8.3,
-            "sector_median": 23.3,
-            "pct_rank": 7.5,
-            "premium_pct": -64.2,
-            "label": "cheap",
-            "cheapest_peers": [
-              "BBTC",
-              "NIACL"
-            ],
-            "priciest_peers": [
-              "FIRSTCRY",
-              "BDL"
-            ],
-            "peer_count": 403
-          }
-        },
-        "verdict": "cheap",
-        "pe_pct_rank": 1.7,
-        "pe_premium_pct": -74.6,
-        "pe_sector_median": 23.2,
-        "peer_count": 472
-      }
-    },
-    "TATACHEM": {
-      "fundamental": {
-        "thesis": "Tata Chemicals is a global commodity producer of soda ash and salt, with plants in India, the USA, the UK and Kenya, plus a majority stake in Rallis (agrochemicals). It buys at whatever the global price is, so it should be judged on its cost position and balance sheet. Revenue in H1 FY27 rose 11.0% to \u20b98,432 cr, but growth is slowing. Q2 FY27 revenue works out to about \u20b94,177 cr (H1 minus Q1), roughly +8% YoY, down from +13.9% in Q1. Q2 swung to a consolidated loss of \u20b950 cr from a \u20b9219 cr profit a year ago, so H1 PAT fell 98% to just \u20b910 cr. UK gas costs, the Kenya shutdown and global oversupply hurt the overseas units, while India standalone EBITDA rose 22%. On EV/EBITDA, the right yardstick for a capital-intensive commodity business, the stock trades at 14.5\u00d7. That is below the Materials peer median of 17.9\u00d7 but well above the 5\u20138\u00d7 mid-cycle norm for commodity chemicals, because earnings are at a cyclical low. P/B of 0.8\u00d7 is the cheapest in the sector, but ROE is -7.7%, so the low book multiple is earned rather than a mispricing. Overall valuation grades as fair, not cheap. Analysts have cut FY EPS estimates by 55% in 30 days and 4 of 9 rate it a sell. With management calling the soda ash outlook challenging, earnings have probably not bottomed yet.",
-        "valuation_grade": "fair",
-        "growth_grade": "weak",
-        "risk_grade": "high",
-        "conviction": 0.5,
-        "from_cache": true
-      },
-      "earnings_surprise": {
-        "filing_date": "2026-11-07",
-        "document_kind": "financial_results",
-        "days_since_filing": 53,
-        "reaction_1d_pct": -0.44,
-        "reaction_2d_pct": -0.44,
-        "surprise": "inline",
-        "freshness": "medium"
-      },
-      "peer_valuation": {
-        "sector": "Materials",
-        "as_of": "2026-12-30",
-        "metrics": {
-          "forward_pe": {
-            "stock_value": 21.2,
-            "sector_median": 21.3,
-            "pct_rank": 43.8,
-            "premium_pct": -0.3,
-            "label": "fair",
-            "cheapest_peers": [
-              "HINDALCO",
-              "TATASTEEL"
-            ],
-            "priciest_peers": [
-              "ASIANPAINT",
-              "PIDILITIND"
-            ],
-            "peer_count": 17
-          },
-          "pb_ratio": {
-            "stock_value": 0.8,
-            "sector_median": 3.1,
-            "pct_rank": 0.0,
-            "premium_pct": -73.5,
-            "label": "cheap",
-            "cheapest_peers": [
-              "AMBUJACEM",
-              "HINDALCO"
-            ],
-            "priciest_peers": [
-              "ASIANPAINT",
-              "PIDILITIND"
-            ],
-            "peer_count": 17
-          },
-          "ev_ebitda": {
-            "stock_value": 14.5,
-            "sector_median": 17.9,
-            "pct_rank": 40.0,
-            "premium_pct": -18.9,
-            "label": "fair",
-            "cheapest_peers": [
-              "VEDL",
-              "HINDALCO"
-            ],
-            "priciest_peers": [
-              "ASIANPAINT",
-              "PIDILITIND"
-            ],
-            "peer_count": 16
-          }
-        },
-        "verdict": "fair",
-        "pe_pct_rank": 43.8,
-        "pe_premium_pct": -0.3,
-        "pe_sector_median": 21.3,
-        "peer_count": 17
-      }
-    },
-    "MRF": {
-      "fundamental": {
-        "thesis": "MRF is India's largest tyre maker, with strong positions in truck/bus, passenger-vehicle and two-wheeler tyres, a AAA credit rating and net cash of about \u20b91,850 cr. Sales are growing faster but profit is shrinking. H1 FY27 revenue rose 13.4% YoY to \u20b917,076 cr while PAT fell 14.3% to \u20b9882 cr. Subtracting Q1 from H1 gives Q2 FY27 revenue of about \u20b98,660 cr (+17% YoY) but PAT of only about \u20b9387 cr (-26% YoY). Q2 PAT margin works out to about 4.5%, down from 8.5% in Q3 FY26, as raw materials rose to 72.7% of revenue and EBITDA margin fell from 17.8% to about 10%. On a trailing P/E of 22.5x, which sits inside the 18\u201328x Auto band, I grade valuation fair. It looks cheap against auto-parts peers (lowest P/E and EV/EBITDA in the group at 11.1x, versus a 19.1x median), but that peer group is mostly pricier ancillaries, and the multiple sits on profits that are still falling. Analysts cut their EPS estimates 7.7% over 90 days, and the stock trades near its 52-week low. The biggest risk is that rubber and crude-linked input costs keep squeezing margins. H1 also shows inventory up 32% since March, negative free cash flow (-\u20b9371 cr) and CFO/PAT down to 0.72x, which may point to softer demand or stock building. Note: the snapshot's 15.29 debt/equity and 36% dividend yield contradict the filings (D/E 0.03, net cash) and look like data errors.",
+        "thesis": "Inventurus Knowledge Solutions (IKS) runs outsourced revenue-cycle and clinical-support services for US hospitals and physician groups. In mid-2026 it roughly doubled in size by buying TruBridge, and 90%+ of its revenue comes from repeat clients. Q2FY27 revenue rose 103.9% YoY to \u20b91,592 cr, but most of that came from the acquisition; organic growth was +20.7% in Q1FY27, and management guides the legacy business to only 13\u201314%. PAT grew just 20.4% to \u20b9218 cr, the PAT margin fell from 23.1% to 13.7%, EBITDA margin fell from 34.8% to 27.7%, finance costs rose 531% on acquisition debt, and only 0.55x of H1 profit turned into operating cash. I graded valuation on EV/EBITDA and forward P/E because acquisition amortisation and interest distort reported profit. EV/EBITDA of 25.4x and forward P/E of 25.7x sit near the broad-market medians (P57/P56; no close peers are in the universe), and trailing P/E of 39.8x is above the 22\u201330x IT range but normal for healthcare. That makes it fair rather than cheap, with the stock at 71% of its 52-week range. The biggest risk is that TruBridge integration drags on, with flat TruBridge growth guided for FY27. Analysts have cut earnings estimates 4.8\u20136.1% over 30\u201390 days while all 10 still rate it a buy, a pattern that often comes before a re-rating lower.",
         "valuation_grade": "fair",
         "growth_grade": "moderate",
-        "risk_grade": "medium",
-        "conviction": 0.5,
-        "from_cache": true
-      },
-      "earnings_surprise": {
-        "filing_date": "2026-11-10",
-        "document_kind": "financial_results",
-        "days_since_filing": 50,
-        "reaction_1d_pct": 1.61,
-        "reaction_2d_pct": 2.79,
-        "surprise": "inline",
-        "freshness": "medium"
-      },
-      "peer_valuation": {
-        "sector": "Auto",
-        "as_of": "2026-12-30",
-        "metrics": {
-          "trailing_pe": {
-            "stock_value": 22.5,
-            "sector_median": 39.2,
-            "pct_rank": 0.0,
-            "premium_pct": -42.7,
-            "label": "cheap",
-            "cheapest_peers": [
-              "BALKRISIND",
-              "BOSCHLTD"
-            ],
-            "priciest_peers": [
-              "EXIDEIND",
-              "BHARATFORG"
-            ],
-            "peer_count": 6
-          },
-          "forward_pe": {
-            "stock_value": 19.2,
-            "sector_median": 23.0,
-            "pct_rank": 0.0,
-            "premium_pct": -16.7,
-            "label": "cheap",
-            "cheapest_peers": [
-              "BALKRISIND",
-              "MOTHERSON"
-            ],
-            "priciest_peers": [
-              "BOSCHLTD",
-              "BHARATFORG"
-            ],
-            "peer_count": 6
-          },
-          "pb_ratio": {
-            "stock_value": 2.6,
-            "sector_median": 4.0,
-            "pct_rank": 20.0,
-            "premium_pct": -34.8,
-            "label": "cheap",
-            "cheapest_peers": [
-              "EXIDEIND",
-              "BALKRISIND"
-            ],
-            "priciest_peers": [
-              "BOSCHLTD",
-              "BHARATFORG"
-            ],
-            "peer_count": 6
-          },
-          "ev_ebitda": {
-            "stock_value": 11.1,
-            "sector_median": 19.1,
-            "pct_rank": 0.0,
-            "premium_pct": -42.1,
-            "label": "cheap",
-            "cheapest_peers": [
-              "MOTHERSON",
-              "EXIDEIND"
-            ],
-            "priciest_peers": [
-              "BHARATFORG",
-              "BOSCHLTD"
-            ],
-            "peer_count": 6
-          }
-        },
-        "verdict": "cheap",
-        "pe_pct_rank": 0.0,
-        "pe_premium_pct": -42.7,
-        "pe_sector_median": 39.2,
-        "peer_count": 6
-      }
-    },
-    "HBLENGINE": {
-      "fundamental": {
-        "thesis": "HBL Engineering is a midcap industrial and defence battery maker with a high-margin electronics segment, carrying a net cash balance of \u20b9274 cr and ROCE of 32.9%. Growth has reversed sharply: H1 FY27 revenue fell 17.3% YoY to \u20b91,510 cr and PAT fell 43.1% to \u20b9302 cr, against +75% revenue growth a year ago. The derived Q2 alone (H1 minus Q1) was worse at about \u20b9872 cr revenue (roughly -29% YoY) and \u20b9193 cr PAT (roughly -50% YoY), driven by a 39.4% collapse in electronics revenue to \u20b9591 cr, while batteries grew modestly (industrial +7.5%, defence +16.4%) and EBITDA margin compressed from 42.3% to 25.8%. On valuation, the quoted trailing P/E of 27.3\u00d7 sits just below the 28\u201345\u00d7 Industrials band and EV/EBITDA of 19.3\u00d7 is about 17% below the market median. However, on the shrunken trailing earnings (about \u20b9586 cr) the P/E is closer to 38\u00d7, so the stock is fair, not cheap, on the EV/EBITDA plus order-execution yardstick the sector card asks for. The biggest risk is that earnings are not turning into cash: H1 operating cash flow was roughly zero against \u20b9302 cr PAT, with \u20b91,511 cr tied up in inventory and receivables.",
-        "valuation_grade": "fair",
-        "growth_grade": "weak",
         "risk_grade": "high",
-        "conviction": 0.55,
+        "conviction": 0.45,
         "from_cache": true
       },
       "earnings_surprise": {
-        "filing_date": "2026-11-07",
+        "filing_date": "2026-11-05",
         "document_kind": "financial_results",
-        "days_since_filing": 53,
-        "reaction_1d_pct": -4.98,
-        "reaction_2d_pct": -4.98,
+        "days_since_filing": 55,
+        "reaction_1d_pct": -5.33,
+        "reaction_2d_pct": -5.66,
         "surprise": "negative_surprise",
         "freshness": "medium"
       },
       "peer_valuation": {
-        "sector": "Industrials",
+        "sector": "IT",
         "as_of": "2026-12-30",
         "metrics": {
           "trailing_pe": {
-            "stock_value": 27.3,
+            "stock_value": 39.8,
             "sector_median": 35.2,
-            "pct_rank": 34.7,
-            "premium_pct": -22.3,
+            "pct_rank": 58.5,
+            "premium_pct": 13.3,
             "label": "fair",
             "cheapest_peers": [
               "ZFCVINDIA",
@@ -110411,11 +110211,27 @@
             ],
             "peer_count": 473
           },
+          "forward_pe": {
+            "stock_value": 25.7,
+            "sector_median": 23.2,
+            "pct_rank": 55.8,
+            "premium_pct": 10.7,
+            "label": "fair",
+            "cheapest_peers": [
+              "CHENNPETRO",
+              "MRPL"
+            ],
+            "priciest_peers": [
+              "DEVYANI",
+              "NYKAA"
+            ],
+            "peer_count": 472
+          },
           "pb_ratio": {
-            "stock_value": 10.0,
+            "stock_value": 10.4,
             "sector_median": 4.6,
-            "pct_rank": 81.4,
-            "premium_pct": 116.5,
+            "pct_rank": 83.4,
+            "premium_pct": 125.6,
             "label": "expensive",
             "cheapest_peers": [
               "GICRE",
@@ -110428,10 +110244,10 @@
             "peer_count": 490
           },
           "ev_ebitda": {
-            "stock_value": 19.3,
+            "stock_value": 25.4,
             "sector_median": 23.3,
-            "pct_rank": 39.6,
-            "premium_pct": -17.3,
+            "pct_rank": 57.0,
+            "premium_pct": 9.0,
             "label": "fair",
             "cheapest_peers": [
               "BBTC",
@@ -110445,40 +110261,40 @@
           }
         },
         "verdict": "fair",
-        "pe_pct_rank": 34.7,
-        "pe_premium_pct": -22.3,
+        "pe_pct_rank": 58.5,
+        "pe_premium_pct": 13.3,
         "pe_sector_median": 35.2,
         "peer_count": 473
       }
     },
-    "SUMICHEM": {
+    "PGEL": {
       "fundamental": {
-        "thesis": "Sumitomo Chemical India is a monsoon-dependent agrochemical company with a net-cash balance sheet; no sector KPIs or management guidance were available. Reported H1 FY27 revenue fell 0.8% YoY to \u20b91,971 cr and PAT rose 1.6% to \u20b9372 cr, but derived figures show Q2 weakening, with revenue down about 2.4% to about \u20b9908 cr and PAT down about 16% to \u20b9157 cr, after Q1 revenue growth of +0.6% and PAT growth of +20.4% that was helped by a \u20b926.9 cr pre-tax insurance gain, so the reported margin expansion overstates underlying progress, although cash conversion was strong at 1.20x CFO/PAT. Using EV/EBITDA as the main yardstick, the stock looks expensive at 34.6\u00d7 against the sector card's 5-8\u00d7 mid-cycle range for chemical cyclicals and a 23.3\u00d7 broad-market median (P73), with trailing P/E of 41.9\u00d7 also above the 12-22\u00d7 Materials range; there are no tight industry peers, and the feed's 27% dividend yield, 1.86 debt/equity and +54% target upside look wrong because the \u20b9494 mean target is only about 2.5% above the roughly \u20b9482 price implied by market cap. The biggest risk is a de-rating if growth stays flat, because forward P/E of 33\u00d7 still assumes an earnings recovery while FY estimates have been cut by 10.7% over 90 days, with crude, monsoon and glyphosate-litigation risks adding pressure.",
+        "thesis": "PG Electroplast is a contract manufacturer (EMS/ODM) for Indian consumer durables brands. Room ACs are its biggest line, followed by washing machines and a fast-growing electronics JV, and it is adding compressor and refrigerator capacity to benefit from import substitution. In Q2FY27, its seasonally weakest quarter, revenue grew 42.5% YoY to \u20b9934 cr and PAT rose to \u20b913.7 cr from a very low base. H1FY27 revenue grew 37.4% to \u20b92,968 cr, but profitability is shrinking: gross contribution margin fell from 21.6% to 17.8%, Q2 PAT margin is only 1.5%, finance costs rose 56%, and the company moved from net cash to \u20b9291 cr of net debt, so RoCE fell from 20.8% to 12.4% and RoE from 12.6% to about 7%. Because the business is capital-intensive, the main valuation yardstick is EV/EBITDA, which is 39.5x (P82 vs the broad market), with trailing P/E at 81.7x (P88) and P/B at 5.3x against an ROE of just 6.7%, so the stock is expensive. The 34x forward P/E only holds if the new capacity ramps up and margins recover, while sell-side FY EPS estimates have been cut 9.5% over 90 days despite 8 of 9 analysts rating it a buy. The biggest risks are that the newly received SEBI show-cause notice turns into a governance problem, or that Q3 results (trading window closes Dec 7) bring another round of margin and estimate cuts, which would hit a stock priced this richly.",
         "valuation_grade": "expensive",
-        "growth_grade": "weak",
-        "risk_grade": "medium",
-        "conviction": 0.55,
+        "growth_grade": "strong",
+        "risk_grade": "high",
+        "conviction": 0.5,
         "from_cache": true
       },
       "earnings_surprise": {
-        "filing_date": "2026-10-26",
+        "filing_date": "2026-10-27",
         "document_kind": "financial_results",
-        "days_since_filing": 65,
-        "reaction_1d_pct": -5.85,
-        "reaction_2d_pct": -6.97,
-        "surprise": "negative_surprise",
+        "days_since_filing": 64,
+        "reaction_1d_pct": 12.93,
+        "reaction_2d_pct": 13.29,
+        "surprise": "positive_surprise",
         "freshness": "low"
       },
       "peer_valuation": {
-        "sector": "Materials",
+        "sector": "Consumer Discr.",
         "as_of": "2026-12-30",
         "metrics": {
           "trailing_pe": {
-            "stock_value": 41.9,
+            "stock_value": 81.7,
             "sector_median": 35.2,
-            "pct_rank": 61.9,
-            "premium_pct": 19.0,
-            "label": "fair",
+            "pct_rank": 87.9,
+            "premium_pct": 132.2,
+            "label": "expensive",
             "cheapest_peers": [
               "ZFCVINDIA",
               "IDEA"
@@ -110490,10 +110306,10 @@
             "peer_count": 473
           },
           "forward_pe": {
-            "stock_value": 33.0,
+            "stock_value": 34.1,
             "sector_median": 23.2,
-            "pct_rank": 69.9,
-            "premium_pct": 42.0,
+            "pct_rank": 72.6,
+            "premium_pct": 46.8,
             "label": "fair",
             "cheapest_peers": [
               "CHENNPETRO",
@@ -110506,10 +110322,10 @@
             "peer_count": 472
           },
           "pb_ratio": {
-            "stock_value": 7.1,
+            "stock_value": 5.3,
             "sector_median": 4.6,
-            "pct_rank": 66.5,
-            "premium_pct": 53.8,
+            "pct_rank": 55.2,
+            "premium_pct": 14.8,
             "label": "fair",
             "cheapest_peers": [
               "GICRE",
@@ -110522,10 +110338,198 @@
             "peer_count": 490
           },
           "ev_ebitda": {
-            "stock_value": 34.6,
+            "stock_value": 39.5,
             "sector_median": 23.3,
-            "pct_rank": 72.6,
-            "premium_pct": 48.3,
+            "pct_rank": 81.6,
+            "premium_pct": 69.3,
+            "label": "expensive",
+            "cheapest_peers": [
+              "BBTC",
+              "NIACL"
+            ],
+            "priciest_peers": [
+              "FIRSTCRY",
+              "BDL"
+            ],
+            "peer_count": 403
+          }
+        },
+        "verdict": "expensive",
+        "pe_pct_rank": 87.9,
+        "pe_premium_pct": 132.2,
+        "pe_sector_median": 35.2,
+        "peer_count": 473
+      }
+    },
+    "WELSPUNLIV": {
+      "fundamental": {
+        "thesis": "Welspun Living is a home-textiles maker with a market cap of about Rs 19,689 cr, and it is recovering from a very weak FY26. Q2FY27 revenue rose 16.9% YoY to Rs 2,870 cr and PAT rose to Rs 170 cr from about Rs 15 cr, with PAT margin improving from 0.1% in Q3FY26 to 5.8% in Q1FY27 and 5.9% in Q2FY27; however, growth slowed from +23.7% in Q1, the table's 'accelerating' signal mainly reflects a low base, and revenue is only about back to its implied Q2FY25 level. Valuation is fair using EV/EBITDA as the main yardstick: 23.2x is in line with the 23.3x broad-market median (P49), forward P/E of 22.5x is also mid-pack (P48), and the 71.6x trailing P/E (P84) looks inflated by depressed earnings, as the latest quarter annualises to about 29x; trading at 92% of the 52-week range limits upside, while the consensus target data looks unreliable because it does not reconcile with that range. The biggest risk is that the recovery has only two quarters of evidence, and this analysis had no usable management guidance or Q2 EBITDA margin to test its durability.",
+        "valuation_grade": "fair",
+        "growth_grade": "moderate",
+        "risk_grade": "medium",
+        "conviction": 0.5,
+        "from_cache": true
+      },
+      "earnings_surprise": {
+        "filing_date": "2026-10-31",
+        "document_kind": "financial_results",
+        "days_since_filing": 60,
+        "reaction_1d_pct": 10.62,
+        "reaction_2d_pct": 10.62,
+        "surprise": "positive_surprise",
+        "freshness": "medium"
+      },
+      "peer_valuation": {
+        "sector": "Consumer Discr.",
+        "as_of": "2026-12-30",
+        "metrics": {
+          "trailing_pe": {
+            "stock_value": 71.6,
+            "sector_median": 35.2,
+            "pct_rank": 83.9,
+            "premium_pct": 103.6,
+            "label": "expensive",
+            "cheapest_peers": [
+              "ZFCVINDIA",
+              "IDEA"
+            ],
+            "priciest_peers": [
+              "NSLNISP",
+              "PTCIL"
+            ],
+            "peer_count": 473
+          },
+          "forward_pe": {
+            "stock_value": 22.5,
+            "sector_median": 23.2,
+            "pct_rank": 48.0,
+            "premium_pct": -3.1,
+            "label": "fair",
+            "cheapest_peers": [
+              "CHENNPETRO",
+              "MRPL"
+            ],
+            "priciest_peers": [
+              "DEVYANI",
+              "NYKAA"
+            ],
+            "peer_count": 472
+          },
+          "pb_ratio": {
+            "stock_value": 4.0,
+            "sector_median": 4.6,
+            "pct_rank": 45.0,
+            "premium_pct": -12.1,
+            "label": "fair",
+            "cheapest_peers": [
+              "GICRE",
+              "RPOWER"
+            ],
+            "priciest_peers": [
+              "ANANDRATHI",
+              "FACT"
+            ],
+            "peer_count": 490
+          },
+          "ev_ebitda": {
+            "stock_value": 23.2,
+            "sector_median": 23.3,
+            "pct_rank": 49.0,
+            "premium_pct": -0.4,
+            "label": "fair",
+            "cheapest_peers": [
+              "BBTC",
+              "NIACL"
+            ],
+            "priciest_peers": [
+              "FIRSTCRY",
+              "BDL"
+            ],
+            "peer_count": 403
+          }
+        },
+        "verdict": "expensive",
+        "pe_pct_rank": 83.9,
+        "pe_premium_pct": 103.6,
+        "pe_sector_median": 35.2,
+        "peer_count": 473
+      }
+    },
+    "PHOENIXLTD": {
+      "fundamental": {
+        "thesis": "Phoenix Mills is India's leading owner-operator of large urban malls (with a growing office and small residential arm), so it earns mainly from recurring rent rather than one-off home sales. The residential-developer sector card does not really fit it; I judged it on annuity metrics: Q2FY27 annuity EBITDA grew 21% YoY to \u20b9669 cr, mall consumption rose 25%, and office occupancy improved from 70% to 79%. Reported revenue is slowing, though. H1FY27 revenue was \u20b92,228 cr (+7.7% YoY), down from +12.8% in Q1FY27 and +16.0% in FY26, which implies only about +3% in Q2 (\u20b91,153 cr), mainly because residential recognition was weak at \u20b962 cr in H1. Q2 PAT margin was 28.3%. On valuation I used EV/EBITDA, the right yardstick for a capital-heavy rental business: at 28.3x it is about 21% above the broad-market median of 23.3x, P/B of 6.0x sits against an ROE of only 11.1%, and trailing P/E of 53x is above the 20\u201335x real-estate band, so the stock looks expensive for management's guided 14\u201315% rental growth. The biggest risk is that heavy capex and acquisitions (~\u20b91,500 cr capex in H1, \u20b91,350 cr for the ISMDPL stake) keep free cash flow lumpy (H1FY27 FCF was -\u20b928 cr) while the price already assumes flawless mall ramp-ups.",
+        "valuation_grade": "expensive",
+        "growth_grade": "moderate",
+        "risk_grade": "medium",
+        "conviction": 0.5,
+        "from_cache": true
+      },
+      "earnings_surprise": {
+        "filing_date": "2026-10-30",
+        "document_kind": "financial_results",
+        "days_since_filing": 61,
+        "reaction_1d_pct": 2.37,
+        "reaction_2d_pct": 2.37,
+        "surprise": "inline",
+        "freshness": "low"
+      },
+      "peer_valuation": {
+        "sector": "Real Estate",
+        "as_of": "2026-12-30",
+        "metrics": {
+          "trailing_pe": {
+            "stock_value": 53.0,
+            "sector_median": 35.2,
+            "pct_rank": 71.6,
+            "premium_pct": 50.8,
+            "label": "fair",
+            "cheapest_peers": [
+              "ZFCVINDIA",
+              "IDEA"
+            ],
+            "priciest_peers": [
+              "NSLNISP",
+              "PTCIL"
+            ],
+            "peer_count": 473
+          },
+          "forward_pe": {
+            "stock_value": 35.9,
+            "sector_median": 23.2,
+            "pct_rank": 75.2,
+            "premium_pct": 54.4,
+            "label": "expensive",
+            "cheapest_peers": [
+              "CHENNPETRO",
+              "MRPL"
+            ],
+            "priciest_peers": [
+              "DEVYANI",
+              "NYKAA"
+            ],
+            "peer_count": 472
+          },
+          "pb_ratio": {
+            "stock_value": 6.0,
+            "sector_median": 4.6,
+            "pct_rank": 61.6,
+            "premium_pct": 30.8,
+            "label": "fair",
+            "cheapest_peers": [
+              "GICRE",
+              "RPOWER"
+            ],
+            "priciest_peers": [
+              "ANANDRATHI",
+              "FACT"
+            ],
+            "peer_count": 490
+          },
+          "ev_ebitda": {
+            "stock_value": 28.3,
+            "sector_median": 23.3,
+            "pct_rank": 62.2,
+            "premium_pct": 21.4,
             "label": "fair",
             "cheapest_peers": [
               "BBTC",
@@ -110539,8 +110543,8 @@
           }
         },
         "verdict": "fair",
-        "pe_pct_rank": 61.9,
-        "pe_premium_pct": 19.0,
+        "pe_pct_rank": 71.6,
+        "pe_premium_pct": 50.8,
         "pe_sector_median": 35.2,
         "peer_count": 473
       }
@@ -110677,16 +110681,12 @@
     "symbol": "OWN_CAPWT",
     "name": "Nifty 150 (our universe)",
     "synthetic": true,
-    "current_level": 312.53,
-    "ret_1d_pct": 0.265,
-    "ret_5d_pct": -1.714,
-    "ret_30d_pct": -1.585,
-    "since_start_pct": 6.257,
+    "current_level": 311.44,
+    "ret_1d_pct": -0.351,
+    "ret_5d_pct": -1.143,
+    "ret_30d_pct": -1.373,
+    "since_start_pct": 5.885,
     "history": [
-      {
-        "date": "2026-08-20",
-        "level": 312.23
-      },
       {
         "date": "2026-08-21",
         "level": 312.56
@@ -111042,6 +111042,10 @@
       {
         "date": "2026-12-28",
         "level": 312.53
+      },
+      {
+        "date": "2026-12-29",
+        "level": 311.44
       }
     ]
   },
@@ -111050,16 +111054,12 @@
       "symbol": "OWN_CAPWT",
       "name": "Nifty 150 (our universe)",
       "synthetic": true,
-      "current_level": 312.53,
-      "ret_1d_pct": 0.265,
-      "ret_5d_pct": -1.714,
-      "ret_30d_pct": -1.585,
-      "since_start_pct": 6.257,
+      "current_level": 311.44,
+      "ret_1d_pct": -0.351,
+      "ret_5d_pct": -1.143,
+      "ret_30d_pct": -1.373,
+      "since_start_pct": 5.885,
       "history": [
-        {
-          "date": "2026-08-20",
-          "level": 312.23
-        },
         {
           "date": "2026-08-21",
           "level": 312.56
@@ -111415,6 +111415,10 @@
         {
           "date": "2026-12-28",
           "level": 312.53
+        },
+        {
+          "date": "2026-12-29",
+          "level": 311.44
         }
       ]
     },
@@ -112478,8 +112482,8 @@
     "note": "Forward returns measured from next-day open. Leak-free, post-cutoff. One regime so far \u2014 read as early signal, not verdict."
   },
   "books": {
-    "as_of": "2026-12-28",
-    "generated_at": "2026-12-29",
+    "as_of": "2026-12-29",
+    "generated_at": "2026-12-30",
     "leaderboard": [
       {
         "book_id": "book1_engine",
@@ -112488,35 +112492,35 @@
         "kind": "book",
         "costs": true,
         "started_on": "2026-10-23",
-        "as_of": "2026-12-28",
-        "n_dates": 34,
-        "nav_inr": 962071.52,
-        "cash_pct": 0.9,
+        "as_of": "2026-12-29",
+        "n_dates": 35,
+        "nav_inr": 958450.99,
+        "cash_pct": 0.0,
         "n_positions": 50,
-        "n_pending": 3,
-        "twr_pct": 5.41,
-        "max_dd_pct": -3.5,
-        "turnover_pct": 47.8,
+        "n_pending": 1,
+        "twr_pct": 5.02,
+        "max_dd_pct": -3.55,
+        "turnover_pct": 48.7,
         "hit_rate": 0.433,
         "n_sells": 30,
-        "fees_inr": 4581.14,
-        "slippage_inr": 2742.02,
+        "fees_inr": 4591.05,
+        "slippage_inr": 2748.23,
         "excess": {
           "10d": {
-            "mean_pp": -0.96,
-            "t": -0.51,
-            "n": 16,
-            "n_dates": 7
+            "mean_pp": -0.77,
+            "t": -0.46,
+            "n": 17,
+            "n_dates": 8
           },
           "20d": {
-            "mean_pp": 1.9,
-            "t": 0.27,
-            "n": 9,
-            "n_dates": 3
+            "mean_pp": -0.33,
+            "t": -0.06,
+            "n": 12,
+            "n_dates": 4
           }
         },
         "vs_null_60_pp": null,
-        "w30_pct": 1.53,
+        "w30_pct": 0.31,
         "w60_pct": null,
         "w90_pct": null,
         "kill_flag": false
@@ -112528,35 +112532,35 @@
         "kind": "book",
         "costs": true,
         "started_on": "2026-10-23",
-        "as_of": "2026-12-28",
-        "n_dates": 34,
-        "nav_inr": 1036529.74,
+        "as_of": "2026-12-29",
+        "n_dates": 35,
+        "nav_inr": 1033343.33,
         "cash_pct": 4.8,
         "n_positions": 25,
-        "n_pending": 0,
-        "twr_pct": 3.65,
+        "n_pending": 8,
+        "twr_pct": 3.33,
         "max_dd_pct": -5.43,
-        "turnover_pct": 600.7,
+        "turnover_pct": 601.0,
         "hit_rate": 0.585,
         "n_sells": 65,
         "fees_inr": 7102.28,
         "slippage_inr": 5936.78,
         "excess": {
           "10d": {
-            "mean_pp": -0.42,
-            "t": -0.35,
-            "n": 73,
-            "n_dates": 18
+            "mean_pp": -0.36,
+            "t": -0.31,
+            "n": 77,
+            "n_dates": 19
           },
           "20d": {
-            "mean_pp": -3.78,
-            "t": -2.0,
-            "n": 57,
-            "n_dates": 11
+            "mean_pp": -2.83,
+            "t": -1.44,
+            "n": 59,
+            "n_dates": 12
           }
         },
         "vs_null_60_pp": null,
-        "w30_pct": -2.89,
+        "w30_pct": -3.18,
         "w60_pct": null,
         "w90_pct": null,
         "kill_flag": false
@@ -112568,14 +112572,14 @@
         "kind": "book",
         "costs": true,
         "started_on": "2026-10-23",
-        "as_of": "2026-12-28",
-        "n_dates": 34,
-        "nav_inr": 1026299.26,
+        "as_of": "2026-12-29",
+        "n_dates": 35,
+        "nav_inr": 1024595.12,
         "cash_pct": 5.4,
         "n_positions": 30,
         "n_pending": 0,
-        "twr_pct": 2.63,
-        "max_dd_pct": -1.69,
+        "twr_pct": 2.46,
+        "max_dd_pct": -1.72,
         "turnover_pct": 127.8,
         "hit_rate": 0.545,
         "n_sells": 11,
@@ -112583,10 +112587,10 @@
         "slippage_inr": 1114.86,
         "excess": {
           "10d": {
-            "mean_pp": -0.87,
+            "mean_pp": 0.56,
             "t": null,
-            "n": 20,
-            "n_dates": 1
+            "n": 48,
+            "n_dates": 2
           },
           "20d": {
             "mean_pp": -0.68,
@@ -112596,7 +112600,7 @@
           }
         },
         "vs_null_60_pp": null,
-        "w30_pct": 1.08,
+        "w30_pct": 0.86,
         "w60_pct": null,
         "w90_pct": null,
         "kill_flag": false
@@ -112608,13 +112612,13 @@
         "kind": "book",
         "costs": true,
         "started_on": "2026-10-23",
-        "as_of": "2026-12-28",
-        "n_dates": 34,
-        "nav_inr": 1020437.19,
+        "as_of": "2026-12-29",
+        "n_dates": 35,
+        "nav_inr": 1019218.18,
         "cash_pct": 2.4,
         "n_positions": 30,
         "n_pending": 0,
-        "twr_pct": 2.04,
+        "twr_pct": 1.92,
         "max_dd_pct": -2.29,
         "turnover_pct": 129.1,
         "hit_rate": 0.429,
@@ -112636,7 +112640,7 @@
           }
         },
         "vs_null_60_pp": null,
-        "w30_pct": -0.22,
+        "w30_pct": -0.6,
         "w60_pct": null,
         "w90_pct": null,
         "kill_flag": false
@@ -112648,25 +112652,25 @@
         "kind": "book",
         "costs": true,
         "started_on": "2026-10-23",
-        "as_of": "2026-12-28",
-        "n_dates": 34,
-        "nav_inr": 1012391.22,
+        "as_of": "2026-12-29",
+        "n_dates": 35,
+        "nav_inr": 1010263.95,
         "cash_pct": 17.3,
         "n_positions": 27,
         "n_pending": 0,
-        "twr_pct": 1.24,
+        "twr_pct": 1.03,
         "max_dd_pct": -2.47,
-        "turnover_pct": 89.2,
+        "turnover_pct": 89.3,
         "hit_rate": 0.5,
         "n_sells": 4,
         "fees_inr": 1079.13,
         "slippage_inr": 786.65,
         "excess": {
           "10d": {
-            "mean_pp": -0.62,
-            "t": -0.52,
-            "n": 30,
-            "n_dates": 7
+            "mean_pp": -0.61,
+            "t": -0.59,
+            "n": 52,
+            "n_dates": 8
           },
           "20d": {
             "mean_pp": 0.48,
@@ -112676,7 +112680,7 @@
           }
         },
         "vs_null_60_pp": null,
-        "w30_pct": -0.25,
+        "w30_pct": -0.99,
         "w60_pct": null,
         "w90_pct": null,
         "kill_flag": false
@@ -112688,15 +112692,15 @@
         "kind": "book",
         "costs": true,
         "started_on": "2026-10-23",
-        "as_of": "2026-12-28",
-        "n_dates": 34,
-        "nav_inr": 991997.87,
-        "cash_pct": 30.9,
+        "as_of": "2026-12-29",
+        "n_dates": 35,
+        "nav_inr": 989428.82,
+        "cash_pct": 31.0,
         "n_positions": 30,
         "n_pending": 0,
-        "twr_pct": -0.8,
-        "max_dd_pct": -3.07,
-        "turnover_pct": 68.7,
+        "twr_pct": -1.06,
+        "max_dd_pct": -3.16,
+        "turnover_pct": 68.8,
         "hit_rate": null,
         "n_sells": 0,
         "fees_inr": 824.6,
@@ -112709,14 +112713,14 @@
             "n_dates": 10
           },
           "20d": {
-            "mean_pp": -0.95,
-            "t": -0.63,
-            "n": 39,
-            "n_dates": 9
+            "mean_pp": -1.75,
+            "t": -1.12,
+            "n": 40,
+            "n_dates": 10
           }
         },
         "vs_null_60_pp": null,
-        "w30_pct": -1.43,
+        "w30_pct": -1.75,
         "w60_pct": null,
         "w90_pct": null,
         "kill_flag": false
@@ -112728,13 +112732,13 @@
         "kind": "benchmark",
         "costs": true,
         "started_on": "2026-10-23",
-        "as_of": "2026-12-28",
-        "n_dates": 34,
-        "nav_inr": 1066589.99,
+        "as_of": "2026-12-29",
+        "n_dates": 35,
+        "nav_inr": 1067478.74,
         "cash_pct": 8.3,
         "n_positions": 30,
         "n_pending": 0,
-        "twr_pct": 6.66,
+        "twr_pct": 6.75,
         "max_dd_pct": -1.18,
         "turnover_pct": 97.3,
         "hit_rate": 0.0,
@@ -112743,10 +112747,10 @@
         "slippage_inr": 970.12,
         "excess": {
           "10d": {
-            "mean_pp": -2.42,
+            "mean_pp": 0.51,
             "t": null,
-            "n": 30,
-            "n_dates": 1
+            "n": 56,
+            "n_dates": 2
           },
           "20d": {
             "mean_pp": -2.26,
@@ -112756,7 +112760,47 @@
           }
         },
         "vs_null_60_pp": null,
-        "w30_pct": 3.73,
+        "w30_pct": 3.94,
+        "w60_pct": null,
+        "w90_pct": null,
+        "kill_flag": false
+      },
+      {
+        "book_id": "quality_factor",
+        "title": "Quality factor (mechanical)",
+        "hypothesis": "Quality from the filings alone \u2014 ROCE, margin, leverage, cash conversion, growth consistency, accruals \u2014 top 30, monthly, with the index overlay.",
+        "kind": "benchmark",
+        "costs": true,
+        "started_on": "2026-10-23",
+        "as_of": "2026-12-29",
+        "n_dates": 35,
+        "nav_inr": 1037518.08,
+        "cash_pct": 4.7,
+        "n_positions": 30,
+        "n_pending": 0,
+        "twr_pct": 3.75,
+        "max_dd_pct": -2.21,
+        "turnover_pct": 99.0,
+        "hit_rate": 1.0,
+        "n_sells": 2,
+        "fees_inr": 1221.8,
+        "slippage_inr": 958.84,
+        "excess": {
+          "10d": {
+            "mean_pp": 1.49,
+            "t": null,
+            "n": 58,
+            "n_dates": 2
+          },
+          "20d": {
+            "mean_pp": 2.75,
+            "t": null,
+            "n": 28,
+            "n_dates": 1
+          }
+        },
+        "vs_null_60_pp": null,
+        "w30_pct": 0.24,
         "w60_pct": null,
         "w90_pct": null,
         "kill_flag": false
@@ -112768,13 +112812,13 @@
         "kind": "benchmark",
         "costs": true,
         "started_on": "2026-10-23",
-        "as_of": "2026-12-28",
-        "n_dates": 34,
-        "nav_inr": 1038953.36,
+        "as_of": "2026-12-29",
+        "n_dates": 35,
+        "nav_inr": 1035196.05,
         "cash_pct": 3.7,
         "n_positions": 30,
         "n_pending": 0,
-        "twr_pct": 3.9,
+        "twr_pct": 3.52,
         "max_dd_pct": -1.7,
         "turnover_pct": 115.2,
         "hit_rate": 0.6,
@@ -112796,47 +112840,7 @@
           }
         },
         "vs_null_60_pp": null,
-        "w30_pct": 0.95,
-        "w60_pct": null,
-        "w90_pct": null,
-        "kill_flag": false
-      },
-      {
-        "book_id": "quality_factor",
-        "title": "Quality factor (mechanical)",
-        "hypothesis": "Quality from the filings alone \u2014 ROCE, margin, leverage, cash conversion, growth consistency, accruals \u2014 top 30, monthly, with the index overlay.",
-        "kind": "benchmark",
-        "costs": true,
-        "started_on": "2026-10-23",
-        "as_of": "2026-12-28",
-        "n_dates": 34,
-        "nav_inr": 1037545.03,
-        "cash_pct": 4.7,
-        "n_positions": 30,
-        "n_pending": 0,
-        "twr_pct": 3.75,
-        "max_dd_pct": -2.21,
-        "turnover_pct": 99.0,
-        "hit_rate": 1.0,
-        "n_sells": 2,
-        "fees_inr": 1221.8,
-        "slippage_inr": 958.84,
-        "excess": {
-          "10d": {
-            "mean_pp": 2.0,
-            "t": null,
-            "n": 28,
-            "n_dates": 1
-          },
-          "20d": {
-            "mean_pp": 2.75,
-            "t": null,
-            "n": 28,
-            "n_dates": 1
-          }
-        },
-        "vs_null_60_pp": null,
-        "w30_pct": 1.15,
+        "w30_pct": -0.01,
         "w60_pct": null,
         "w90_pct": null,
         "kill_flag": false
@@ -112848,25 +112852,25 @@
         "kind": "benchmark",
         "costs": true,
         "started_on": "2026-10-23",
-        "as_of": "2026-12-28",
-        "n_dates": 34,
-        "nav_inr": 1023812.89,
+        "as_of": "2026-12-29",
+        "n_dates": 35,
+        "nav_inr": 1019615.83,
         "cash_pct": 4.4,
         "n_positions": 29,
         "n_pending": 1,
-        "twr_pct": 2.38,
-        "max_dd_pct": -2.93,
-        "turnover_pct": 104.0,
+        "twr_pct": 1.96,
+        "max_dd_pct": -3.3,
+        "turnover_pct": 104.1,
         "hit_rate": 1.0,
         "n_sells": 3,
         "fees_inr": 1272.79,
         "slippage_inr": 909.74,
         "excess": {
           "10d": {
-            "mean_pp": 0.15,
+            "mean_pp": 0.11,
             "t": null,
-            "n": 29,
-            "n_dates": 1
+            "n": 58,
+            "n_dates": 2
           },
           "20d": {
             "mean_pp": 0.84,
@@ -112876,7 +112880,7 @@
           }
         },
         "vs_null_60_pp": null,
-        "w30_pct": 0.57,
+        "w30_pct": -0.46,
         "w60_pct": null,
         "w90_pct": null,
         "kill_flag": false
@@ -112888,14 +112892,14 @@
         "kind": "benchmark",
         "costs": true,
         "started_on": "2026-10-23",
-        "as_of": "2026-12-28",
-        "n_dates": 34,
-        "nav_inr": 1014122.62,
+        "as_of": "2026-12-29",
+        "n_dates": 35,
+        "nav_inr": 1011381.38,
         "cash_pct": 20.3,
         "n_positions": 26,
         "n_pending": 0,
-        "twr_pct": 1.41,
-        "max_dd_pct": -2.57,
+        "twr_pct": 1.14,
+        "max_dd_pct": -2.62,
         "turnover_pct": 83.8,
         "hit_rate": 0.5,
         "n_sells": 2,
@@ -112903,10 +112907,10 @@
         "slippage_inr": 732.82,
         "excess": {
           "10d": {
-            "mean_pp": 0.41,
-            "t": 0.41,
-            "n": 29,
-            "n_dates": 7
+            "mean_pp": 0.27,
+            "t": 0.31,
+            "n": 50,
+            "n_dates": 8
           },
           "20d": {
             "mean_pp": 1.99,
@@ -112916,7 +112920,7 @@
           }
         },
         "vs_null_60_pp": null,
-        "w30_pct": -0.06,
+        "w30_pct": -0.88,
         "w60_pct": null,
         "w90_pct": null,
         "kill_flag": false
@@ -112928,15 +112932,15 @@
         "kind": "benchmark",
         "costs": true,
         "started_on": "2026-10-29",
-        "as_of": "2026-12-28",
-        "n_dates": 33,
-        "nav_inr": 1008316.02,
+        "as_of": "2026-12-29",
+        "n_dates": 34,
+        "nav_inr": 1007819.27,
         "cash_pct": 2.2,
         "n_positions": 30,
         "n_pending": 0,
-        "twr_pct": 0.83,
-        "max_dd_pct": -4.02,
-        "turnover_pct": 120.8,
+        "twr_pct": 0.78,
+        "max_dd_pct": -4.04,
+        "turnover_pct": 120.9,
         "hit_rate": 0.833,
         "n_sells": 6,
         "fees_inr": 1458.73,
@@ -112944,7 +112948,7 @@
         "excess": {
           "10d": {
             "mean_pp": 1.5,
-            "t": 1.23,
+            "t": 1.22,
             "n": 65,
             "n_dates": 11
           },
@@ -112956,7 +112960,7 @@
           }
         },
         "vs_null_60_pp": null,
-        "w30_pct": -1.38,
+        "w30_pct": -2.09,
         "w60_pct": null,
         "w90_pct": null,
         "kill_flag": false
@@ -112968,25 +112972,25 @@
         "kind": "benchmark",
         "costs": true,
         "started_on": "2026-11-23",
-        "as_of": "2026-12-28",
-        "n_dates": 20,
-        "nav_inr": 97642052.4,
+        "as_of": "2026-12-29",
+        "n_dates": 21,
+        "nav_inr": 97448525.66,
         "cash_pct": 0.0,
         "n_positions": 273,
         "n_pending": 0,
-        "twr_pct": -2.36,
-        "max_dd_pct": -3.03,
-        "turnover_pct": 106.1,
+        "twr_pct": -2.55,
+        "max_dd_pct": -3.09,
+        "turnover_pct": 106.2,
         "hit_rate": 0.25,
         "n_sells": 8,
         "fees_inr": 125251.03,
         "slippage_inr": 91188.29,
         "excess": {
           "10d": {
-            "mean_pp": -0.39,
+            "mean_pp": -0.29,
             "t": null,
-            "n": 270,
-            "n_dates": 1
+            "n": 281,
+            "n_dates": 2
           },
           "20d": {
             "mean_pp": -0.05,
@@ -113008,30 +113012,70 @@
         "kind": "benchmark",
         "costs": true,
         "started_on": "2026-11-23",
-        "as_of": "2026-12-28",
-        "n_dates": 20,
-        "nav_inr": 97526256.23,
+        "as_of": "2026-12-29",
+        "n_dates": 21,
+        "nav_inr": 97259492.23,
         "cash_pct": 0.8,
         "n_positions": 500,
         "n_pending": 0,
-        "twr_pct": -2.47,
-        "max_dd_pct": -3.26,
-        "turnover_pct": 99.6,
+        "twr_pct": -2.74,
+        "max_dd_pct": -3.51,
+        "turnover_pct": 99.7,
         "hit_rate": 1.0,
         "n_sells": 1,
         "fees_inr": 118081.08,
         "slippage_inr": 89196.7,
         "excess": {
           "10d": {
-            "mean_pp": -0.0,
+            "mean_pp": -1.06,
             "t": null,
-            "n": 500,
-            "n_dates": 1
+            "n": 501,
+            "n_dates": 2
           },
           "20d": {
             "mean_pp": 0.02,
             "t": null,
             "n": 500,
+            "n_dates": 1
+          }
+        },
+        "vs_null_60_pp": null,
+        "w30_pct": null,
+        "w60_pct": null,
+        "w90_pct": null,
+        "kill_flag": false
+      },
+      {
+        "book_id": "pf_ew_strong",
+        "title": "The AI's picks, held (equal weight of strong grades)",
+        "hypothesis": "Right stocks, wrong timing: own every name graded growth strong (risk not high) equally and hold it, monthly rebalance, no trading rules.",
+        "kind": "benchmark",
+        "costs": true,
+        "started_on": "2026-11-23",
+        "as_of": "2026-12-29",
+        "n_dates": 21,
+        "nav_inr": 97260409.06,
+        "cash_pct": 0.0,
+        "n_positions": 107,
+        "n_pending": 0,
+        "twr_pct": -2.74,
+        "max_dd_pct": -3.62,
+        "turnover_pct": 110.4,
+        "hit_rate": 0.6,
+        "n_sells": 5,
+        "fees_inr": 129764.73,
+        "slippage_inr": 94441.14,
+        "excess": {
+          "10d": {
+            "mean_pp": 0.84,
+            "t": null,
+            "n": 112,
+            "n_dates": 2
+          },
+          "20d": {
+            "mean_pp": 0.19,
+            "t": null,
+            "n": 105,
             "n_dates": 1
           }
         },
@@ -113048,25 +113092,25 @@
         "kind": "benchmark",
         "costs": true,
         "started_on": "2026-11-23",
-        "as_of": "2026-12-28",
-        "n_dates": 20,
-        "nav_inr": 97520768.09,
+        "as_of": "2026-12-29",
+        "n_dates": 21,
+        "nav_inr": 97181370.2,
         "cash_pct": 0.4,
         "n_positions": 499,
         "n_pending": 0,
-        "twr_pct": -2.48,
-        "max_dd_pct": -3.6,
-        "turnover_pct": 100.0,
+        "twr_pct": -2.82,
+        "max_dd_pct": -3.66,
+        "turnover_pct": 100.1,
         "hit_rate": 1.0,
         "n_sells": 1,
         "fees_inr": 118367.69,
         "slippage_inr": 68480.81,
         "excess": {
           "10d": {
-            "mean_pp": -0.0,
+            "mean_pp": -1.06,
             "t": null,
-            "n": 499,
-            "n_dates": 1
+            "n": 500,
+            "n_dates": 2
           },
           "20d": {
             "mean_pp": 0.01,
@@ -113088,70 +113132,30 @@
         "kind": "benchmark",
         "costs": true,
         "started_on": "2026-11-23",
-        "as_of": "2026-12-28",
-        "n_dates": 20,
-        "nav_inr": 97421135.94,
+        "as_of": "2026-12-29",
+        "n_dates": 21,
+        "nav_inr": 97068925.92,
         "cash_pct": 0.0,
         "n_positions": 273,
         "n_pending": 0,
-        "twr_pct": -2.58,
-        "max_dd_pct": -3.7,
-        "turnover_pct": 102.6,
+        "twr_pct": -2.93,
+        "max_dd_pct": -3.75,
+        "turnover_pct": 102.7,
         "hit_rate": 0.25,
         "n_sells": 8,
         "fees_inr": 121243.29,
         "slippage_inr": 65660.37,
         "excess": {
           "10d": {
-            "mean_pp": -0.39,
+            "mean_pp": -0.29,
             "t": null,
-            "n": 270,
-            "n_dates": 1
+            "n": 281,
+            "n_dates": 2
           },
           "20d": {
             "mean_pp": -0.05,
             "t": null,
             "n": 270,
-            "n_dates": 1
-          }
-        },
-        "vs_null_60_pp": null,
-        "w30_pct": null,
-        "w60_pct": null,
-        "w90_pct": null,
-        "kill_flag": false
-      },
-      {
-        "book_id": "pf_ew_strong",
-        "title": "The AI's picks, held (equal weight of strong grades)",
-        "hypothesis": "Right stocks, wrong timing: own every name graded growth strong (risk not high) equally and hold it, monthly rebalance, no trading rules.",
-        "kind": "benchmark",
-        "costs": true,
-        "started_on": "2026-11-23",
-        "as_of": "2026-12-28",
-        "n_dates": 20,
-        "nav_inr": 97360580.15,
-        "cash_pct": 0.0,
-        "n_positions": 107,
-        "n_pending": 0,
-        "twr_pct": -2.64,
-        "max_dd_pct": -3.56,
-        "turnover_pct": 110.2,
-        "hit_rate": 0.6,
-        "n_sells": 5,
-        "fees_inr": 129764.73,
-        "slippage_inr": 94441.14,
-        "excess": {
-          "10d": {
-            "mean_pp": -0.0,
-            "t": null,
-            "n": 105,
-            "n_dates": 1
-          },
-          "20d": {
-            "mean_pp": 0.19,
-            "t": null,
-            "n": 105,
             "n_dates": 1
           }
         },
@@ -113168,25 +113172,25 @@
         "kind": "benchmark",
         "costs": true,
         "started_on": "2026-11-23",
-        "as_of": "2026-12-28",
-        "n_dates": 20,
-        "nav_inr": 97318885.61,
+        "as_of": "2026-12-29",
+        "n_dates": 21,
+        "nav_inr": 96944493.02,
         "cash_pct": 2.1,
         "n_positions": 218,
         "n_pending": 0,
-        "twr_pct": -2.68,
-        "max_dd_pct": -3.86,
-        "turnover_pct": 116.1,
+        "twr_pct": -3.06,
+        "max_dd_pct": -4.23,
+        "turnover_pct": 116.2,
         "hit_rate": 0.619,
         "n_sells": 21,
         "fees_inr": 136335.53,
         "slippage_inr": 110229.94,
         "excess": {
           "10d": {
-            "mean_pp": 0.45,
+            "mean_pp": -0.63,
             "t": null,
-            "n": 230,
-            "n_dates": 1
+            "n": 311,
+            "n_dates": 2
           },
           "20d": {
             "mean_pp": 0.1,
@@ -113207,10 +113211,10 @@
         "kind": "series",
         "costs": false,
         "started_on": "2026-10-23",
-        "as_of": "2026-12-28",
-        "n_dates": 44,
-        "twr_pct": 10.78,
-        "max_dd_pct": -2.98,
+        "as_of": "2026-12-29",
+        "n_dates": 45,
+        "twr_pct": 10.4,
+        "max_dd_pct": -3.01,
         "turnover_pct": null,
         "hit_rate": null,
         "n_sells": 0,
@@ -113218,7 +113222,7 @@
         "excess": {},
         "vs_null_60_pp": null,
         "kill_flag": null,
-        "w30_pct": -0.54,
+        "w30_pct": -0.33,
         "w60_pct": null,
         "w90_pct": null
       },
@@ -113228,9 +113232,9 @@
         "kind": "series",
         "costs": false,
         "started_on": "2026-10-23",
-        "as_of": "2026-12-28",
-        "n_dates": 44,
-        "twr_pct": 7.7,
+        "as_of": "2026-12-29",
+        "n_dates": 45,
+        "twr_pct": 7.31,
         "max_dd_pct": -3.39,
         "turnover_pct": null,
         "hit_rate": null,
@@ -113239,7 +113243,7 @@
         "excess": {},
         "vs_null_60_pp": null,
         "kill_flag": null,
-        "w30_pct": -0.76,
+        "w30_pct": -0.63,
         "w60_pct": null,
         "w90_pct": null
       },
@@ -113249,10 +113253,10 @@
         "kind": "series",
         "costs": false,
         "started_on": "2026-10-23",
-        "as_of": "2026-12-28",
-        "n_dates": 44,
-        "twr_pct": 7.01,
-        "max_dd_pct": -3.0,
+        "as_of": "2026-12-29",
+        "n_dates": 45,
+        "twr_pct": 6.71,
+        "max_dd_pct": -3.25,
         "turnover_pct": null,
         "hit_rate": null,
         "n_sells": 0,
@@ -113260,7 +113264,7 @@
         "excess": {},
         "vs_null_60_pp": null,
         "kill_flag": null,
-        "w30_pct": -2.85,
+        "w30_pct": -2.63,
         "w60_pct": null,
         "w90_pct": null
       }
@@ -113406,6 +113410,10 @@
         {
           "date": "2026-12-28",
           "value": 105.414
+        },
+        {
+          "date": "2026-12-29",
+          "value": 105.017
         }
       ],
       "book2_ai_v2": [
@@ -113548,6 +113556,10 @@
         {
           "date": "2026-12-28",
           "value": 99.2
+        },
+        {
+          "date": "2026-12-29",
+          "value": 98.943
         }
       ],
       "book3_fundamental": [
@@ -113690,6 +113702,10 @@
         {
           "date": "2026-12-28",
           "value": 102.044
+        },
+        {
+          "date": "2026-12-29",
+          "value": 101.922
         }
       ],
       "book4_fund_momentum": [
@@ -113832,6 +113848,10 @@
         {
           "date": "2026-12-28",
           "value": 102.63
+        },
+        {
+          "date": "2026-12-29",
+          "value": 102.46
         }
       ],
       "book5_tech_pullback": [
@@ -113974,6 +113994,10 @@
         {
           "date": "2026-12-28",
           "value": 103.653
+        },
+        {
+          "date": "2026-12-29",
+          "value": 103.334
         }
       ],
       "book6_macro_sector": [
@@ -114116,6 +114140,10 @@
         {
           "date": "2026-12-28",
           "value": 101.239
+        },
+        {
+          "date": "2026-12-29",
+          "value": 101.026
         }
       ],
       "bench_momentum": [
@@ -114258,6 +114286,10 @@
         {
           "date": "2026-12-28",
           "value": 106.659
+        },
+        {
+          "date": "2026-12-29",
+          "value": 106.748
         }
       ],
       "quality_factor": [
@@ -114400,6 +114432,10 @@
         {
           "date": "2026-12-28",
           "value": 103.755
+        },
+        {
+          "date": "2026-12-29",
+          "value": 103.752
         }
       ],
       "multifactor": [
@@ -114542,6 +114578,10 @@
         {
           "date": "2026-12-28",
           "value": 102.381
+        },
+        {
+          "date": "2026-12-29",
+          "value": 101.962
         }
       ],
       "book3_v1": [
@@ -114684,6 +114724,10 @@
         {
           "date": "2026-12-28",
           "value": 103.895
+        },
+        {
+          "date": "2026-12-29",
+          "value": 103.52
         }
       ],
       "b6_neutral": [
@@ -114826,6 +114870,10 @@
         {
           "date": "2026-12-28",
           "value": 101.412
+        },
+        {
+          "date": "2026-12-29",
+          "value": 101.138
         }
       ],
       "growth_screen": [
@@ -114964,6 +115012,10 @@
         {
           "date": "2026-12-28",
           "value": 100.832
+        },
+        {
+          "date": "2026-12-29",
+          "value": 100.782
         }
       ],
       "pf_ew_veto": [
@@ -115050,6 +115102,10 @@
         {
           "date": "2026-12-28",
           "value": 97.642
+        },
+        {
+          "date": "2026-12-29",
+          "value": 97.449
         }
       ],
       "pf_ew": [
@@ -115136,6 +115192,10 @@
         {
           "date": "2026-12-28",
           "value": 97.526
+        },
+        {
+          "date": "2026-12-29",
+          "value": 97.259
         }
       ],
       "pf_cw_veto": [
@@ -115222,6 +115282,10 @@
         {
           "date": "2026-12-28",
           "value": 97.421
+        },
+        {
+          "date": "2026-12-29",
+          "value": 97.069
         }
       ],
       "pf_cw": [
@@ -115308,6 +115372,10 @@
         {
           "date": "2026-12-28",
           "value": 97.521
+        },
+        {
+          "date": "2026-12-29",
+          "value": 97.181
         }
       ],
       "pf_ew_strong": [
@@ -115394,6 +115462,10 @@
         {
           "date": "2026-12-28",
           "value": 97.361
+        },
+        {
+          "date": "2026-12-29",
+          "value": 97.26
         }
       ],
       "pf_ew_losers": [
@@ -115480,6 +115552,10 @@
         {
           "date": "2026-12-28",
           "value": 97.319
+        },
+        {
+          "date": "2026-12-29",
+          "value": 96.944
         }
       ],
       "bench_nifty500": [
@@ -115662,6 +115738,10 @@
         {
           "date": "2026-12-28",
           "value": 110.779
+        },
+        {
+          "date": "2026-12-29",
+          "value": 110.403
         }
       ],
       "bench_ew": [
@@ -115843,7 +115923,11 @@
         },
         {
           "date": "2026-12-28",
-          "value": 107.006
+          "value": 107.019
+        },
+        {
+          "date": "2026-12-29",
+          "value": 106.711
         }
       ],
       "bench_buyhold": [
@@ -116026,6 +116110,10 @@
         {
           "date": "2026-12-28",
           "value": 107.7
+        },
+        {
+          "date": "2026-12-29",
+          "value": 107.315
         }
       ]
     },
@@ -116385,14 +116473,14 @@
     "kill_rule": "more than 10 points behind the equal-weight null on a rolling 60-date basis, twice in a row",
     "promote_rule": "best book at 90 dates, if ahead of both benchmarks",
     "inputs": {
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "overlay_reference": "ew_proxy",
       "proxy_names": 100,
       "fundamentals_source": "db+traces",
       "n_fundamentals": 502,
-      "n_decisions": 499,
-      "n_bearish_flags": 0,
-      "live_book": "2026-12-29",
+      "n_decisions": 498,
+      "n_bearish_flags": 1,
+      "live_book": "2026-12-30",
       "quality_coverage": {
         "roce_pct": 283,
         "pat_margin_pct": 496,
@@ -116403,7 +116491,7 @@
         "ttm_pat": 477,
         "market_cap": 502
       },
-      "macro_snapshot": "2026-12-28",
+      "macro_snapshot": "2026-12-29",
       "macro_error": null,
       "sector_flows": null
     },
@@ -116679,142 +116767,142 @@
           {
             "month": "2026-12",
             "from": "2026-12-01",
-            "to": "2026-12-28",
+            "to": "2026-12-29",
             "n_holdings": 27,
-            "allocation_pp": 1.814,
-            "selection_pp": 1.082,
-            "interaction_pp": -0.526,
-            "active_pp": 2.369,
-            "book_bh_pp": -0.641,
-            "bench_ew_pp": -3.01,
-            "book_twr_pp": -1.682,
-            "residual_pp": -1.041,
+            "allocation_pp": 1.974,
+            "selection_pp": 1.072,
+            "interaction_pp": -0.549,
+            "active_pp": 2.497,
+            "book_bh_pp": -0.777,
+            "bench_ew_pp": -3.274,
+            "book_twr_pp": -1.889,
+            "residual_pp": -1.112,
             "by_sector": {
               "Auto": {
                 "book_w": 0.0415,
                 "bench_w": 0.0778,
-                "book_r": 4.42,
-                "bench_r": 1.14,
-                "allocation": -0.151,
-                "selection": 0.255,
-                "interaction": -0.119
+                "book_r": 3.956,
+                "bench_r": 1.124,
+                "allocation": -0.16,
+                "selection": 0.22,
+                "interaction": -0.103
               },
               "Cash": {
                 "book_w": 0.5281,
                 "bench_w": 0.0,
                 "book_r": 0.0,
                 "bench_r": 0.0,
-                "allocation": 1.59,
+                "allocation": 1.729,
                 "selection": 0.0,
                 "interaction": 0.0
               },
               "Consumer Discr.": {
                 "book_w": 0.0582,
                 "bench_w": 0.1038,
-                "book_r": -1.113,
-                "bench_r": -3.336,
-                "allocation": 0.015,
-                "selection": 0.231,
-                "interaction": -0.101
+                "book_r": -0.753,
+                "bench_r": -3.378,
+                "allocation": 0.005,
+                "selection": 0.273,
+                "interaction": -0.12
               },
               "Energy": {
                 "book_w": 0.0533,
                 "bench_w": 0.0339,
-                "book_r": -7.265,
-                "bench_r": -1.326,
-                "allocation": 0.033,
-                "selection": -0.202,
-                "interaction": -0.115
+                "book_r": -8.126,
+                "bench_r": -1.787,
+                "allocation": 0.029,
+                "selection": -0.215,
+                "interaction": -0.123
               },
               "FMCG": {
                 "book_w": 0.0465,
                 "bench_w": 0.0579,
-                "book_r": 4.918,
-                "bench_r": -5.601,
-                "allocation": 0.03,
-                "selection": 0.609,
-                "interaction": -0.12
+                "book_r": 3.455,
+                "bench_r": -5.817,
+                "allocation": 0.029,
+                "selection": 0.537,
+                "interaction": -0.106
               },
               "Financials": {
                 "book_w": 0.0604,
                 "bench_w": 0.2016,
-                "book_r": -3.221,
-                "bench_r": -4.07,
-                "allocation": 0.15,
-                "selection": 0.171,
-                "interaction": -0.12
+                "book_r": -3.648,
+                "bench_r": -4.205,
+                "allocation": 0.131,
+                "selection": 0.112,
+                "interaction": -0.079
               },
               "Healthcare": {
                 "book_w": 0.0549,
                 "bench_w": 0.0978,
-                "book_r": 1.535,
-                "bench_r": 4.485,
-                "allocation": -0.321,
-                "selection": -0.289,
-                "interaction": 0.126
+                "book_r": 2.846,
+                "bench_r": 4.475,
+                "allocation": -0.332,
+                "selection": -0.159,
+                "interaction": 0.07
               },
               "IT": {
                 "book_w": 0.0502,
                 "bench_w": 0.0539,
-                "book_r": -0.659,
-                "bench_r": -4.814,
-                "allocation": 0.007,
-                "selection": 0.224,
+                "book_r": -0.875,
+                "bench_r": -4.927,
+                "allocation": 0.006,
+                "selection": 0.218,
                 "interaction": -0.015
               },
               "Industrials": {
                 "book_w": 0.0504,
                 "bench_w": 0.1856,
-                "book_r": -4.881,
-                "bench_r": -4.313,
-                "allocation": 0.176,
-                "selection": -0.106,
-                "interaction": 0.077
+                "book_r": -4.714,
+                "bench_r": -4.776,
+                "allocation": 0.203,
+                "selection": 0.012,
+                "interaction": -0.008
               },
               "Materials": {
                 "book_w": 0.0361,
                 "bench_w": 0.1118,
-                "book_r": -2.354,
-                "bench_r": -4.408,
-                "allocation": 0.106,
-                "selection": 0.23,
-                "interaction": -0.155
+                "book_r": -3.869,
+                "bench_r": -5.007,
+                "allocation": 0.131,
+                "selection": 0.127,
+                "interaction": -0.086
               },
               "Real Estate": {
                 "book_w": 0.0,
                 "bench_w": 0.022,
-                "book_r": -6.79,
-                "bench_r": -6.79,
-                "allocation": 0.083,
+                "book_r": -7.646,
+                "bench_r": -7.646,
+                "allocation": 0.096,
                 "selection": 0.0,
                 "interaction": -0.0
               },
               "Telecom": {
                 "book_w": 0.0,
                 "bench_w": 0.02,
-                "book_r": -6.614,
-                "bench_r": -6.614,
-                "allocation": 0.072,
+                "book_r": -7.263,
+                "bench_r": -7.263,
+                "allocation": 0.08,
                 "selection": 0.0,
                 "interaction": -0.0
               },
               "Utilities": {
                 "book_w": 0.0205,
                 "bench_w": 0.0339,
-                "book_r": -6.173,
-                "bench_r": -4.944,
-                "allocation": 0.026,
-                "selection": -0.042,
-                "interaction": 0.017
+                "book_r": -6.806,
+                "bench_r": -5.264,
+                "allocation": 0.027,
+                "selection": -0.052,
+                "interaction": 0.021
               }
             }
           }
         ],
         "total": {
-          "allocation_pp": -3.743,
-          "selection_pp": 1.375,
-          "interaction_pp": -0.853,
-          "active_pp": -3.222,
+          "allocation_pp": -3.583,
+          "selection_pp": 1.365,
+          "interaction_pp": -0.876,
+          "active_pp": -3.094,
           "n_months": 3
         },
         "method": "Brinson-Fachler vs the equal-weight universe, start-of-month holdings held through the month; Cash is a sector with zero return and zero benchmark weight"
@@ -116996,15 +117084,15 @@
         "Utilities": 0.6718
       },
       "tilt_week": "2026-12",
-      "since_start_twr_pp": 1.239,
+      "since_start_twr_pp": 1.026,
       "last_60_dates_twr_pp": null,
       "vs_neutral": {
         "since": "2026-10-23",
-        "to": "2026-12-28",
-        "n_dates": 35,
-        "book_pp": 1.239,
-        "neutral_pp": 1.412,
-        "delta_pp": -0.173
+        "to": "2026-12-29",
+        "n_dates": 36,
+        "book_pp": 1.026,
+        "neutral_pp": 1.138,
+        "delta_pp": -0.112
       }
     }
   }
