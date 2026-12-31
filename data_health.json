@@ -1,33 +1,32 @@
 {
- "as_of": "2026-12-31",
- "generated_at": "2026-12-31T14:26:29Z",
+ "as_of": "2027-01-01",
+ "generated_at": "2026-12-31T22:59:34Z",
  "overall": "RED",
  "alerts": [
-  "Fundamentals: 1/90 names analysed with a fresh fundamental view; 90.4% of filings read"
+  "Fundamentals: 10/179 names analysed with a fresh fundamental view; 90.4% of filings read"
  ],
  "engine": {
-  "date": "2026-12-31",
-  "real": 89,
-  "errors": 1,
-  "gated": 909,
-  "other": 4,
-  "fills": 1,
+  "date": "2027-01-01",
+  "real": 177,
+  "errors": 2,
+  "gated": 319,
+  "other": 2,
+  "fills": 0,
   "top_error": "(psycopg2.OperationalError) could not receive data from server: Operation timed out\nSSL SYSCALL erro",
-  "last_real_date": "2026-12-31"
+  "last_real_date": "2027-01-01"
  },
  "last_run": {
-  "date": "2026-12-31",
-  "names_analysed": 90,
+  "date": "2027-01-01",
+  "names_analysed": 179,
   "agent_calls": {
-   "macro_indicator_extractor": 3,
-   "sentiment_analyst": 90,
-   "technical_analyst": 90,
-   "timing_analyst": 90,
-   "trader": 90,
-   "trader_v2": 90,
    "macro_strategist": 1,
-   "fundamental_analyst": 1,
-   "devils_advocate": 1
+   "sentiment_analyst": 179,
+   "technical_analyst": 179,
+   "timing_analyst": 179,
+   "trader": 179,
+   "trader_v2": 179,
+   "fundamental_analyst": 10,
+   "macro_indicator_extractor": 1
   }
  },
  "read_receipts": {
@@ -50,25 +49,25 @@
   {
    "pillar": "Engine output",
    "status": "GREEN",
-   "headline": "89 decisions on 2026-12-31",
+   "headline": "177 decisions on 2027-01-01",
    "metrics": [
     {
      "label": "decisions (latest run)",
-     "value": "89 real / 1 errors / 909 gated",
+     "value": "177 real / 2 errors / 319 gated",
      "status": "GREEN",
-     "detail": "run of 2026-12-31; 1 queued fill(s) of earlier decisions not counted; top error: (psycopg2.OperationalError) could not receive data from server: Operation timed out\nSSL SYSCALL erro",
+     "detail": "run of 2027-01-01; top error: (psycopg2.OperationalError) could not receive data from server: Operation timed out\nSSL SYSCALL erro",
      "dimension": "used"
     },
     {
      "label": "last real decision",
-     "value": "2026-12-31",
+     "value": "2027-01-01",
      "status": "GREEN",
      "detail": "0d ago",
      "dimension": "fresh"
     },
     {
      "label": "trader traces (same date)",
-     "value": "90 traces / 89 decisions",
+     "value": "179 traces / 177 decisions",
      "status": "GREEN",
      "detail": "each decision has a trader trace from the same run",
      "dimension": "verified"
@@ -78,7 +77,7 @@
   {
    "pillar": "Fundamentals",
    "status": "RED",
-   "headline": "1/90 names analysed with a fresh fundamental view; 90.4% of filings read",
+   "headline": "10/179 names analysed with a fresh fundamental view; 90.4% of filings read",
    "metrics": [
     {
      "label": "filings read",
@@ -145,16 +144,16 @@
     },
     {
      "label": "agent ran",
-     "value": "1/90 names",
+     "value": "10/179 names",
      "status": "YELLOW",
-     "detail": "last run 2026-12-31: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
+     "detail": "last run 2027-01-01: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
      "dimension": "used"
     },
     {
      "label": "cached view age",
-     "value": "median 44d, p90 63d",
+     "value": "median 43d, p90 63d",
      "status": "YELLOW",
-     "detail": "3 names' views older than 90 days (newest view per name, 502 names cached)",
+     "detail": "4 names' views older than 90 days (newest view per name, 502 names cached)",
      "dimension": "used"
     },
     {
@@ -169,13 +168,13 @@
   {
    "pillar": "Technicals",
    "status": "GREEN",
-   "headline": "90/90 names analysed on technicals",
+   "headline": "179/179 names analysed on technicals",
    "metrics": [
     {
      "label": "newest bar",
-     "value": "2026-12-30",
+     "value": "2026-12-31",
      "status": "GREEN",
-     "detail": "502 series; median series ends 2026-12-30",
+     "detail": "502 series; median series ends 2026-12-31",
      "dimension": "fresh"
     },
     {
@@ -208,16 +207,16 @@
     },
     {
      "label": "agent ran",
-     "value": "90/90 names",
+     "value": "179/179 names",
      "status": "GREEN",
-     "detail": "last run 2026-12-31",
+     "detail": "last run 2027-01-01",
      "dimension": "used"
     },
     {
      "label": "vs the exchange's own bhavcopy",
      "value": "100.0% agreed",
      "status": "GREEN",
-     "detail": "2988 bar-checks over 5 days, 0 corrected",
+     "detail": "1992 bar-checks over 5 days, 0 corrected",
      "dimension": "verified"
     }
    ]
@@ -229,7 +228,7 @@
    "metrics": [
     {
      "label": "newest headline",
-     "value": "2026-12-31 (0d)",
+     "value": "2026-12-31 (1d)",
      "status": "GREEN",
      "detail": "publish refuses anything older than 3 days",
      "dimension": "fresh"
@@ -243,16 +242,16 @@
     },
     {
      "label": "headlines typed",
-     "value": "5233/5241 (100%)",
+     "value": "5152/5160 (100%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
     },
     {
      "label": "agent ran",
-     "value": "90/90 names",
+     "value": "179/179 names",
      "status": "GREEN",
-     "detail": "last run 2026-12-31",
+     "detail": "last run 2027-01-01",
      "dimension": "used"
     },
     {
@@ -267,11 +266,11 @@
   {
    "pillar": "Macro",
    "status": "YELLOW",
-   "headline": "macro snapshot 2026-12-31",
+   "headline": "macro snapshot 2027-01-01",
    "metrics": [
     {
      "label": "snapshot date",
-     "value": "2026-12-31 (0d)",
+     "value": "2027-01-01 (0d)",
      "status": "GREEN",
      "detail": "sector quadrants, momentum, events \u2014 rebuilt on every publish",
      "dimension": "fresh"
@@ -308,21 +307,21 @@
      "label": "index print vs a fresh pull",
      "value": "matches",
      "status": "GREEN",
-     "detail": "ours 13.1 vs live 13.07 (2026-12-23)",
+     "detail": "ours 13.4 vs live 13.39 (2026-12-30)",
      "dimension": "verified"
     },
     {
      "label": "index print age",
-     "value": "1 session(s) behind",
-     "status": "YELLOW",
-     "detail": "agents read the 2026-12-23 close; 1 newer close(s) were final when the block was built on 2026-12-25",
+     "value": "current",
+     "status": "GREEN",
+     "detail": "agents read the 2026-12-30 close; 0 newer close(s) were final when the block was built on 2027-01-01",
      "dimension": "fresh"
     },
     {
      "label": "flow series continuity",
-     "value": "3 missing weekday(s)",
+     "value": "1 missing weekday(s)",
      "status": "YELLOW",
-     "detail": "2026-12-17, 2026-12-16, 2026-12-15",
+     "detail": "2026-12-25",
      "dimension": "verified"
     }
    ]
