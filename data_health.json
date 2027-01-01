@@ -1,32 +1,32 @@
 {
  "as_of": "2027-01-01",
- "generated_at": "2026-12-31T22:59:34Z",
+ "generated_at": "2027-01-01T02:55:31Z",
  "overall": "RED",
  "alerts": [
-  "Fundamentals: 10/179 names analysed with a fresh fundamental view; 90.4% of filings read"
+  "Fundamentals: 16/327 names analysed with a fresh fundamental view; 90.4% of filings read"
  ],
  "engine": {
   "date": "2027-01-01",
-  "real": 177,
+  "real": 325,
   "errors": 2,
-  "gated": 319,
-  "other": 2,
+  "gated": 671,
+  "other": 4,
   "fills": 0,
   "top_error": "(psycopg2.OperationalError) could not receive data from server: Operation timed out\nSSL SYSCALL erro",
   "last_real_date": "2027-01-01"
  },
  "last_run": {
   "date": "2027-01-01",
-  "names_analysed": 179,
+  "names_analysed": 327,
   "agent_calls": {
+   "sentiment_analyst": 327,
+   "technical_analyst": 327,
+   "timing_analyst": 327,
+   "trader": 327,
+   "trader_v2": 327,
    "macro_strategist": 1,
-   "sentiment_analyst": 179,
-   "technical_analyst": 179,
-   "timing_analyst": 179,
-   "trader": 179,
-   "trader_v2": 179,
-   "fundamental_analyst": 10,
-   "macro_indicator_extractor": 1
+   "fundamental_analyst": 16,
+   "macro_indicator_extractor": 2
   }
  },
  "read_receipts": {
@@ -49,11 +49,11 @@
   {
    "pillar": "Engine output",
    "status": "GREEN",
-   "headline": "177 decisions on 2027-01-01",
+   "headline": "325 decisions on 2027-01-01",
    "metrics": [
     {
      "label": "decisions (latest run)",
-     "value": "177 real / 2 errors / 319 gated",
+     "value": "325 real / 2 errors / 671 gated",
      "status": "GREEN",
      "detail": "run of 2027-01-01; top error: (psycopg2.OperationalError) could not receive data from server: Operation timed out\nSSL SYSCALL erro",
      "dimension": "used"
@@ -67,7 +67,7 @@
     },
     {
      "label": "trader traces (same date)",
-     "value": "179 traces / 177 decisions",
+     "value": "327 traces / 325 decisions",
      "status": "GREEN",
      "detail": "each decision has a trader trace from the same run",
      "dimension": "verified"
@@ -77,7 +77,7 @@
   {
    "pillar": "Fundamentals",
    "status": "RED",
-   "headline": "10/179 names analysed with a fresh fundamental view; 90.4% of filings read",
+   "headline": "16/327 names analysed with a fresh fundamental view; 90.4% of filings read",
    "metrics": [
     {
      "label": "filings read",
@@ -144,14 +144,14 @@
     },
     {
      "label": "agent ran",
-     "value": "10/179 names",
+     "value": "16/327 names",
      "status": "YELLOW",
      "detail": "last run 2027-01-01: a name whose figures have not changed reuses its cached view by design; 0% means the pillar never enters a decision",
      "dimension": "used"
     },
     {
      "label": "cached view age",
-     "value": "median 43d, p90 63d",
+     "value": "median 42d, p90 63d",
      "status": "YELLOW",
      "detail": "4 names' views older than 90 days (newest view per name, 502 names cached)",
      "dimension": "used"
@@ -168,7 +168,7 @@
   {
    "pillar": "Technicals",
    "status": "GREEN",
-   "headline": "179/179 names analysed on technicals",
+   "headline": "327/327 names analysed on technicals",
    "metrics": [
     {
      "label": "newest bar",
@@ -207,7 +207,7 @@
     },
     {
      "label": "agent ran",
-     "value": "179/179 names",
+     "value": "327/327 names",
      "status": "GREEN",
      "detail": "last run 2027-01-01",
      "dimension": "used"
@@ -216,7 +216,7 @@
      "label": "vs the exchange's own bhavcopy",
      "value": "100.0% agreed",
      "status": "GREEN",
-     "detail": "1992 bar-checks over 5 days, 0 corrected",
+     "detail": "2490 bar-checks over 5 days, 0 corrected",
      "dimension": "verified"
     }
    ]
@@ -242,14 +242,14 @@
     },
     {
      "label": "headlines typed",
-     "value": "5152/5160 (100%)",
+     "value": "5107/5114 (100%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
     },
     {
      "label": "agent ran",
-     "value": "179/179 names",
+     "value": "327/327 names",
      "status": "GREEN",
      "detail": "last run 2027-01-01",
      "dimension": "used"
@@ -312,9 +312,9 @@
     },
     {
      "label": "index print age",
-     "value": "current",
-     "status": "GREEN",
-     "detail": "agents read the 2026-12-30 close; 0 newer close(s) were final when the block was built on 2027-01-01",
+     "value": "1 session(s) behind",
+     "status": "YELLOW",
+     "detail": "agents read the 2026-12-30 close; 1 newer close(s) were final when the block was built on 2027-01-01",
      "dimension": "fresh"
     },
     {
