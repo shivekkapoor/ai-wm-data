@@ -1,6 +1,6 @@
 {
  "as_of": "2027-01-01",
- "generated_at": "2027-01-01T02:55:31Z",
+ "generated_at": "2027-01-01T13:29:26Z",
  "overall": "RED",
  "alerts": [
   "Fundamentals: 16/327 names analysed with a fresh fundamental view; 90.4% of filings read"
@@ -26,7 +26,7 @@
    "trader_v2": 327,
    "macro_strategist": 1,
    "fundamental_analyst": 16,
-   "macro_indicator_extractor": 2
+   "macro_indicator_extractor": 3
   }
  },
  "read_receipts": {
@@ -160,7 +160,7 @@
      "label": "vs independent income statement",
      "value": "87.8% reconciled",
      "status": "YELLOW",
-     "detail": "378 agree within 5%, 59 documented definition gaps, 61 unexplained",
+     "detail": "377 agree within 5%, 60 documented definition gaps, 61 unexplained",
      "dimension": "verified"
     }
    ]
@@ -224,25 +224,25 @@
   {
    "pillar": "Sentiment / news",
    "status": "GREEN",
-   "headline": "newest headline 2026-12-31; 100% typed",
+   "headline": "newest headline 2027-01-01; 98% typed",
    "metrics": [
     {
      "label": "newest headline",
-     "value": "2026-12-31 (1d)",
+     "value": "2027-01-01 (0d)",
      "status": "GREEN",
      "detail": "publish refuses anything older than 3 days",
      "dimension": "fresh"
     },
     {
      "label": "names with news",
-     "value": "482",
+     "value": "484",
      "status": "GREEN",
      "detail": "of the 500 universe",
      "dimension": "fresh"
     },
     {
      "label": "headlines typed",
-     "value": "5107/5114 (100%)",
+     "value": "5329/5442 (98%)",
      "status": "GREEN",
      "detail": "event type + rationale from the classifier; untyped headlines carry no sentiment",
      "dimension": "correct"
